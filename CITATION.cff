@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use these datasets, cite the source article listed in each dataset's README, or this collection."
+title: "AI Search Datasets: open data on how AI answer engines cite and recommend sources"
+type: dataset
+authors:
+  - family-names: Shashko
+    given-names: Daniel
+    affiliation: OrganiKPI
+license: CC-BY-4.0
+url: "https://organikpi.com"
+repository-code: "https://github.com/danishashko/ai-search-datasets"
+repository-artifact: "https://huggingface.co/OrganiKPI"
+keywords:
+  - AI search
+  - generative engine optimization
+  - answer engine optimization
+  - LLM citations
+  - ChatGPT
+  - Google AI Overviews
+  - Google AI Mode
+  - Gemini
+  - Bing Copilot
+  - SEO
+date-released: "2026-12-09"

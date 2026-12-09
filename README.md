@@ -4,6 +4,8 @@ Open datasets behind original AI search research. Every study self-hosts its dat
 
 All datasets are CC BY 4.0. Cite the source article when you use one.
 
+Also on Hugging Face, with a table viewer and `load_dataset` support: [huggingface.co/OrganiKPI](https://huggingface.co/OrganiKPI). Each dataset lives at `OrganiKPI/<folder name>`, for example `load_dataset("OrganiKPI/ai-citation-rate")`.
+
 ## Datasets
 
 | Dataset | Rows | What it covers | Source article |
