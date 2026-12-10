@@ -1,0 +1,3638 @@
+{
+ "counts": {
+  "ai_cited": 1487,
+  "copilot_search": 926,
+  "gemini": 778,
+  "bing_top10": 640,
+  "google_top10": 955,
+  "search_only": 890,
+  "search_and_cited": 562
+ },
+ "m1_share": {
+  "ai_cited": {
+   "status": {
+    "ok": 1469,
+    "none": 15,
+    "unreadable": 3
+   },
+   "GPTBot": {
+    "partial": 984,
+    "blocked": 52,
+    "allowed": 433,
+    "none": 15,
+    "unreadable": 3,
+    "ok": 1469,
+    "blocked_pct": 3.5,
+    "blocked_ci": [
+     2.7,
+     4.6
+    ],
+    "blocked_or_partial_pct": 70.5,
+    "named": 390,
+    "named_pct": 26.5,
+    "blocked_pct_none_as_open": 3.5
+   },
+   "OAI-SearchBot": {
+    "partial": 1029,
+    "allowed": 436,
+    "blocked": 4,
+    "none": 15,
+    "unreadable": 3,
+    "ok": 1469,
+    "blocked_pct": 0.3,
+    "blocked_ci": [
+     0.1,
+     0.7
+    ],
+    "blocked_or_partial_pct": 70.3,
+    "named": 296,
+    "named_pct": 20.1,
+    "blocked_pct_none_as_open": 0.3
+   },
+   "ChatGPT-User": {
+    "partial": 1022,
+    "allowed": 436,
+    "blocked": 11,
+    "none": 15,
+    "unreadable": 3,
+    "ok": 1469,
+    "blocked_pct": 0.7,
+    "blocked_ci": [
+     0.4,
+     1.3
+    ],
+    "blocked_or_partial_pct": 70.3,
+    "named": 304,
+    "named_pct": 20.7,
+    "blocked_pct_none_as_open": 0.7
+   },
+   "Google-Extended": {
+    "partial": 1008,
+    "blocked": 36,
+    "allowed": 425,
+    "none": 15,
+    "unreadable": 3,
+    "ok": 1469,
+    "blocked_pct": 2.5,
+    "blocked_ci": [
+     1.8,
+     3.4
+    ],
+    "blocked_or_partial_pct": 71.1,
+    "named": 320,
+    "named_pct": 21.8,
+    "blocked_pct_none_as_open": 2.4
+   },
+   "Googlebot": {
+    "partial": 1093,
+    "allowed": 374,
+    "blocked": 2,
+    "none": 15,
+    "unreadable": 3,
+    "ok": 1469,
+    "blocked_pct": 0.1,
+    "blocked_ci": [
+     0.0,
+     0.5
+    ],
+    "blocked_or_partial_pct": 74.5,
+    "named": 127,
+    "named_pct": 8.6,
+    "blocked_pct_none_as_open": 0.1
+   },
+   "Bingbot": {
+    "partial": 1073,
+    "allowed": 394,
+    "blocked": 2,
+    "none": 15,
+    "unreadable": 3,
+    "ok": 1469,
+    "blocked_pct": 0.1,
+    "blocked_ci": [
+     0.0,
+     0.5
+    ],
+    "blocked_or_partial_pct": 73.2,
+    "named": 155,
+    "named_pct": 10.6,
+    "blocked_pct_none_as_open": 0.1
+   },
+   "ClaudeBot": {
+    "partial": 997,
+    "blocked": 48,
+    "allowed": 424,
+    "none": 15,
+    "unreadable": 3,
+    "ok": 1469,
+    "blocked_pct": 3.3,
+    "blocked_ci": [
+     2.5,
+     4.3
+    ],
+    "blocked_or_partial_pct": 71.1,
+    "named": 353,
+    "named_pct": 24.0,
+    "blocked_pct_none_as_open": 3.2
+   },
+   "Claude-SearchBot": {
+    "partial": 1075,
+    "allowed": 386,
+    "blocked": 8,
+    "none": 15,
+    "unreadable": 3,
+    "ok": 1469,
+    "blocked_pct": 0.5,
+    "blocked_ci": [
+     0.3,
+     1.1
+    ],
+    "blocked_or_partial_pct": 73.7,
+    "named": 186,
+    "named_pct": 12.7,
+    "blocked_pct_none_as_open": 0.5
+   },
+   "PerplexityBot": {
+    "partial": 1008,
+    "allowed": 448,
+    "blocked": 13,
+    "none": 15,
+    "unreadable": 3,
+    "ok": 1469,
+    "blocked_pct": 0.9,
+    "blocked_ci": [
+     0.5,
+     1.5
+    ],
+    "blocked_or_partial_pct": 69.5,
+    "named": 340,
+    "named_pct": 23.1,
+    "blocked_pct_none_as_open": 0.9
+   },
+   "CCBot": {
+    "partial": 1007,
+    "blocked": 80,
+    "allowed": 382,
+    "none": 15,
+    "unreadable": 3,
+    "ok": 1469,
+    "blocked_pct": 5.4,
+    "blocked_ci": [
+     4.4,
+     6.7
+    ],
+    "blocked_or_partial_pct": 74.0,
+    "named": 267,
+    "named_pct": 18.2,
+    "blocked_pct_none_as_open": 5.4
+   },
+   "Applebot-Extended": {
+    "partial": 1024,
+    "blocked": 56,
+    "allowed": 389,
+    "none": 15,
+    "unreadable": 3,
+    "ok": 1469,
+    "blocked_pct": 3.8,
+    "blocked_ci": [
+     2.9,
+     4.9
+    ],
+    "blocked_or_partial_pct": 73.5,
+    "named": 268,
+    "named_pct": 18.2,
+    "blocked_pct_none_as_open": 3.8
+   },
+   "meta-externalagent": {
+    "partial": 1036,
+    "blocked": 61,
+    "allowed": 372,
+    "none": 15,
+    "unreadable": 3,
+    "ok": 1469,
+    "blocked_pct": 4.2,
+    "blocked_ci": [
+     3.2,
+     5.3
+    ],
+    "blocked_or_partial_pct": 74.7,
+    "named": 228,
+    "named_pct": 15.5,
+    "blocked_pct_none_as_open": 4.1
+   },
+   "Bytespider": {
+    "partial": 1011,
+    "blocked": 104,
+    "allowed": 354,
+    "none": 15,
+    "unreadable": 3,
+    "ok": 1469,
+    "blocked_pct": 7.1,
+    "blocked_ci": [
+     5.9,
+     8.5
+    ],
+    "blocked_or_partial_pct": 75.9,
+    "named": 215,
+    "named_pct": 14.6,
+    "blocked_pct_none_as_open": 7.0
+   }
+  },
+  "copilot_search": {
+   "status": {
+    "ok": 917,
+    "none": 9
+   },
+   "GPTBot": {
+    "partial": 624,
+    "allowed": 250,
+    "blocked": 43,
+    "none": 9,
+    "ok": 917,
+    "blocked_pct": 4.7,
+    "blocked_ci": [
+     3.5,
+     6.3
+    ],
+    "blocked_or_partial_pct": 72.7,
+    "named": 251,
+    "named_pct": 27.4,
+    "blocked_pct_none_as_open": 4.6
+   },
+   "OAI-SearchBot": {
+    "partial": 661,
+    "allowed": 253,
+    "none": 9,
+    "blocked": 3,
+    "ok": 917,
+    "blocked_pct": 0.3,
+    "blocked_ci": [
+     0.1,
+     1.0
+    ],
+    "blocked_or_partial_pct": 72.4,
+    "named": 188,
+    "named_pct": 20.5,
+    "blocked_pct_none_as_open": 0.3
+   },
+   "ChatGPT-User": {
+    "partial": 653,
+    "allowed": 257,
+    "none": 9,
+    "blocked": 7,
+    "ok": 917,
+    "blocked_pct": 0.8,
+    "blocked_ci": [
+     0.4,
+     1.6
+    ],
+    "blocked_or_partial_pct": 72.0,
+    "named": 195,
+    "named_pct": 21.3,
+    "blocked_pct_none_as_open": 0.8
+   },
+   "Google-Extended": {
+    "partial": 641,
+    "allowed": 245,
+    "blocked": 31,
+    "none": 9,
+    "ok": 917,
+    "blocked_pct": 3.4,
+    "blocked_ci": [
+     2.4,
+     4.8
+    ],
+    "blocked_or_partial_pct": 73.3,
+    "named": 206,
+    "named_pct": 22.5,
+    "blocked_pct_none_as_open": 3.3
+   },
+   "Googlebot": {
+    "partial": 704,
+    "allowed": 212,
+    "none": 9,
+    "blocked": 1,
+    "ok": 917,
+    "blocked_pct": 0.1,
+    "blocked_ci": [
+     0.0,
+     0.6
+    ],
+    "blocked_or_partial_pct": 76.9,
+    "named": 78,
+    "named_pct": 8.5,
+    "blocked_pct_none_as_open": 0.1
+   },
+   "Bingbot": {
+    "partial": 687,
+    "allowed": 229,
+    "none": 9,
+    "blocked": 1,
+    "ok": 917,
+    "blocked_pct": 0.1,
+    "blocked_ci": [
+     0.0,
+     0.6
+    ],
+    "blocked_or_partial_pct": 75.0,
+    "named": 107,
+    "named_pct": 11.7,
+    "blocked_pct_none_as_open": 0.1
+   },
+   "ClaudeBot": {
+    "partial": 632,
+    "allowed": 244,
+    "blocked": 41,
+    "none": 9,
+    "ok": 917,
+    "blocked_pct": 4.5,
+    "blocked_ci": [
+     3.3,
+     6.0
+    ],
+    "blocked_or_partial_pct": 73.4,
+    "named": 229,
+    "named_pct": 25.0,
+    "blocked_pct_none_as_open": 4.4
+   },
+   "Claude-SearchBot": {
+    "partial": 689,
+    "allowed": 222,
+    "none": 9,
+    "blocked": 6,
+    "ok": 917,
+    "blocked_pct": 0.7,
+    "blocked_ci": [
+     0.3,
+     1.4
+    ],
+    "blocked_or_partial_pct": 75.8,
+    "named": 115,
+    "named_pct": 12.5,
+    "blocked_pct_none_as_open": 0.6
+   },
+   "PerplexityBot": {
+    "partial": 642,
+    "allowed": 264,
+    "none": 9,
+    "blocked": 11,
+    "ok": 917,
+    "blocked_pct": 1.2,
+    "blocked_ci": [
+     0.7,
+     2.1
+    ],
+    "blocked_or_partial_pct": 71.2,
+    "named": 216,
+    "named_pct": 23.6,
+    "blocked_pct_none_as_open": 1.2
+   },
+   "CCBot": {
+    "partial": 632,
+    "allowed": 220,
+    "blocked": 65,
+    "none": 9,
+    "ok": 917,
+    "blocked_pct": 7.1,
+    "blocked_ci": [
+     5.6,
+     8.9
+    ],
+    "blocked_or_partial_pct": 76.0,
+    "named": 177,
+    "named_pct": 19.3,
+    "blocked_pct_none_as_open": 7.0
+   },
+   "Applebot-Extended": {
+    "partial": 654,
+    "allowed": 221,
+    "blocked": 42,
+    "none": 9,
+    "ok": 917,
+    "blocked_pct": 4.6,
+    "blocked_ci": [
+     3.4,
+     6.1
+    ],
+    "blocked_or_partial_pct": 75.9,
+    "named": 170,
+    "named_pct": 18.5,
+    "blocked_pct_none_as_open": 4.5
+   },
+   "meta-externalagent": {
+    "partial": 659,
+    "allowed": 211,
+    "blocked": 47,
+    "none": 9,
+    "ok": 917,
+    "blocked_pct": 5.1,
+    "blocked_ci": [
+     3.9,
+     6.7
+    ],
+    "blocked_or_partial_pct": 77.0,
+    "named": 148,
+    "named_pct": 16.1,
+    "blocked_pct_none_as_open": 5.1
+   },
+   "Bytespider": {
+    "partial": 637,
+    "allowed": 197,
+    "blocked": 83,
+    "none": 9,
+    "ok": 917,
+    "blocked_pct": 9.1,
+    "blocked_ci": [
+     7.4,
+     11.1
+    ],
+    "blocked_or_partial_pct": 78.5,
+    "named": 151,
+    "named_pct": 16.5,
+    "blocked_pct_none_as_open": 9.0
+   }
+  },
+  "gemini": {
+   "status": {
+    "ok": 767,
+    "none": 8,
+    "unreadable": 3
+   },
+   "GPTBot": {
+    "partial": 510,
+    "blocked": 18,
+    "allowed": 239,
+    "none": 8,
+    "unreadable": 3,
+    "ok": 767,
+    "blocked_pct": 2.3,
+    "blocked_ci": [
+     1.5,
+     3.7
+    ],
+    "blocked_or_partial_pct": 68.8,
+    "named": 191,
+    "named_pct": 24.9,
+    "blocked_pct_none_as_open": 2.3
+   },
+   "OAI-SearchBot": {
+    "partial": 527,
+    "blocked": 2,
+    "allowed": 238,
+    "none": 8,
+    "unreadable": 3,
+    "ok": 767,
+    "blocked_pct": 0.3,
+    "blocked_ci": [
+     0.1,
+     0.9
+    ],
+    "blocked_or_partial_pct": 69.0,
+    "named": 145,
+    "named_pct": 18.9,
+    "blocked_pct_none_as_open": 0.3
+   },
+   "ChatGPT-User": {
+    "partial": 527,
+    "blocked": 6,
+    "allowed": 234,
+    "none": 8,
+    "unreadable": 3,
+    "ok": 767,
+    "blocked_pct": 0.8,
+    "blocked_ci": [
+     0.4,
+     1.7
+    ],
+    "blocked_or_partial_pct": 69.5,
+    "named": 148,
+    "named_pct": 19.3,
+    "blocked_pct_none_as_open": 0.8
+   },
+   "Google-Extended": {
+    "partial": 525,
+    "blocked": 6,
+    "allowed": 236,
+    "none": 8,
+    "unreadable": 3,
+    "ok": 767,
+    "blocked_pct": 0.8,
+    "blocked_ci": [
+     0.4,
+     1.7
+    ],
+    "blocked_or_partial_pct": 69.2,
+    "named": 152,
+    "named_pct": 19.8,
+    "blocked_pct_none_as_open": 0.8
+   },
+   "Googlebot": {
+    "partial": 560,
+    "blocked": 2,
+    "allowed": 205,
+    "none": 8,
+    "unreadable": 3,
+    "ok": 767,
+    "blocked_pct": 0.3,
+    "blocked_ci": [
+     0.1,
+     0.9
+    ],
+    "blocked_or_partial_pct": 73.3,
+    "named": 66,
+    "named_pct": 8.6,
+    "blocked_pct_none_as_open": 0.3
+   },
+   "Bingbot": {
+    "partial": 553,
+    "blocked": 2,
+    "allowed": 212,
+    "none": 8,
+    "unreadable": 3,
+    "ok": 767,
+    "blocked_pct": 0.3,
+    "blocked_ci": [
+     0.1,
+     0.9
+    ],
+    "blocked_or_partial_pct": 72.4,
+    "named": 66,
+    "named_pct": 8.6,
+    "blocked_pct_none_as_open": 0.3
+   },
+   "ClaudeBot": {
+    "partial": 515,
+    "blocked": 15,
+    "allowed": 237,
+    "none": 8,
+    "unreadable": 3,
+    "ok": 767,
+    "blocked_pct": 2.0,
+    "blocked_ci": [
+     1.2,
+     3.2
+    ],
+    "blocked_or_partial_pct": 69.1,
+    "named": 173,
+    "named_pct": 22.6,
+    "blocked_pct_none_as_open": 1.9
+   },
+   "Claude-SearchBot": {
+    "partial": 548,
+    "blocked": 3,
+    "allowed": 216,
+    "none": 8,
+    "unreadable": 3,
+    "ok": 767,
+    "blocked_pct": 0.4,
+    "blocked_ci": [
+     0.1,
+     1.1
+    ],
+    "blocked_or_partial_pct": 71.8,
+    "named": 99,
+    "named_pct": 12.9,
+    "blocked_pct_none_as_open": 0.4
+   },
+   "PerplexityBot": {
+    "partial": 521,
+    "blocked": 5,
+    "allowed": 241,
+    "none": 8,
+    "unreadable": 3,
+    "ok": 767,
+    "blocked_pct": 0.7,
+    "blocked_ci": [
+     0.3,
+     1.5
+    ],
+    "blocked_or_partial_pct": 68.6,
+    "named": 167,
+    "named_pct": 21.8,
+    "blocked_pct_none_as_open": 0.6
+   },
+   "CCBot": {
+    "partial": 525,
+    "blocked": 29,
+    "allowed": 213,
+    "none": 8,
+    "unreadable": 3,
+    "ok": 767,
+    "blocked_pct": 3.8,
+    "blocked_ci": [
+     2.6,
+     5.4
+    ],
+    "blocked_or_partial_pct": 72.2,
+    "named": 131,
+    "named_pct": 17.1,
+    "blocked_pct_none_as_open": 3.7
+   },
+   "Applebot-Extended": {
+    "partial": 526,
+    "blocked": 21,
+    "allowed": 220,
+    "none": 8,
+    "unreadable": 3,
+    "ok": 767,
+    "blocked_pct": 2.7,
+    "blocked_ci": [
+     1.8,
+     4.1
+    ],
+    "blocked_or_partial_pct": 71.3,
+    "named": 135,
+    "named_pct": 17.6,
+    "blocked_pct_none_as_open": 2.7
+   },
+   "meta-externalagent": {
+    "partial": 531,
+    "blocked": 24,
+    "allowed": 212,
+    "none": 8,
+    "unreadable": 3,
+    "ok": 767,
+    "blocked_pct": 3.1,
+    "blocked_ci": [
+     2.1,
+     4.6
+    ],
+    "blocked_or_partial_pct": 72.4,
+    "named": 115,
+    "named_pct": 15.0,
+    "blocked_pct_none_as_open": 3.1
+   },
+   "Bytespider": {
+    "partial": 528,
+    "blocked": 40,
+    "allowed": 199,
+    "none": 8,
+    "unreadable": 3,
+    "ok": 767,
+    "blocked_pct": 5.2,
+    "blocked_ci": [
+     3.9,
+     7.0
+    ],
+    "blocked_or_partial_pct": 74.1,
+    "named": 99,
+    "named_pct": 12.9,
+    "blocked_pct_none_as_open": 5.2
+   }
+  },
+  "bing_top10": {
+   "status": {
+    "ok": 608,
+    "unreadable": 16,
+    "none": 16
+   },
+   "GPTBot": {
+    "partial": 427,
+    "blocked": 48,
+    "allowed": 133,
+    "unreadable": 16,
+    "none": 16,
+    "ok": 608,
+    "blocked_pct": 7.9,
+    "blocked_ci": [
+     6.0,
+     10.3
+    ],
+    "blocked_or_partial_pct": 78.1,
+    "named": 175,
+    "named_pct": 28.8,
+    "blocked_pct_none_as_open": 7.7
+   },
+   "OAI-SearchBot": {
+    "partial": 454,
+    "allowed": 143,
+    "blocked": 11,
+    "unreadable": 16,
+    "none": 16,
+    "ok": 608,
+    "blocked_pct": 1.8,
+    "blocked_ci": [
+     1.0,
+     3.2
+    ],
+    "blocked_or_partial_pct": 76.5,
+    "named": 131,
+    "named_pct": 21.5,
+    "blocked_pct_none_as_open": 1.8
+   },
+   "ChatGPT-User": {
+    "partial": 449,
+    "allowed": 141,
+    "blocked": 18,
+    "unreadable": 16,
+    "none": 16,
+    "ok": 608,
+    "blocked_pct": 3.0,
+    "blocked_ci": [
+     1.9,
+     4.6
+    ],
+    "blocked_or_partial_pct": 76.8,
+    "named": 135,
+    "named_pct": 22.2,
+    "blocked_pct_none_as_open": 2.9
+   },
+   "Google-Extended": {
+    "partial": 435,
+    "allowed": 133,
+    "blocked": 40,
+    "unreadable": 16,
+    "none": 16,
+    "ok": 608,
+    "blocked_pct": 6.6,
+    "blocked_ci": [
+     4.9,
+     8.8
+    ],
+    "blocked_or_partial_pct": 78.1,
+    "named": 148,
+    "named_pct": 24.3,
+    "blocked_pct_none_as_open": 6.4
+   },
+   "Googlebot": {
+    "partial": 485,
+    "allowed": 121,
+    "blocked": 2,
+    "unreadable": 16,
+    "none": 16,
+    "ok": 608,
+    "blocked_pct": 0.3,
+    "blocked_ci": [
+     0.1,
+     1.2
+    ],
+    "blocked_or_partial_pct": 80.1,
+    "named": 58,
+    "named_pct": 9.5,
+    "blocked_pct_none_as_open": 0.3
+   },
+   "Bingbot": {
+    "partial": 479,
+    "allowed": 127,
+    "blocked": 2,
+    "unreadable": 16,
+    "none": 16,
+    "ok": 608,
+    "blocked_pct": 0.3,
+    "blocked_ci": [
+     0.1,
+     1.2
+    ],
+    "blocked_or_partial_pct": 79.1,
+    "named": 75,
+    "named_pct": 12.3,
+    "blocked_pct_none_as_open": 0.3
+   },
+   "ClaudeBot": {
+    "partial": 423,
+    "allowed": 135,
+    "blocked": 50,
+    "unreadable": 16,
+    "none": 16,
+    "ok": 608,
+    "blocked_pct": 8.2,
+    "blocked_ci": [
+     6.3,
+     10.7
+    ],
+    "blocked_or_partial_pct": 77.8,
+    "named": 163,
+    "named_pct": 26.8,
+    "blocked_pct_none_as_open": 8.0
+   },
+   "Claude-SearchBot": {
+    "partial": 467,
+    "allowed": 126,
+    "blocked": 15,
+    "unreadable": 16,
+    "none": 16,
+    "ok": 608,
+    "blocked_pct": 2.5,
+    "blocked_ci": [
+     1.5,
+     4.0
+    ],
+    "blocked_or_partial_pct": 79.3,
+    "named": 88,
+    "named_pct": 14.5,
+    "blocked_pct_none_as_open": 2.4
+   },
+   "PerplexityBot": {
+    "partial": 441,
+    "allowed": 147,
+    "blocked": 20,
+    "unreadable": 16,
+    "none": 16,
+    "ok": 608,
+    "blocked_pct": 3.3,
+    "blocked_ci": [
+     2.1,
+     5.0
+    ],
+    "blocked_or_partial_pct": 75.8,
+    "named": 147,
+    "named_pct": 24.2,
+    "blocked_pct_none_as_open": 3.2
+   },
+   "CCBot": {
+    "partial": 430,
+    "blocked": 66,
+    "allowed": 112,
+    "unreadable": 16,
+    "none": 16,
+    "ok": 608,
+    "blocked_pct": 10.9,
+    "blocked_ci": [
+     8.6,
+     13.6
+    ],
+    "blocked_or_partial_pct": 81.6,
+    "named": 133,
+    "named_pct": 21.9,
+    "blocked_pct_none_as_open": 10.6
+   },
+   "Applebot-Extended": {
+    "partial": 431,
+    "blocked": 58,
+    "allowed": 119,
+    "unreadable": 16,
+    "none": 16,
+    "ok": 608,
+    "blocked_pct": 9.5,
+    "blocked_ci": [
+     7.5,
+     12.1
+    ],
+    "blocked_or_partial_pct": 80.4,
+    "named": 130,
+    "named_pct": 21.4,
+    "blocked_pct_none_as_open": 9.3
+   },
+   "meta-externalagent": {
+    "partial": 439,
+    "allowed": 115,
+    "blocked": 54,
+    "unreadable": 16,
+    "none": 16,
+    "ok": 608,
+    "blocked_pct": 8.9,
+    "blocked_ci": [
+     6.9,
+     11.4
+    ],
+    "blocked_or_partial_pct": 81.1,
+    "named": 121,
+    "named_pct": 19.9,
+    "blocked_pct_none_as_open": 8.7
+   },
+   "Bytespider": {
+    "partial": 414,
+    "allowed": 106,
+    "blocked": 88,
+    "unreadable": 16,
+    "none": 16,
+    "ok": 608,
+    "blocked_pct": 14.5,
+    "blocked_ci": [
+     11.9,
+     17.5
+    ],
+    "blocked_or_partial_pct": 82.6,
+    "named": 126,
+    "named_pct": 20.7,
+    "blocked_pct_none_as_open": 14.1
+   }
+  },
+  "google_top10": {
+   "status": {
+    "ok": 924,
+    "none": 24,
+    "unreadable": 7
+   },
+   "GPTBot": {
+    "partial": 620,
+    "allowed": 233,
+    "none": 24,
+    "blocked": 71,
+    "unreadable": 7,
+    "ok": 924,
+    "blocked_pct": 7.7,
+    "blocked_ci": [
+     6.1,
+     9.6
+    ],
+    "blocked_or_partial_pct": 74.8,
+    "named": 224,
+    "named_pct": 24.2,
+    "blocked_pct_none_as_open": 7.5
+   },
+   "OAI-SearchBot": {
+    "partial": 676,
+    "allowed": 235,
+    "none": 24,
+    "blocked": 13,
+    "unreadable": 7,
+    "ok": 924,
+    "blocked_pct": 1.4,
+    "blocked_ci": [
+     0.8,
+     2.4
+    ],
+    "blocked_or_partial_pct": 74.6,
+    "named": 143,
+    "named_pct": 15.5,
+    "blocked_pct_none_as_open": 1.4
+   },
+   "ChatGPT-User": {
+    "partial": 662,
+    "allowed": 241,
+    "none": 24,
+    "blocked": 21,
+    "unreadable": 7,
+    "ok": 924,
+    "blocked_pct": 2.3,
+    "blocked_ci": [
+     1.5,
+     3.4
+    ],
+    "blocked_or_partial_pct": 73.9,
+    "named": 162,
+    "named_pct": 17.5,
+    "blocked_pct_none_as_open": 2.2
+   },
+   "Google-Extended": {
+    "partial": 642,
+    "allowed": 224,
+    "none": 24,
+    "blocked": 58,
+    "unreadable": 7,
+    "ok": 924,
+    "blocked_pct": 6.3,
+    "blocked_ci": [
+     4.9,
+     8.0
+    ],
+    "blocked_or_partial_pct": 75.8,
+    "named": 187,
+    "named_pct": 20.2,
+    "blocked_pct_none_as_open": 6.1
+   },
+   "Googlebot": {
+    "partial": 701,
+    "allowed": 221,
+    "none": 24,
+    "blocked": 2,
+    "unreadable": 7,
+    "ok": 924,
+    "blocked_pct": 0.2,
+    "blocked_ci": [
+     0.1,
+     0.8
+    ],
+    "blocked_or_partial_pct": 76.1,
+    "named": 79,
+    "named_pct": 8.5,
+    "blocked_pct_none_as_open": 0.2
+   },
+   "Bingbot": {
+    "partial": 693,
+    "allowed": 227,
+    "none": 24,
+    "blocked": 4,
+    "unreadable": 7,
+    "ok": 924,
+    "blocked_pct": 0.4,
+    "blocked_ci": [
+     0.2,
+     1.1
+    ],
+    "blocked_or_partial_pct": 75.4,
+    "named": 88,
+    "named_pct": 9.5,
+    "blocked_pct_none_as_open": 0.4
+   },
+   "ClaudeBot": {
+    "partial": 626,
+    "allowed": 225,
+    "none": 24,
+    "blocked": 73,
+    "unreadable": 7,
+    "ok": 924,
+    "blocked_pct": 7.9,
+    "blocked_ci": [
+     6.3,
+     9.8
+    ],
+    "blocked_or_partial_pct": 75.6,
+    "named": 211,
+    "named_pct": 22.8,
+    "blocked_pct_none_as_open": 7.7
+   },
+   "Claude-SearchBot": {
+    "partial": 688,
+    "allowed": 217,
+    "none": 24,
+    "blocked": 19,
+    "unreadable": 7,
+    "ok": 924,
+    "blocked_pct": 2.1,
+    "blocked_ci": [
+     1.3,
+     3.2
+    ],
+    "blocked_or_partial_pct": 76.5,
+    "named": 103,
+    "named_pct": 11.1,
+    "blocked_pct_none_as_open": 2.0
+   },
+   "PerplexityBot": {
+    "partial": 655,
+    "allowed": 243,
+    "none": 24,
+    "blocked": 26,
+    "unreadable": 7,
+    "ok": 924,
+    "blocked_pct": 2.8,
+    "blocked_ci": [
+     1.9,
+     4.1
+    ],
+    "blocked_or_partial_pct": 73.7,
+    "named": 171,
+    "named_pct": 18.5,
+    "blocked_pct_none_as_open": 2.7
+   },
+   "CCBot": {
+    "partial": 629,
+    "allowed": 204,
+    "none": 24,
+    "blocked": 91,
+    "unreadable": 7,
+    "ok": 924,
+    "blocked_pct": 9.8,
+    "blocked_ci": [
+     8.1,
+     11.9
+    ],
+    "blocked_or_partial_pct": 77.9,
+    "named": 181,
+    "named_pct": 19.6,
+    "blocked_pct_none_as_open": 9.6
+   },
+   "Applebot-Extended": {
+    "partial": 641,
+    "allowed": 210,
+    "none": 24,
+    "blocked": 73,
+    "unreadable": 7,
+    "ok": 924,
+    "blocked_pct": 7.9,
+    "blocked_ci": [
+     6.3,
+     9.8
+    ],
+    "blocked_or_partial_pct": 77.3,
+    "named": 160,
+    "named_pct": 17.3,
+    "blocked_pct_none_as_open": 7.7
+   },
+   "meta-externalagent": {
+    "partial": 647,
+    "allowed": 204,
+    "none": 24,
+    "blocked": 73,
+    "unreadable": 7,
+    "ok": 924,
+    "blocked_pct": 7.9,
+    "blocked_ci": [
+     6.3,
+     9.8
+    ],
+    "blocked_or_partial_pct": 77.9,
+    "named": 151,
+    "named_pct": 16.3,
+    "blocked_pct_none_as_open": 7.7
+   },
+   "Bytespider": {
+    "partial": 616,
+    "allowed": 200,
+    "none": 24,
+    "blocked": 108,
+    "unreadable": 7,
+    "ok": 924,
+    "blocked_pct": 11.7,
+    "blocked_ci": [
+     9.8,
+     13.9
+    ],
+    "blocked_or_partial_pct": 78.4,
+    "named": 159,
+    "named_pct": 17.2,
+    "blocked_pct_none_as_open": 11.4
+   }
+  },
+  "search_only": {
+   "status": {
+    "ok": 840,
+    "none": 27,
+    "unreadable": 23
+   },
+   "GPTBot": {
+    "allowed": 217,
+    "partial": 540,
+    "blocked": 83,
+    "none": 27,
+    "unreadable": 23,
+    "ok": 840,
+    "blocked_pct": 9.9,
+    "blocked_ci": [
+     8.0,
+     12.1
+    ],
+    "blocked_or_partial_pct": 74.2,
+    "named": 211,
+    "named_pct": 25.1,
+    "blocked_pct_none_as_open": 9.6
+   },
+   "OAI-SearchBot": {
+    "allowed": 220,
+    "partial": 602,
+    "none": 27,
+    "blocked": 18,
+    "unreadable": 23,
+    "ok": 840,
+    "blocked_pct": 2.1,
+    "blocked_ci": [
+     1.4,
+     3.4
+    ],
+    "blocked_or_partial_pct": 73.8,
+    "named": 124,
+    "named_pct": 14.8,
+    "blocked_pct_none_as_open": 2.1
+   },
+   "ChatGPT-User": {
+    "allowed": 227,
+    "partial": 587,
+    "none": 27,
+    "blocked": 26,
+    "unreadable": 23,
+    "ok": 840,
+    "blocked_pct": 3.1,
+    "blocked_ci": [
+     2.1,
+     4.5
+    ],
+    "blocked_or_partial_pct": 73.0,
+    "named": 145,
+    "named_pct": 17.3,
+    "blocked_pct_none_as_open": 3.0
+   },
+   "Google-Extended": {
+    "allowed": 209,
+    "partial": 558,
+    "none": 27,
+    "blocked": 73,
+    "unreadable": 23,
+    "ok": 840,
+    "blocked_pct": 8.7,
+    "blocked_ci": [
+     7.0,
+     10.8
+    ],
+    "blocked_or_partial_pct": 75.1,
+    "named": 187,
+    "named_pct": 22.3,
+    "blocked_pct_none_as_open": 8.4
+   },
+   "Googlebot": {
+    "allowed": 212,
+    "partial": 626,
+    "none": 27,
+    "blocked": 2,
+    "unreadable": 23,
+    "ok": 840,
+    "blocked_pct": 0.2,
+    "blocked_ci": [
+     0.1,
+     0.9
+    ],
+    "blocked_or_partial_pct": 74.8,
+    "named": 75,
+    "named_pct": 8.9,
+    "blocked_pct_none_as_open": 0.2
+   },
+   "Bingbot": {
+    "allowed": 213,
+    "partial": 623,
+    "none": 27,
+    "blocked": 4,
+    "unreadable": 23,
+    "ok": 840,
+    "blocked_pct": 0.5,
+    "blocked_ci": [
+     0.2,
+     1.2
+    ],
+    "blocked_or_partial_pct": 74.6,
+    "named": 82,
+    "named_pct": 9.8,
+    "blocked_pct_none_as_open": 0.5
+   },
+   "ClaudeBot": {
+    "allowed": 210,
+    "partial": 545,
+    "none": 27,
+    "blocked": 85,
+    "unreadable": 23,
+    "ok": 840,
+    "blocked_pct": 10.1,
+    "blocked_ci": [
+     8.3,
+     12.3
+    ],
+    "blocked_or_partial_pct": 75.0,
+    "named": 194,
+    "named_pct": 23.1,
+    "blocked_pct_none_as_open": 9.8
+   },
+   "Claude-SearchBot": {
+    "allowed": 207,
+    "partial": 612,
+    "none": 27,
+    "blocked": 21,
+    "unreadable": 23,
+    "ok": 840,
+    "blocked_pct": 2.5,
+    "blocked_ci": [
+     1.6,
+     3.8
+    ],
+    "blocked_or_partial_pct": 75.4,
+    "named": 87,
+    "named_pct": 10.4,
+    "blocked_pct_none_as_open": 2.4
+   },
+   "PerplexityBot": {
+    "allowed": 230,
+    "partial": 581,
+    "none": 27,
+    "blocked": 29,
+    "unreadable": 23,
+    "ok": 840,
+    "blocked_pct": 3.5,
+    "blocked_ci": [
+     2.4,
+     4.9
+    ],
+    "blocked_or_partial_pct": 72.6,
+    "named": 152,
+    "named_pct": 18.1,
+    "blocked_pct_none_as_open": 3.3
+   },
+   "CCBot": {
+    "allowed": 190,
+    "partial": 550,
+    "blocked": 100,
+    "none": 27,
+    "unreadable": 23,
+    "ok": 840,
+    "blocked_pct": 11.9,
+    "blocked_ci": [
+     9.9,
+     14.3
+    ],
+    "blocked_or_partial_pct": 77.4,
+    "named": 168,
+    "named_pct": 20.0,
+    "blocked_pct_none_as_open": 11.5
+   },
+   "Applebot-Extended": {
+    "allowed": 194,
+    "partial": 560,
+    "blocked": 86,
+    "none": 27,
+    "unreadable": 23,
+    "ok": 840,
+    "blocked_pct": 10.2,
+    "blocked_ci": [
+     8.4,
+     12.5
+    ],
+    "blocked_or_partial_pct": 76.9,
+    "named": 152,
+    "named_pct": 18.1,
+    "blocked_pct_none_as_open": 9.9
+   },
+   "meta-externalagent": {
+    "allowed": 189,
+    "partial": 576,
+    "none": 27,
+    "blocked": 75,
+    "unreadable": 23,
+    "ok": 840,
+    "blocked_pct": 8.9,
+    "blocked_ci": [
+     7.2,
+     11.0
+    ],
+    "blocked_or_partial_pct": 77.5,
+    "named": 138,
+    "named_pct": 16.4,
+    "blocked_pct_none_as_open": 8.7
+   },
+   "Bytespider": {
+    "allowed": 188,
+    "partial": 539,
+    "none": 27,
+    "blocked": 113,
+    "unreadable": 23,
+    "ok": 840,
+    "blocked_pct": 13.5,
+    "blocked_ci": [
+     11.3,
+     15.9
+    ],
+    "blocked_or_partial_pct": 77.6,
+    "named": 146,
+    "named_pct": 17.4,
+    "blocked_pct_none_as_open": 13.0
+   }
+  },
+  "search_and_cited": {
+   "status": {
+    "ok": 554,
+    "none": 8
+   },
+   "GPTBot": {
+    "partial": 399,
+    "allowed": 131,
+    "blocked": 24,
+    "none": 8,
+    "ok": 554,
+    "blocked_pct": 4.3,
+    "blocked_ci": [
+     2.9,
+     6.4
+    ],
+    "blocked_or_partial_pct": 76.4,
+    "named": 150,
+    "named_pct": 27.1,
+    "blocked_pct_none_as_open": 4.3
+   },
+   "OAI-SearchBot": {
+    "partial": 414,
+    "allowed": 137,
+    "blocked": 3,
+    "none": 8,
+    "ok": 554,
+    "blocked_pct": 0.5,
+    "blocked_ci": [
+     0.2,
+     1.6
+    ],
+    "blocked_or_partial_pct": 75.3,
+    "named": 119,
+    "named_pct": 21.5,
+    "blocked_pct_none_as_open": 0.5
+   },
+   "ChatGPT-User": {
+    "partial": 411,
+    "allowed": 135,
+    "blocked": 8,
+    "none": 8,
+    "ok": 554,
+    "blocked_pct": 1.4,
+    "blocked_ci": [
+     0.7,
+     2.8
+    ],
+    "blocked_or_partial_pct": 75.6,
+    "named": 120,
+    "named_pct": 21.7,
+    "blocked_pct_none_as_open": 1.4
+   },
+   "Google-Extended": {
+    "partial": 406,
+    "allowed": 130,
+    "blocked": 18,
+    "none": 8,
+    "ok": 554,
+    "blocked_pct": 3.2,
+    "blocked_ci": [
+     2.1,
+     5.1
+    ],
+    "blocked_or_partial_pct": 76.5,
+    "named": 123,
+    "named_pct": 22.2,
+    "blocked_pct_none_as_open": 3.2
+   },
+   "Googlebot": {
+    "partial": 439,
+    "allowed": 114,
+    "none": 8,
+    "blocked": 1,
+    "ok": 554,
+    "blocked_pct": 0.2,
+    "blocked_ci": [
+     0.0,
+     1.0
+    ],
+    "blocked_or_partial_pct": 79.4,
+    "named": 48,
+    "named_pct": 8.7,
+    "blocked_pct_none_as_open": 0.2
+   },
+   "Bingbot": {
+    "partial": 433,
+    "allowed": 120,
+    "none": 8,
+    "blocked": 1,
+    "ok": 554,
+    "blocked_pct": 0.2,
+    "blocked_ci": [
+     0.0,
+     1.0
+    ],
+    "blocked_or_partial_pct": 78.3,
+    "named": 65,
+    "named_pct": 11.7,
+    "blocked_pct_none_as_open": 0.2
+   },
+   "ClaudeBot": {
+    "partial": 400,
+    "allowed": 131,
+    "blocked": 23,
+    "none": 8,
+    "ok": 554,
+    "blocked_pct": 4.2,
+    "blocked_ci": [
+     2.8,
+     6.2
+    ],
+    "blocked_or_partial_pct": 76.4,
+    "named": 141,
+    "named_pct": 25.5,
+    "blocked_pct_none_as_open": 4.1
+   },
+   "Claude-SearchBot": {
+    "partial": 429,
+    "allowed": 119,
+    "blocked": 6,
+    "none": 8,
+    "ok": 554,
+    "blocked_pct": 1.1,
+    "blocked_ci": [
+     0.5,
+     2.3
+    ],
+    "blocked_or_partial_pct": 78.5,
+    "named": 80,
+    "named_pct": 14.4,
+    "blocked_pct_none_as_open": 1.1
+   },
+   "PerplexityBot": {
+    "partial": 406,
+    "allowed": 139,
+    "blocked": 9,
+    "none": 8,
+    "ok": 554,
+    "blocked_pct": 1.6,
+    "blocked_ci": [
+     0.9,
+     3.1
+    ],
+    "blocked_or_partial_pct": 74.9,
+    "named": 132,
+    "named_pct": 23.8,
+    "blocked_pct_none_as_open": 1.6
+   },
+   "CCBot": {
+    "partial": 403,
+    "allowed": 111,
+    "blocked": 40,
+    "none": 8,
+    "ok": 554,
+    "blocked_pct": 7.2,
+    "blocked_ci": [
+     5.3,
+     9.7
+    ],
+    "blocked_or_partial_pct": 80.0,
+    "named": 113,
+    "named_pct": 20.4,
+    "blocked_pct_none_as_open": 7.1
+   },
+   "Applebot-Extended": {
+    "partial": 409,
+    "allowed": 118,
+    "blocked": 27,
+    "none": 8,
+    "ok": 554,
+    "blocked_pct": 4.9,
+    "blocked_ci": [
+     3.4,
+     7.0
+    ],
+    "blocked_or_partial_pct": 78.7,
+    "named": 106,
+    "named_pct": 19.1,
+    "blocked_pct_none_as_open": 4.8
+   },
+   "meta-externalagent": {
+    "partial": 408,
+    "allowed": 113,
+    "blocked": 33,
+    "none": 8,
+    "ok": 554,
+    "blocked_pct": 6.0,
+    "blocked_ci": [
+     4.3,
+     8.2
+    ],
+    "blocked_or_partial_pct": 79.6,
+    "named": 100,
+    "named_pct": 18.1,
+    "blocked_pct_none_as_open": 5.9
+   },
+   "Bytespider": {
+    "partial": 396,
+    "allowed": 103,
+    "blocked": 55,
+    "none": 8,
+    "ok": 554,
+    "blocked_pct": 9.9,
+    "blocked_ci": [
+     7.7,
+     12.7
+    ],
+    "blocked_or_partial_pct": 81.4,
+    "named": 101,
+    "named_pct": 18.2,
+    "blocked_pct_none_as_open": 9.8
+   }
+  }
+ },
+ "m1_cited_vs_search_only": {
+  "GPTBot": {
+   "cited_blocked": 52,
+   "cited_n": 1469,
+   "search_only_blocked": 83,
+   "search_only_n": 840,
+   "diff_pts": -6.4,
+   "fisher_p": 0.0,
+   "fisher_p_none_as_open": 0.0
+  },
+  "OAI-SearchBot": {
+   "cited_blocked": 4,
+   "cited_n": 1469,
+   "search_only_blocked": 18,
+   "search_only_n": 840,
+   "diff_pts": -1.8,
+   "fisher_p": 0.0,
+   "fisher_p_none_as_open": 0.0
+  },
+  "ChatGPT-User": {
+   "cited_blocked": 11,
+   "cited_n": 1469,
+   "search_only_blocked": 26,
+   "search_only_n": 840,
+   "diff_pts": -2.4,
+   "fisher_p": 0.0,
+   "fisher_p_none_as_open": 0.0
+  },
+  "Google-Extended": {
+   "cited_blocked": 36,
+   "cited_n": 1469,
+   "search_only_blocked": 73,
+   "search_only_n": 840,
+   "diff_pts": -6.2,
+   "fisher_p": 0.0,
+   "fisher_p_none_as_open": 0.0
+  },
+  "Googlebot": {
+   "cited_blocked": 2,
+   "cited_n": 1469,
+   "search_only_blocked": 2,
+   "search_only_n": 840,
+   "diff_pts": -0.1,
+   "fisher_p": 0.6251,
+   "fisher_p_none_as_open": 0.6288
+  },
+  "Bingbot": {
+   "cited_blocked": 2,
+   "cited_n": 1469,
+   "search_only_blocked": 4,
+   "search_only_n": 840,
+   "diff_pts": -0.4,
+   "fisher_p": 0.1987,
+   "fisher_p_none_as_open": 0.2016
+  },
+  "ClaudeBot": {
+   "cited_blocked": 48,
+   "cited_n": 1469,
+   "search_only_blocked": 85,
+   "search_only_n": 840,
+   "diff_pts": -6.8,
+   "fisher_p": 0.0,
+   "fisher_p_none_as_open": 0.0
+  },
+  "Claude-SearchBot": {
+   "cited_blocked": 8,
+   "cited_n": 1469,
+   "search_only_blocked": 21,
+   "search_only_n": 840,
+   "diff_pts": -2.0,
+   "fisher_p": 0.0001,
+   "fisher_p_none_as_open": 0.0001
+  },
+  "PerplexityBot": {
+   "cited_blocked": 13,
+   "cited_n": 1469,
+   "search_only_blocked": 29,
+   "search_only_n": 840,
+   "diff_pts": -2.6,
+   "fisher_p": 0.0,
+   "fisher_p_none_as_open": 0.0
+  },
+  "CCBot": {
+   "cited_blocked": 80,
+   "cited_n": 1469,
+   "search_only_blocked": 100,
+   "search_only_n": 840,
+   "diff_pts": -6.5,
+   "fisher_p": 0.0,
+   "fisher_p_none_as_open": 0.0
+  },
+  "Applebot-Extended": {
+   "cited_blocked": 56,
+   "cited_n": 1469,
+   "search_only_blocked": 86,
+   "search_only_n": 840,
+   "diff_pts": -6.4,
+   "fisher_p": 0.0,
+   "fisher_p_none_as_open": 0.0
+  },
+  "meta-externalagent": {
+   "cited_blocked": 61,
+   "cited_n": 1469,
+   "search_only_blocked": 75,
+   "search_only_n": 840,
+   "diff_pts": -4.7,
+   "fisher_p": 0.0,
+   "fisher_p_none_as_open": 0.0
+  },
+  "Bytespider": {
+   "cited_blocked": 104,
+   "cited_n": 1469,
+   "search_only_blocked": 113,
+   "search_only_n": 840,
+   "diff_pts": -6.4,
+   "fisher_p": 0.0,
+   "fisher_p_none_as_open": 0.0
+  }
+ },
+ "m2_gemini": {
+  "Google-Extended": {
+   "domains_blocked": 6,
+   "domains_blocked_or_partial": 531,
+   "domains_ok": 767,
+   "rows": 2163,
+   "rows_to_blocked": 102,
+   "rows_to_blocked_pct": 4.7,
+   "rows_to_blocked_or_partial": 1656,
+   "rows_to_blocked_or_partial_pct": 76.6,
+   "blocked_domains": [
+    "reddit.com",
+    "visionlabs.com",
+    "stockio.com",
+    "applyre.com",
+    "123rf.com",
+    "business-software.com"
+   ],
+   "top_blocked": [
+    [
+     "reddit.com",
+     93
+    ],
+    [
+     "visionlabs.com",
+     2
+    ],
+    [
+     "stockio.com",
+     2
+    ],
+    [
+     "applyre.com",
+     2
+    ],
+    [
+     "123rf.com",
+     2
+    ],
+    [
+     "business-software.com",
+     1
+    ]
+   ]
+  },
+  "Googlebot": {
+   "domains_blocked": 2,
+   "domains_blocked_or_partial": 562,
+   "domains_ok": 767,
+   "rows": 2163,
+   "rows_to_blocked": 94,
+   "rows_to_blocked_pct": 4.3,
+   "rows_to_blocked_or_partial": 1731,
+   "rows_to_blocked_or_partial_pct": 80.0,
+   "blocked_domains": [
+    "reddit.com",
+    "business-software.com"
+   ],
+   "top_blocked": [
+    [
+     "reddit.com",
+     93
+    ],
+    [
+     "business-software.com",
+     1
+    ]
+   ]
+  }
+ },
+ "m3_copilot": {
+  "Bingbot": {
+   "domains_blocked": 1,
+   "domains_blocked_or_partial": 688,
+   "domains_ok": 917,
+   "rows": 4351,
+   "rows_to_blocked": 10,
+   "rows_to_blocked_pct": 0.2,
+   "rows_to_blocked_or_partial": 3541,
+   "rows_to_blocked_or_partial_pct": 81.4,
+   "blocked_domains": [
+    "reddit.com"
+   ],
+   "top_blocked": [
+    [
+     "reddit.com",
+     10
+    ]
+   ]
+  },
+  "GPTBot": {
+   "domains_blocked": 43,
+   "domains_blocked_or_partial": 667,
+   "domains_ok": 917,
+   "rows": 4351,
+   "rows_to_blocked": 330,
+   "rows_to_blocked_pct": 7.6,
+   "rows_to_blocked_or_partial": 3466,
+   "rows_to_blocked_or_partial_pct": 79.7,
+   "blocked_domains": [
+    "forbes.com",
+    "comparitech.com",
+    "pcworld.com",
+    "yahoo.com",
+    "money.com",
+    "reddit.com",
+    "trustedreviews.com",
+    "fool.com",
+    "techshout.com",
+    "solutionsreview.com",
+    "consumerreports.org",
+    "trustradius.com",
+    "llcuniversity.com",
+    "startupsavant.com",
+    "alphonsolabs.com",
+    "techwench.com",
+    "linuxlinks.com",
+    "photutorial.com",
+    "6smarketers.com",
+    "mockuphq.com",
+    "resource.fyi",
+    "circlesaasboard.com",
+    "digitaltrends.com",
+    "medicalnewstoday.com",
+    "linkedin.com",
+    "founden.ai",
+    "fastwork.com",
+    "amazon.com",
+    "coffeeness.de",
+    "bbcgoodfood.com",
+    "comparisonhost.com",
+    "techtimes.com",
+    "reviewed.com",
+    "newsweek.com",
+    "branchspot.com",
+    "impressivemagazine.com",
+    "productanalyticstools.com",
+    "nytimes.com",
+    "classcentral.com",
+    "vpsrated.com",
+    "outsideonline.com",
+    "phoneservice.com",
+    "stackmatix.com"
+   ],
+   "top_blocked": [
+    [
+     "forbes.com",
+     161
+    ],
+    [
+     "comparitech.com",
+     16
+    ],
+    [
+     "pcworld.com",
+     12
+    ],
+    [
+     "yahoo.com",
+     11
+    ],
+    [
+     "money.com",
+     10
+    ],
+    [
+     "reddit.com",
+     10
+    ],
+    [
+     "trustedreviews.com",
+     8
+    ],
+    [
+     "fool.com",
+     8
+    ],
+    [
+     "techshout.com",
+     6
+    ],
+    [
+     "solutionsreview.com",
+     5
+    ],
+    [
+     "consumerreports.org",
+     5
+    ],
+    [
+     "trustradius.com",
+     5
+    ],
+    [
+     "llcuniversity.com",
+     5
+    ],
+    [
+     "startupsavant.com",
+     4
+    ],
+    [
+     "alphonsolabs.com",
+     4
+    ]
+   ]
+  },
+  "OAI-SearchBot": {
+   "domains_blocked": 3,
+   "domains_blocked_or_partial": 664,
+   "domains_ok": 917,
+   "rows": 4351,
+   "rows_to_blocked": 13,
+   "rows_to_blocked_pct": 0.3,
+   "rows_to_blocked_or_partial": 3210,
+   "rows_to_blocked_or_partial_pct": 73.8,
+   "blocked_domains": [
+    "reddit.com",
+    "amazon.com",
+    "nytimes.com"
+   ],
+   "top_blocked": [
+    [
+     "reddit.com",
+     10
+    ],
+    [
+     "amazon.com",
+     2
+    ],
+    [
+     "nytimes.com",
+     1
+    ]
+   ]
+  }
+ },
+ "m4_pages": {
+  "gemini|Google-Extended": {
+   "pages": 1282,
+   "checked": 1279,
+   "disallowed": 70,
+   "disallowed_pct": 5.5,
+   "ci": [
+    4.4,
+    6.9
+   ],
+   "unreadable": 3,
+   "unfetched": 0,
+   "examples": [
+    "business-software.com/blog/best-accounting-software-small-business",
+    "reddit.com/r/AIAppsDevelopment/comments/1tpx8v9/top_10_ai_voice_agent_development_companies_in",
+    "reddit.com/r/AIReceptionists/comments/1sut0a1/i_compared_every_ai_answering_service_for_small",
+    "reddit.com/r/Accounting/comments/1tx4u6l/what_is_the_best_accounting_software_2026_for",
+    "reddit.com/r/AskRunningShoeGeeks/comments/1vevcuo/need_helpadvice_finding_a_stable_neutral_wide",
+    "reddit.com/r/BuyItForLife/comments/1e4mcy2/moccamaster_coffee_maker",
+    "reddit.com/r/BuyItForLifeUSA/comments/1scs4bk/best_blender_2026_i_spent_3_weeks_hunting_for_a",
+    "reddit.com/r/CRM/comments/1wjan5a/best_crms_for_realtors_real_estate_agents_in_2026",
+    "reddit.com/r/CRM/comments/1y5t7zx/best_crm_for_small_businesses",
+    "reddit.com/r/Coffee/comments/1t93ie/atk_took_a_look_at_the_best_drip_coffee_makers",
+    "reddit.com/r/Cooking/comments/ojvg2d/best_air_fryer",
+    "reddit.com/r/Domains/comments/1vcnles/whats_the_best_and_cheapest_domain_registrar",
+    "reddit.com/r/EcommerceWebsite/comments/1wov4zz/what_are_the_best_ecommerce_platforms_in_2026_for",
+    "reddit.com/r/GrowthHacking/comments/1wseiro/trying_to_choose_the_best_heatmap_software_2026",
+    "reddit.com/r/HTML/comments/1rbqsty/any_tools_for_creating_static_sites_in_2026",
+    "reddit.com/r/Hosting_World/comments/1sepefw/5_cloud_providers_that_actually_give_you_the_most",
+    "reddit.com/r/IdentityManagement/comments/1qoceho/2026_best_iam_software_where_to_find",
+    "reddit.com/r/JamesHoffmann/comments/1wlhuzd/best_coffee_maker_in_2026_for_someone_who_wants",
+    "reddit.com/r/JustForHome/comments/1wdjplo/best_office_chairs_reddit_users_recommend_for_2026",
+    "reddit.com/r/LaptopForStudent/comments/1rctv9v/best_laptops_for_college_students_2026_everything",
+    "reddit.com/r/PocketGuard/comments/1vgi88f/best_budgeting_apps_2026_the_honest_reddit",
+    "reddit.com/r/ProxyEngineering/comments/1x078to/ive_tested_a_bunch_of_proxy_providers_recently",
+    "reddit.com/r/RecruitmentAgencies/comments/1v1g68h/whats_your_recruitment_tool_stack_in_2026",
+    "reddit.com/r/RemoteJobseekers/comments/1v8xudm/best_job_search_sites_that_actually_work_in_2026",
+    "reddit.com/r/SaaS/comments/1oxvxhq/what_is_the_best_tool_for_b2b_cold_outreach_email",
+    "reddit.com/r/SelfHosting/comments/1rmplbt/best_vps_providers_and_hosting_recommendations",
+    "reddit.com/r/Software_Finder/comments/1vx81jc/what_hr_software_are_you_using_in_2026_and_is_it",
+    "reddit.com/r/StandingDesks/comments/1q9v2ks/best_standing_desks_in_2026_so_far",
+    "reddit.com/r/WebScrapingInsider/comments/1stguri/what_are_the_best_ai_web_scraping_tools_in_2026",
+    "reddit.com/r/WorkoutRoutines/comments/1rpsqpu/free_workout_apps_that_are_actually_worth_the",
+    "reddit.com/r/aiToolForBusiness/comments/1v7z218/which_ai_tools_are_worth_using_for_social_media",
+    "reddit.com/r/computer/comments/1pkxd42/whats_a_good_laptop_for_a_college_student_on_a",
+    "reddit.com/r/culinary/comments/1qsrpgw/what_blender_do_you_recommend_for_daily_use_in",
+    "reddit.com/r/datingoverforty/comments/1t4hwlz/2026_dating_app_megathread",
+    "reddit.com/r/degoogle/comments/1u3pp1r/gmail_alternatives_for_business_email_whats",
+    "reddit.com/r/design_critiques/comments/1vvaow5/can_you_recommend_a_reliable_logo_maker_online_i",
+    "reddit.com/r/digitalnomad/comments/1xmsgf7/which_service_should_i_use_please_recommend_the",
+    "reddit.com/r/freelancing/comments/1vtg63f/what_are_the_best_sites_to_get_freelance_work_in",
+    "reddit.com/r/growmybusiness/comments/1snvk2y/who_are_the_top_seo_agencies_right_now_that",
+    "reddit.com/r/instructionaldesign/comments/1q4mbij/for_2026_which_lms_platforms_are_peaking_your"
+   ]
+  },
+  "gemini|Googlebot": {
+   "pages": 1282,
+   "checked": 1279,
+   "disallowed": 67,
+   "disallowed_pct": 5.2,
+   "ci": [
+    4.1,
+    6.6
+   ],
+   "unreadable": 3,
+   "unfetched": 0,
+   "examples": [
+    "business-software.com/blog/best-accounting-software-small-business",
+    "reddit.com/r/AIAppsDevelopment/comments/1tpx8v9/top_10_ai_voice_agent_development_companies_in",
+    "reddit.com/r/AIReceptionists/comments/1sut0a1/i_compared_every_ai_answering_service_for_small",
+    "reddit.com/r/Accounting/comments/1tx4u6l/what_is_the_best_accounting_software_2026_for",
+    "reddit.com/r/AskRunningShoeGeeks/comments/1vevcuo/need_helpadvice_finding_a_stable_neutral_wide",
+    "reddit.com/r/BuyItForLife/comments/1e4mcy2/moccamaster_coffee_maker",
+    "reddit.com/r/BuyItForLifeUSA/comments/1scs4bk/best_blender_2026_i_spent_3_weeks_hunting_for_a",
+    "reddit.com/r/CRM/comments/1wjan5a/best_crms_for_realtors_real_estate_agents_in_2026",
+    "reddit.com/r/CRM/comments/1y5t7zx/best_crm_for_small_businesses",
+    "reddit.com/r/Coffee/comments/1t93ie/atk_took_a_look_at_the_best_drip_coffee_makers",
+    "reddit.com/r/Cooking/comments/ojvg2d/best_air_fryer",
+    "reddit.com/r/Domains/comments/1vcnles/whats_the_best_and_cheapest_domain_registrar",
+    "reddit.com/r/EcommerceWebsite/comments/1wov4zz/what_are_the_best_ecommerce_platforms_in_2026_for",
+    "reddit.com/r/GrowthHacking/comments/1wseiro/trying_to_choose_the_best_heatmap_software_2026",
+    "reddit.com/r/HTML/comments/1rbqsty/any_tools_for_creating_static_sites_in_2026",
+    "reddit.com/r/Hosting_World/comments/1sepefw/5_cloud_providers_that_actually_give_you_the_most",
+    "reddit.com/r/IdentityManagement/comments/1qoceho/2026_best_iam_software_where_to_find",
+    "reddit.com/r/JamesHoffmann/comments/1wlhuzd/best_coffee_maker_in_2026_for_someone_who_wants",
+    "reddit.com/r/JustForHome/comments/1wdjplo/best_office_chairs_reddit_users_recommend_for_2026",
+    "reddit.com/r/LaptopForStudent/comments/1rctv9v/best_laptops_for_college_students_2026_everything",
+    "reddit.com/r/PocketGuard/comments/1vgi88f/best_budgeting_apps_2026_the_honest_reddit",
+    "reddit.com/r/ProxyEngineering/comments/1x078to/ive_tested_a_bunch_of_proxy_providers_recently",
+    "reddit.com/r/RecruitmentAgencies/comments/1v1g68h/whats_your_recruitment_tool_stack_in_2026",
+    "reddit.com/r/RemoteJobseekers/comments/1v8xudm/best_job_search_sites_that_actually_work_in_2026",
+    "reddit.com/r/SaaS/comments/1oxvxhq/what_is_the_best_tool_for_b2b_cold_outreach_email",
+    "reddit.com/r/SelfHosting/comments/1rmplbt/best_vps_providers_and_hosting_recommendations",
+    "reddit.com/r/Software_Finder/comments/1vx81jc/what_hr_software_are_you_using_in_2026_and_is_it",
+    "reddit.com/r/StandingDesks/comments/1q9v2ks/best_standing_desks_in_2026_so_far",
+    "reddit.com/r/WebScrapingInsider/comments/1stguri/what_are_the_best_ai_web_scraping_tools_in_2026",
+    "reddit.com/r/WorkoutRoutines/comments/1rpsqpu/free_workout_apps_that_are_actually_worth_the",
+    "reddit.com/r/aiToolForBusiness/comments/1v7z218/which_ai_tools_are_worth_using_for_social_media",
+    "reddit.com/r/computer/comments/1pkxd42/whats_a_good_laptop_for_a_college_student_on_a",
+    "reddit.com/r/culinary/comments/1qsrpgw/what_blender_do_you_recommend_for_daily_use_in",
+    "reddit.com/r/datingoverforty/comments/1t4hwlz/2026_dating_app_megathread",
+    "reddit.com/r/degoogle/comments/1u3pp1r/gmail_alternatives_for_business_email_whats",
+    "reddit.com/r/design_critiques/comments/1vvaow5/can_you_recommend_a_reliable_logo_maker_online_i",
+    "reddit.com/r/digitalnomad/comments/1xmsgf7/which_service_should_i_use_please_recommend_the",
+    "reddit.com/r/freelancing/comments/1vtg63f/what_are_the_best_sites_to_get_freelance_work_in",
+    "reddit.com/r/growmybusiness/comments/1snvk2y/who_are_the_top_seo_agencies_right_now_that",
+    "reddit.com/r/instructionaldesign/comments/1q4mbij/for_2026_which_lms_platforms_are_peaking_your"
+   ]
+  },
+  "copilot_search|Bingbot": {
+   "pages": 2141,
+   "checked": 2141,
+   "disallowed": 19,
+   "disallowed_pct": 0.9,
+   "ci": [
+    0.6,
+    1.4
+   ],
+   "unreadable": 0,
+   "unfetched": 0,
+   "examples": [
+    "bing.com/search?q=ALTA+Language+Services&filters=local_ypid%3A%22YN7F4C21F064E3BECD%22",
+    "bing.com/search?q=AnswerMTI&filters=local_ypid%3A%22YN7499377AF23278FD%22",
+    "bing.com/search?q=Answering+Service+Care&filters=local_ypid%3A%22YNE1CEC0F30682FF0%22",
+    "bing.com/search?q=Berkshire+Receptionists&filters=local_ypid%3A%22YNC0262A5036D5A223%22",
+    "bing.com/search?q=Easybee+Answering+Service&filters=local_ypid%3A%22YN7963A1748625F07D%22",
+    "bing.com/search?q=Global+Response&filters=local_ypid%3A%22YNABA34350DDE1EDA1%22",
+    "bing.com/search?q=JR+Language+Translation+Services%2C+Inc.&filters=local_ypid%3A%22YNB3FD6FDF64063372%22",
+    "bing.com/search?q=Languages+Unlimited%2C+LLC&filters=local_ypid%3A%22YN5ADD491F2B0843DF%22",
+    "bing.com/search?q=MAP+Communications&filters=local_ypid%3A%22YN868BC7351285313%22",
+    "bing.com/search?q=Moneypenny+US&filters=local_ypid%3A%22YNCE35453D81BAD5A4%22",
+    "bing.com/search?q=ONE+Language+Services&filters=local_ypid%3A%22YN5FAC269EEBAE81F%22",
+    "bing.com/search?q=The+Perfect+Answer+%3A+Telephone+Answering+Service+Atlanta%2C+Georgia&filters=local_ypid%3A%22YN43C0EDF67F83A0E5%22",
+    "bing.com/search?q=TransPerfect&filters=local_ypid%3A%22YN8EA6B0639DCE4AE6%22",
+    "quickbooks.intuit.com/oa/payroll/core",
+    "reddit.com/r/browsers/comments/1bznjr8/what_is_the_best_web_browser",
+    "reddit.com/r/git/comments/1bjogze/7_popular_git_clients_for_windows",
+    "reddit.com/r/investingforbeginners/comments/16pkqnv/what_is_the_best_investing_app",
+    "reddit.com/r/jobs/comments/18wzqxe/what_job_sites_is_everyone_using",
+    "reddit.com/r/node/comments/watxjx/what_are_popular_orms_for_nodejs"
+   ]
+  }
+ },
+ "m5": {
+  "google>gemini|Google-Extended": {
+   "domain": {
+    "blocked": [
+     1,
+     58
+    ],
+    "not_blocked": [
+     173,
+     866
+    ],
+    "none": [
+     4,
+     24
+    ],
+    "blocked_pct": 1.7,
+    "not_blocked_pct": 20.0,
+    "blocked_ci": [
+     0.3,
+     9.1
+    ],
+    "not_blocked_ci": [
+     17.4,
+     22.8
+    ],
+    "fisher_p": 0.0001,
+    "fisher_p_none_as_open": 0.0001,
+    "blocked_cited": [
+     "reddit.com"
+    ],
+    "blocked_not_cited": [
+     "50languages.com",
+     "abc27.com",
+     "abcnews.com",
+     "amazon.com",
+     "analyticssteps.com",
+     "aol.com",
+     "architecturaldigest.com",
+     "bardeen.ai",
+     "bonappetit.com",
+     "bootstrapbrain.com",
+     "buzzfeed.com",
+     "citiesagencies.com",
+     "clinicadvisor.com",
+     "comparitech.com",
+     "consumerreports.org",
+     "daveyandkrista.com",
+     "demandtalk.com",
+     "designorbital.com",
+     "elandersamericas.com",
+     "fortunly.com",
+     "foxnews.com",
+     "freebiesmockup.com",
+     "freedomtoascend.com",
+     "gigpilotai.com",
+     "gizmolore.com",
+     "gq.com",
+     "hackernoon.com",
+     "huffpost.com",
+     "inkl.com",
+     "innovation-village.com",
+     "insurancegroupusa.com",
+     "jamwise.org",
+     "linkedin.com",
+     "metaoption.com",
+     "news5cleveland.com",
+     "nytimes.com",
+     "oxtrys.com",
+     "pinterest.com",
+     "pix11.com",
+     "popularwow.com",
+     "productsstorebase.org",
+     "propertynest.com",
+     "refinery29.com",
+     "resetera.com",
+     "review42.com",
+     "saveloom.com",
+     "seofutureidea.com",
+     "sslshopper.com",
+     "startupsavant.com",
+     "stocksnap.io",
+     "teamleasedigital.global",
+     "thetimes.com",
+     "ventureradar.com",
+     "wired.com",
+     "xda-developers.com",
+     "yahoo.com",
+     "yourstory.com"
+    ]
+   },
+   "prompt": {
+    "blocked": [
+     35,
+     179
+    ],
+    "not_blocked": [
+     205,
+     1293
+    ],
+    "none": [
+     4,
+     27
+    ],
+    "blocked_pct": 19.6,
+    "not_blocked_pct": 15.9,
+    "blocked_ci": [
+     14.4,
+     26.0
+    ],
+    "not_blocked_ci": [
+     14.0,
+     17.9
+    ],
+    "fisher_p": 0.2344,
+    "prompts": 160
+   }
+  },
+  "google>gemini|Googlebot": {
+   "domain": {
+    "blocked": [
+     1,
+     2
+    ],
+    "not_blocked": [
+     173,
+     922
+    ],
+    "none": [
+     4,
+     24
+    ],
+    "blocked_pct": 50.0,
+    "not_blocked_pct": 18.8,
+    "blocked_ci": [
+     9.5,
+     90.5
+    ],
+    "not_blocked_ci": [
+     16.4,
+     21.4
+    ],
+    "fisher_p": 0.3413,
+    "fisher_p_none_as_open": 0.3404,
+    "blocked_cited": [
+     "reddit.com"
+    ],
+    "blocked_not_cited": [
+     "seofutureidea.com"
+    ]
+   },
+   "prompt": {
+    "blocked": [
+     35,
+     91
+    ],
+    "not_blocked": [
+     205,
+     1381
+    ],
+    "none": [
+     4,
+     27
+    ],
+    "blocked_pct": 38.5,
+    "not_blocked_pct": 14.8,
+    "blocked_ci": [
+     29.1,
+     48.7
+    ],
+    "not_blocked_ci": [
+     13.1,
+     16.8
+    ],
+    "fisher_p": 0.0,
+    "prompts": 160
+   }
+  },
+  "bing>copilot|Bingbot": {
+   "domain": {
+    "blocked": [
+     1,
+     2
+    ],
+    "not_blocked": [
+     380,
+     606
+    ],
+    "none": [
+     5,
+     16
+    ],
+    "blocked_pct": 50.0,
+    "not_blocked_pct": 62.7,
+    "blocked_ci": [
+     9.5,
+     90.5
+    ],
+    "not_blocked_ci": [
+     58.8,
+     66.5
+    ],
+    "fisher_p": 1.0,
+    "fisher_p_none_as_open": 1.0,
+    "blocked_cited": [
+     "reddit.com"
+    ],
+    "blocked_not_cited": [
+     "wordreference.com"
+    ]
+   },
+   "prompt": {
+    "blocked": [
+     1,
+     17
+    ],
+    "not_blocked": [
+     717,
+     1267
+    ],
+    "none": [
+     4,
+     21
+    ],
+    "blocked_pct": 5.9,
+    "not_blocked_pct": 56.6,
+    "blocked_ci": [
+     1.0,
+     27.0
+    ],
+    "not_blocked_ci": [
+     53.8,
+     59.3
+    ],
+    "fisher_p": 0.0,
+    "prompts": 160
+   }
+  },
+  "bing>copilot|GPTBot": {
+   "domain": {
+    "blocked": [
+     19,
+     48
+    ],
+    "not_blocked": [
+     362,
+     560
+    ],
+    "none": [
+     5,
+     16
+    ],
+    "blocked_pct": 39.6,
+    "not_blocked_pct": 64.6,
+    "blocked_ci": [
+     27.0,
+     53.7
+    ],
+    "not_blocked_ci": [
+     60.6,
+     68.5
+    ],
+    "fisher_p": 0.0009,
+    "fisher_p_none_as_open": 0.0017,
+    "blocked_cited": [
+     "bbcgoodfood.com",
+     "comparitech.com",
+     "consumerreports.org",
+     "fastwork.com",
+     "forbes.com",
+     "linkedin.com",
+     "medicalnewstoday.com",
+     "mockuphq.com",
+     "money.com",
+     "nytimes.com",
+     "pcworld.com",
+     "productanalyticstools.com",
+     "reddit.com",
+     "resource.fyi",
+     "solutionsreview.com",
+     "startupsavant.com",
+     "techshout.com",
+     "techwench.com",
+     "trustedreviews.com"
+    ],
+    "blocked_not_cited": [
+     "amazon.in",
+     "articuler.ai",
+     "bankier.pl",
+     "bestwestern.com",
+     "chip.de",
+     "cipherssecurity.com",
+     "cnn.com",
+     "corriere.it",
+     "dictionary.com",
+     "gazzetta.it",
+     "haufe.de",
+     "kitchnadvisor.com",
+     "langmitra.com",
+     "leadsmonky.com",
+     "linguee.co",
+     "linguee.com.br",
+     "moosend.com",
+     "mylifeorganized.net",
+     "on.cc",
+     "premioibest.com",
+     "pwn.pl",
+     "quora.com",
+     "techtudo.com.br",
+     "thebestegypt.com",
+     "thefreedictionary.com",
+     "theruntesters.com",
+     "thesaurus.com",
+     "whatsthebest.co.uk",
+     "wordreference.com"
+    ]
+   },
+   "prompt": {
+    "blocked": [
+     73,
+     155
+    ],
+    "not_blocked": [
+     645,
+     1129
+    ],
+    "none": [
+     4,
+     21
+    ],
+    "blocked_pct": 47.1,
+    "not_blocked_pct": 57.1,
+    "blocked_ci": [
+     39.4,
+     54.9
+    ],
+    "not_blocked_ci": [
+     54.2,
+     60.0
+    ],
+    "fisher_p": 0.0199,
+    "prompts": 160
+   }
+  }
+ },
+ "exploratory_placebo": {
+  "google>gemini|GPTBot": {
+   "domain": {
+    "blocked": [
+     6,
+     71
+    ],
+    "not_blocked": [
+     168,
+     853
+    ],
+    "none": [
+     4,
+     24
+    ],
+    "blocked_pct": 8.5,
+    "not_blocked_pct": 19.7,
+    "blocked_ci": [
+     3.9,
+     17.2
+    ],
+    "not_blocked_ci": [
+     17.2,
+     22.5
+    ],
+    "fisher_p": 0.0175,
+    "fisher_p_none_as_open": 0.0177,
+    "blocked_cited": [
+     "forbes.com",
+     "money.com",
+     "pcworld.com",
+     "recordingnow.com",
+     "reddit.com",
+     "solutionsreview.com"
+    ],
+    "blocked_not_cited": [
+     "1mind.com",
+     "50languages.com",
+     "abc27.com",
+     "abcnews.com",
+     "adpushup.com",
+     "amazon.com",
+     "analyticssteps.com",
+     "aol.com",
+     "bardeen.ai",
+     "bbntimes.com",
+     "bootstrapbrain.com",
+     "buzzfeed.com",
+     "citiesagencies.com",
+     "clinicadvisor.com",
+     "cnn.com",
+     "comparitech.com",
+     "consumerreports.org",
+     "daveyandkrista.com",
+     "demandtalk.com",
+     "designorbital.com",
+     "elandersamericas.com",
+     "flixpatrol.com",
+     "fortunly.com",
+     "foxnews.com",
+     "freebiesmockup.com",
+     "freedomtoascend.com",
+     "gigpilotai.com",
+     "gizmolore.com",
+     "hackernoon.com",
+     "huffpost.com",
+     "inkl.com",
+     "innovation-village.com",
+     "insurancegroupusa.com",
+     "jamwise.org",
+     "linkedin.com",
+     "metaoption.com",
+     "news5cleveland.com",
+     "nytimes.com",
+     "oxtrys.com",
+     "pexels.com",
+     "pinterest.com",
+     "pix11.com",
+     "popularwow.com",
+     "productsstorebase.org",
+     "quora.com",
+     "refinery29.com",
+     "resetera.com",
+     "review42.com",
+     "saveloom.com",
+     "seofutureidea.com",
+     "sharpwriting.net",
+     "sslshopper.com",
+     "startupsavant.com",
+     "stocksnap.io",
+     "teamleasedigital.global",
+     "techadvisor.com",
+     "tenten.co",
+     "tripadvisor.com",
+     "trustradius.com",
+     "ultragamerz.com",
+     "ventureradar.com",
+     "vidyard.com",
+     "xda-developers.com",
+     "yahoo.com",
+     "yourstory.com"
+    ]
+   },
+   "prompt": {
+    "blocked": [
+     45,
+     238
+    ],
+    "not_blocked": [
+     195,
+     1234
+    ],
+    "none": [
+     4,
+     27
+    ],
+    "blocked_pct": 18.9,
+    "not_blocked_pct": 15.8,
+    "blocked_ci": [
+     14.4,
+     24.4
+    ],
+    "not_blocked_ci": [
+     13.9,
+     17.9
+    ],
+    "fisher_p": 0.25,
+    "prompts": 160
+   }
+  },
+  "google>gemini|CCBot": {
+   "domain": {
+    "blocked": [
+     10,
+     91
+    ],
+    "not_blocked": [
+     164,
+     833
+    ],
+    "none": [
+     4,
+     24
+    ],
+    "blocked_pct": 11.0,
+    "not_blocked_pct": 19.7,
+    "blocked_ci": [
+     6.1,
+     19.1
+    ],
+    "not_blocked_ci": [
+     17.1,
+     22.5
+    ],
+    "fisher_p": 0.0475,
+    "fisher_p_none_as_open": 0.0479,
+    "blocked_cited": [
+     "alloysoftware.com",
+     "businessinsider.com",
+     "forbes.com",
+     "gartner.com",
+     "git-tower.com",
+     "money.com",
+     "pcworld.com",
+     "recordingnow.com",
+     "reddit.com",
+     "theguardian.com"
+    ],
+    "blocked_not_cited": [
+     "1mind.com",
+     "50languages.com",
+     "abc27.com",
+     "abcnews.com",
+     "aisdr.com",
+     "amazon.com",
+     "analyticssteps.com",
+     "aol.com",
+     "architecturaldigest.com",
+     "bardeen.ai",
+     "bbntimes.com",
+     "bleepingcomputer.com",
+     "bonappetit.com",
+     "bootstrapbrain.com",
+     "buzzfeed.com",
+     "citiesagencies.com",
+     "clinicadvisor.com",
+     "cnn.com",
+     "comparitech.com",
+     "consumerreports.org",
+     "daveyandkrista.com",
+     "demandtalk.com",
+     "designorbital.com",
+     "elandersamericas.com",
+     "fortunly.com",
+     "foxnews.com",
+     "freebiesmockup.com",
+     "freedomtoascend.com",
+     "geeksforgeeks.org",
+     "gigpilotai.com",
+     "gizmolore.com",
+     "gq.com",
+     "hackernoon.com",
+     "hostscore.net",
+     "huffpost.com",
+     "inkl.com",
+     "innovation-village.com",
+     "insurancegroupusa.com",
+     "jamwise.org",
+     "kontractually.com",
+     "last9.io",
+     "linkedin.com",
+     "metaoption.com",
+     "ninjapromo.io",
+     "nytimes.com",
+     "oxtrys.com",
+     "pexels.com",
+     "pinterest.com",
+     "pix11.com",
+     "popularwow.com",
+     "prezi.com",
+     "productsstorebase.org",
+     "propertynest.com",
+     "quokkalabs.com",
+     "refinery29.com",
+     "review42.com",
+     "saveloom.com",
+     "seofutureidea.com",
+     "servicenow.com",
+     "shiken.ai",
+     "spotsaas.com",
+     "sslshopper.com",
+     "startupsavant.com",
+     "stocksnap.io",
+     "talkandroid.com",
+     "teamleasedigital.global",
+     "techadvisor.com",
+     "tenten.co",
+     "thetimes.com",
+     "tripadvisor.com",
+     "trustradius.com",
+     "ultragamerz.com",
+     "usnews.com",
+     "ventureradar.com",
+     "vidyard.com",
+     "vimeo.com",
+     "webmaxy.co",
+     "wired.com",
+     "xda-developers.com",
+     "yahoo.com",
+     "yourstory.com"
+    ]
+   },
+   "prompt": {
+    "blocked": [
+     58,
+     246
+    ],
+    "not_blocked": [
+     182,
+     1226
+    ],
+    "none": [
+     4,
+     27
+    ],
+    "blocked_pct": 23.6,
+    "not_blocked_pct": 14.8,
+    "blocked_ci": [
+     18.7,
+     29.3
+    ],
+    "not_blocked_ci": [
+     13.0,
+     16.9
+    ],
+    "fisher_p": 0.0012,
+    "prompts": 160
+   }
+  },
+  "bing>copilot|Google-Extended": {
+   "domain": {
+    "blocked": [
+     16,
+     40
+    ],
+    "not_blocked": [
+     365,
+     568
+    ],
+    "none": [
+     5,
+     16
+    ],
+    "blocked_pct": 40.0,
+    "not_blocked_pct": 64.3,
+    "blocked_ci": [
+     26.3,
+     55.4
+    ],
+    "not_blocked_ci": [
+     60.2,
+     68.1
+    ],
+    "fisher_p": 0.0035,
+    "fisher_p_none_as_open": 0.0041,
+    "blocked_cited": [
+     "comparitech.com",
+     "consumerreports.org",
+     "consumersadvocate.org",
+     "fastwork.com",
+     "linkedin.com",
+     "mockuphq.com",
+     "nytimes.com",
+     "productanalyticstools.com",
+     "reddit.com",
+     "resource.fyi",
+     "runnersworld.com",
+     "startupsavant.com",
+     "techshout.com",
+     "techwench.com",
+     "trustedreviews.com",
+     "wired.com"
+    ],
+    "blocked_not_cited": [
+     "amazon.in",
+     "articuler.ai",
+     "bankier.pl",
+     "bestwestern.com",
+     "chatgpt.com",
+     "cipherssecurity.com",
+     "corriere.it",
+     "gazzetta.it",
+     "haufe.de",
+     "kitchnadvisor.com",
+     "langmitra.com",
+     "leadsmonky.com",
+     "linguee.co",
+     "linguee.com.br",
+     "menshealth.com",
+     "mylifeorganized.net",
+     "on.cc",
+     "premioibest.com",
+     "pwn.pl",
+     "techtudo.com.br",
+     "thebestegypt.com",
+     "thefreedictionary.com",
+     "whatsthebest.co.uk",
+     "wordreference.com"
+    ]
+   },
+   "prompt": {
+    "blocked": [
+     20,
+     98
+    ],
+    "not_blocked": [
+     698,
+     1186
+    ],
+    "none": [
+     4,
+     21
+    ],
+    "blocked_pct": 20.4,
+    "not_blocked_pct": 58.9,
+    "blocked_ci": [
+     13.6,
+     29.4
+    ],
+    "not_blocked_ci": [
+     56.0,
+     61.6
+    ],
+    "fisher_p": 0.0,
+    "prompts": 160
+   }
+  },
+  "google>copilot_search_any|Google-Extended": {
+   "blocked": [
+    9,
+    58
+   ],
+   "not_blocked": [
+    173,
+    866
+   ],
+   "blocked_pct": 15.5,
+   "not_blocked_pct": 20.0
+  }
+ },
+ "exploratory_prompt_level_without_reddit": {
+  "google>gemini|Google-Extended": {
+   "blocked": [
+    0,
+    89
+   ],
+   "not_blocked": [
+    205,
+    1293
+   ],
+   "blocked_pct": 0.0,
+   "not_blocked_pct": 15.9,
+   "blocked_ci": [
+    0.0,
+    4.1
+   ],
+   "not_blocked_ci": [
+    14.0,
+    17.9
+   ],
+   "fisher_p": 0.0
+  },
+  "bing>copilot|GPTBot": {
+   "blocked": [
+    72,
+    143
+   ],
+   "not_blocked": [
+    645,
+    1129
+   ],
+   "blocked_pct": 50.3,
+   "not_blocked_pct": 57.1,
+   "blocked_ci": [
+    42.3,
+    58.4
+   ],
+   "not_blocked_ci": [
+    54.2,
+    60.0
+   ],
+   "fisher_p": 0.1288
+  }
+ },
+ "reddit": {
+  "gemini_rows": 93,
+  "copilot_rows": 10,
+  "google_top10_prompts": 90,
+  "bing_top10_prompts": 12,
+  "gemini_answers_ok": null
+ },
+ "exploratory_google_top10_split": {
+  "both": {
+   "n": 52,
+   "gemini": 1,
+   "gemini_pct": 1.9,
+   "copilot": 8,
+   "copilot_pct": 15.4,
+   "gemini_cited": [
+    "reddit.com"
+   ]
+  },
+  "gptbot_only": {
+   "n": 19,
+   "gemini": 5,
+   "gemini_pct": 26.3,
+   "copilot": 5,
+   "copilot_pct": 26.3,
+   "gemini_cited": [
+    "forbes.com",
+    "money.com",
+    "pcworld.com",
+    "recordingnow.com",
+    "solutionsreview.com"
+   ]
+  },
+  "gext_only": {
+   "n": 6,
+   "gemini": 0,
+   "gemini_pct": 0.0,
+   "copilot": 1,
+   "copilot_pct": 16.7,
+   "gemini_cited": []
+  },
+  "neither": {
+   "n": 847,
+   "gemini": 168,
+   "gemini_pct": 19.8,
+   "copilot": 168,
+   "copilot_pct": 19.8,
+   "gemini_cited": [
+    "6sense.com",
+    "airpurifierfirst.com",
+    "allaboutcookies.org",
+    "alloysoftware.com",
+    "amateurphotographer.com",
+    "answerconnect.com",
+    "aspireapp.com",
+    "atlassian.com",
+    "augmentcode.com",
+    "bankofamerica.com",
+    "betterment.com",
+    "bigtime.net",
+    "bitwarden.com",
+    "blaxel.ai",
+    "blitzz.co",
+    "bookshelfdiscovery.com",
+    "broadbandnow.com",
+    "bullhorn.com",
+    "business.com",
+    "businessgenieapp.com",
+    "businessinsider.com",
+    "chatbot.com",
+    "chatimize.com",
+    "cleverx.com",
+    "cloudflare.com",
+    "cnbc.com",
+    "cnet.com",
+    "consumeraffairs.com",
+    "cosmicjs.com",
+    "crm.org",
+    "crozdesk.com",
+    "customergauge.com",
+    "designlab.com",
+    "dev.to",
+    "devart.com",
+    "diyvideoeditor.com",
+    "doordash.com",
+    "drizz.dev",
+    "elementor.com",
+    "emailtooltester.com",
+    "emailvendorselection.com",
+    "epsilon3.io",
+    "erpfocus.com",
+    "everythingstartups.com",
+    "experte.com",
+    "fitsmallbusiness.com",
+    "flozic.ai",
+    "folderit.com",
+    "freetaxusa.com",
+    "g2.com",
+    "garagegymreviews.com",
+    "gartner.com",
+    "getmacha.com",
+    "getproven.com",
+    "getvoip.com",
+    "git-tower.com",
+    "gitkraken.com",
+    "gmass.co",
+    "gonitro.com",
+    "greenhouse.com",
+    "guideflow.com",
+    "gusto.com",
+    "harmonic.ai",
+    "harness.io",
+    "hiretruffle.com",
+    "hostingadvice.com",
+    "hostingstep.com",
+    "housefresh.com",
+    "housingwire.com",
+    "hubspot.com",
+    "hygraph.com",
+    "inspectlet.com",
+    "intuit.com",
+    "jetbrains.com",
+    "k21academy.com",
+    "klaviyo.com",
+    "kleene.ai",
+    "knock-ai.com",
+    "larksuite.com",
+    "launchthedamnthing.com",
+    "loadmuscle.com",
+    "logz.io",
+    "makerkit.dev",
+    "marketermilk.com",
+    "mashable.com",
+    "medium.com",
+    "merchtitans.com",
+    "michaelessek.com",
+    "microsoft.com",
+    "mitti.com",
+    "motadata.com",
+    "move.org",
+    "myvegantravels.com",
+    "namecheap.com",
+    "nerdwallet.com",
+    "nymag.com",
+    "octopus.com",
+    "openobserve.ai",
+    "paloaltonetworks.com",
+    "pantheon.io",
+    "pcmag.com",
+    "pecollective.com",
+    "peoplemanagingpeople.com",
+    "posthog.com",
+    "posusa.com",
+    "printful.com",
+    "prisma.io",
+    "project-management.com",
+    "quicksprout.com",
+    "ramseysolutions.com",
+    "realpython.com",
+    "reviews.org",
+    "rockstardeveloperuniversity.com",
+    "rtings.com",
+    "saasworthy.com",
+    "safehome.org",
+    "scoutapm.com",
+    "seasiainfotech.com",
+    "security.org",
+    "sentinelone.com",
+    "sevalla.com",
+    "simular.ai",
+    "slite.com",
+    "smartasset.com",
+    "smartertravel.com",
+    "smash.vc",
+    "softwareadvice.com",
+    "soundguys.com",
+    "strapi.io",
+    "surveysparrow.com",
+    "surveyvista.com",
+    "swydo.com",
+    "taxesforexpats.com",
+    "technologyadvice.com",
+    "techradar.com",
+    "techrepublic.com",
+    "techtarget.com",
+    "terminaltrove.com",
+    "testguild.com",
+    "thebestvpn.com",
+    "thectoclub.com",
+    "thecxlead.com",
+    "thedigitalprojectmanager.com",
+    "theguardian.com",
+    "thepointsguy.com",
+    "thisoldhouse.com",
+    "titan.email",
+    "today.com",
+    "tomshardware.com",
+    "ultrabookreview.com",
+    "userpilot.com",
+    "uxcam.com",
+    "ventureharbour.com",
+    "venturesmarter.com",
+    "walmart.com",
+    "wareable.com",
+    "whathifi.com",
+    "wikipedia.org",
+    "wingify.com",
+    "wise.com",
+    "wpforms.com",
+    "ycombinator.com",
+    "youtube.com",
+    "zapier.com",
+    "zdnet.com",
+    "zendesk.com",
+    "zite.com",
+    "zoominfo.com"
+   ]
+  },
+  "fisher_both_vs_gptbot_only_gemini": 0.0044,
+  "fisher_both_vs_gptbot_only_copilot": 0.313
+ },
+ "exploratory_cloudflare_managed": {
+  "google>gemini": {
+   "n": 28,
+   "cited": 1,
+   "cited_pct": 3.6,
+   "gext_blocked": 25,
+   "cited_domains": [
+    "pecollective.com"
+   ]
+  },
+  "bing>copilot_search": {
+   "n": 15,
+   "cited": 7,
+   "cited_pct": 46.7,
+   "gext_blocked": 14,
+   "cited_domains": [
+    "fastwork.com",
+    "mockuphq.com",
+    "resource.fyi",
+    "startupsavant.com",
+    "techshout.com",
+    "techwench.com",
+    "toolfinder.com"
+   ]
+  }
+ },
+ "answers_usable": {
+  "copilot_search": 480,
+  "gemini": 463
+ },
+ "exploratory": {
+  "ai_cited": {
+   "ok": 1469,
+   "cloudflare_managed": 19,
+   "cloudflare_managed_pct": 1.3,
+   "content_signal": 172,
+   "content_signal_pct": 11.7,
+   "cs_ai_train_no": 54,
+   "cs_ai_input_no": 3,
+   "cs_search_no": 1,
+   "cs_ai_train_yes": 119,
+   "all_openai_blocked": 4,
+   "all_openai_blocked_pct": 0.3,
+   "any_training_token_blocked": 137,
+   "any_training_pct": 9.3,
+   "gptbot_blocked_searchbot_not": 48,
+   "gptbot_blocked_searchbot_not_pct": 3.3,
+   "cs_values": [
+    [
+     "search=yes,ai-input=yes,ai-train=yes",
+     63
+    ],
+    [
+     "ai-train=yes,search=yes,ai-input=yes",
+     39
+    ],
+    [
+     "search=yes,ai-train=no,use=reference",
+     19
+    ],
+    [
+     "ai-train=no,search=yes,ai-input=yes",
+     17
+    ],
+    [
+     "search=yes,ai-input=yes,ai-train=no",
+     12
+    ],
+    [
+     "search=yes,ai-train=yes,ai-input=yes",
+     6
+    ],
+    [
+     "ai-train=yes,ai-input=yes,search=yes",
+     2
+    ],
+    [
+     "search=yes,ai-input=yes",
+     2
+    ]
+   ]
+  },
+  "copilot_search": {
+   "ok": 917,
+   "cloudflare_managed": 16,
+   "cloudflare_managed_pct": 1.7,
+   "content_signal": 112,
+   "content_signal_pct": 12.2,
+   "cs_ai_train_no": 38,
+   "cs_ai_input_no": 2,
+   "cs_search_no": 1,
+   "cs_ai_train_yes": 74,
+   "all_openai_blocked": 3,
+   "all_openai_blocked_pct": 0.3,
+   "any_training_token_blocked": 106,
+   "any_training_pct": 11.6,
+   "gptbot_blocked_searchbot_not": 40,
+   "gptbot_blocked_searchbot_not_pct": 4.4,
+   "cs_values": [
+    [
+     "search=yes,ai-input=yes,ai-train=yes",
+     41
+    ],
+    [
+     "ai-train=yes,search=yes,ai-input=yes",
+     22
+    ],
+    [
+     "search=yes,ai-train=no,use=reference",
+     16
+    ],
+    [
+     "ai-train=no,search=yes,ai-input=yes",
+     11
+    ],
+    [
+     "search=yes,ai-input=yes,ai-train=no",
+     7
+    ],
+    [
+     "search=yes,ai-train=yes,ai-input=yes",
+     4
+    ],
+    [
+     "search=yes,ai-input=yes,ai-train=yes,use=reference",
+     1
+    ],
+    [
+     "ai-train=yes,ai-input=yes,search=yes",
+     1
+    ]
+   ]
+  },
+  "gemini": {
+   "ok": 767,
+   "cloudflare_managed": 3,
+   "cloudflare_managed_pct": 0.4,
+   "content_signal": 84,
+   "content_signal_pct": 11.0,
+   "cs_ai_train_no": 20,
+   "cs_ai_input_no": 2,
+   "cs_search_no": 1,
+   "cs_ai_train_yes": 66,
+   "all_openai_blocked": 2,
+   "all_openai_blocked_pct": 0.3,
+   "any_training_token_blocked": 57,
+   "any_training_pct": 7.4,
+   "gptbot_blocked_searchbot_not": 16,
+   "gptbot_blocked_searchbot_not_pct": 2.1,
+   "cs_values": [
+    [
+     "search=yes,ai-input=yes,ai-train=yes",
+     33
+    ],
+    [
+     "ai-train=yes,search=yes,ai-input=yes",
+     24
+    ],
+    [
+     "ai-train=no,search=yes,ai-input=yes",
+     7
+    ],
+    [
+     "search=yes,ai-input=yes,ai-train=no",
+     6
+    ],
+    [
+     "search=yes,ai-train=yes,ai-input=yes",
+     3
+    ],
+    [
+     "search=yes,ai-train=no,use=reference",
+     3
+    ],
+    [
+     "search=yes,ai-input=yes,ai-train=yes,use=reference",
+     1
+    ],
+    [
+     "/blog$search=yes,ai-input=yes,ai-train=yes|/blog/search=yes,ai-input=yes,ai-train=yes|/changelog$search=yes,ai-input=yes,ai-train=yes|/changelog/search=yes,ai-input=yes,ai-train=yes|/docs$search=yes,ai-input=yes,ai-train=yes|/docs/search=yes,ai-input=yes,ai-train=yes|/sitemap-main.xml$search=yes,ai-input=yes,ai-train=yes|/sitemap.xml$search=yes,ai-input=yes,ai-train=yes|search=yes,ai-input=no,ai-train=no",
+     1
+    ]
+   ]
+  },
+  "bing_top10": {
+   "ok": 608,
+   "cloudflare_managed": 15,
+   "cloudflare_managed_pct": 2.5,
+   "content_signal": 75,
+   "content_signal_pct": 12.3,
+   "cs_ai_train_no": 30,
+   "cs_ai_input_no": 4,
+   "cs_search_no": 1,
+   "cs_ai_train_yes": 47,
+   "all_openai_blocked": 11,
+   "all_openai_blocked_pct": 1.8,
+   "any_training_token_blocked": 106,
+   "any_training_pct": 17.4,
+   "gptbot_blocked_searchbot_not": 37,
+   "gptbot_blocked_searchbot_not_pct": 6.1,
+   "cs_values": [
+    [
+     "search=yes,ai-input=yes,ai-train=yes",
+     26
+    ],
+    [
+     "ai-train=yes,search=yes,ai-input=yes",
+     16
+    ],
+    [
+     "search=yes,ai-train=no,use=reference",
+     15
+    ],
+    [
+     "search=yes,ai-input=yes,ai-train=no",
+     5
+    ],
+    [
+     "ai-train=no,search=yes,ai-input=yes",
+     3
+    ],
+    [
+     "search=yes,ai-train=yes,ai-input=yes",
+     2
+    ],
+    [
+     "ai-train=yes,ai-input=yes,search=yes",
+     1
+    ],
+    [
+     "/blog$search=yes,ai-input=yes,ai-train=yes|/blog/search=yes,ai-input=yes,ai-train=yes|/changelog$search=yes,ai-input=yes,ai-train=yes|/changelog/search=yes,ai-input=yes,ai-train=yes|/docs$search=yes,ai-input=yes,ai-train=yes|/docs/search=yes,ai-input=yes,ai-train=yes|/sitemap-main.xml$search=yes,ai-input=yes,ai-train=yes|/sitemap.xml$search=yes,ai-input=yes,ai-train=yes|search=yes,ai-input=no,ai-train=no",
+     1
+    ]
+   ]
+  },
+  "google_top10": {
+   "ok": 924,
+   "cloudflare_managed": 28,
+   "cloudflare_managed_pct": 3.0,
+   "content_signal": 75,
+   "content_signal_pct": 8.1,
+   "cs_ai_train_no": 42,
+   "cs_ai_input_no": 1,
+   "cs_search_no": 0,
+   "cs_ai_train_yes": 32,
+   "all_openai_blocked": 13,
+   "all_openai_blocked_pct": 1.4,
+   "any_training_token_blocked": 135,
+   "any_training_pct": 14.6,
+   "gptbot_blocked_searchbot_not": 58,
+   "gptbot_blocked_searchbot_not_pct": 6.3,
+   "cs_values": [
+    [
+     "search=yes,ai-train=no,use=reference",
+     29
+    ],
+    [
+     "ai-train=yes,search=yes,ai-input=yes",
+     16
+    ],
+    [
+     "search=yes,ai-input=yes,ai-train=yes",
+     15
+    ],
+    [
+     "search=yes,ai-input=yes,ai-train=no",
+     7
+    ],
+    [
+     "ai-train=no,search=yes,ai-input=yes",
+     5
+    ],
+    [
+     "search=yes,ai-input=yes",
+     1
+    ],
+    [
+     "search=yes,ai-train=yes",
+     1
+    ],
+    [
+     "ai-train=no,search=yes,ai-input=no|search=yes,ai-input=yes,ai-train=no",
+     1
+    ]
+   ]
+  },
+  "search_only": {
+   "ok": 840,
+   "cloudflare_managed": 34,
+   "cloudflare_managed_pct": 4.0,
+   "content_signal": 70,
+   "content_signal_pct": 8.3,
+   "cs_ai_train_no": 47,
+   "cs_ai_input_no": 2,
+   "cs_search_no": 0,
+   "cs_ai_train_yes": 22,
+   "all_openai_blocked": 18,
+   "all_openai_blocked_pct": 2.1,
+   "any_training_token_blocked": 138,
+   "any_training_pct": 16.4,
+   "gptbot_blocked_searchbot_not": 65,
+   "gptbot_blocked_searchbot_not_pct": 7.7,
+   "cs_values": [
+    [
+     "search=yes,ai-train=no,use=reference",
+     35
+    ],
+    [
+     "ai-train=yes,search=yes,ai-input=yes",
+     13
+    ],
+    [
+     "search=yes,ai-input=yes,ai-train=yes",
+     7
+    ],
+    [
+     "search=yes,ai-input=yes,ai-train=no",
+     5
+    ],
+    [
+     "ai-train=no,search=yes,ai-input=yes",
+     3
+    ],
+    [
+     "ai-input=yes|ai-train=no|search=yes",
+     1
+    ],
+    [
+     "ai-train=no,search=yes",
+     1
+    ],
+    [
+     "search=yes,ai-input=yes",
+     1
+    ]
+   ]
+  },
+  "search_and_cited": {
+   "ok": 554,
+   "cloudflare_managed": 8,
+   "cloudflare_managed_pct": 1.4,
+   "content_signal": 66,
+   "content_signal_pct": 11.9,
+   "cs_ai_train_no": 22,
+   "cs_ai_input_no": 3,
+   "cs_search_no": 1,
+   "cs_ai_train_yes": 46,
+   "all_openai_blocked": 3,
+   "all_openai_blocked_pct": 0.5,
+   "any_training_token_blocked": 70,
+   "any_training_pct": 12.6,
+   "gptbot_blocked_searchbot_not": 21,
+   "gptbot_blocked_searchbot_not_pct": 3.8,
+   "cs_values": [
+    [
+     "search=yes,ai-input=yes,ai-train=yes",
+     27
+    ],
+    [
+     "ai-train=yes,search=yes,ai-input=yes",
+     15
+    ],
+    [
+     "search=yes,ai-train=no,use=reference",
+     8
+    ],
+    [
+     "search=yes,ai-input=yes,ai-train=no",
+     6
+    ],
+    [
+     "ai-train=no,search=yes,ai-input=yes",
+     4
+    ],
+    [
+     "ai-train=yes,ai-input=yes,search=yes",
+     1
+    ],
+    [
+     "/blog$search=yes,ai-input=yes,ai-train=yes|/blog/search=yes,ai-input=yes,ai-train=yes|/changelog$search=yes,ai-input=yes,ai-train=yes|/changelog/search=yes,ai-input=yes,ai-train=yes|/docs$search=yes,ai-input=yes,ai-train=yes|/docs/search=yes,ai-input=yes,ai-train=yes|/sitemap-main.xml$search=yes,ai-input=yes,ai-train=yes|/sitemap.xml$search=yes,ai-input=yes,ai-train=yes|search=yes,ai-input=no,ai-train=no",
+     1
+    ],
+    [
+     "search=yes,ai-train=no",
+     1
+    ]
+   ]
+  }
+ },
+ "robustness_strict_crawl_delay_changed_hosts": {
+  "GPTBot": 2,
+  "ChatGPT-User": 1,
+  "Bingbot": 5,
+  "PerplexityBot": 2,
+  "Bytespider": 1,
+  "ClaudeBot": 1
+ },
+ "crosscheck_disagreements": [
+  {
+   "host": "designcrowd.com",
+   "agent": "Applebot-Extended",
+   "path": "/",
+   "own": true,
+   "protego": false
+  },
+  {
+   "host": "egain.com",
+   "agent": "Google-Extended",
+   "path": "/",
+   "own": true,
+   "protego": false
+  },
+  {
+   "host": "egain.com",
+   "agent": "Google-Extended",
+   "path": "/best-knowledge-base-software-2026",
+   "own": true,
+   "protego": false
+  },
+  {
+   "host": "egain.com",
+   "agent": "Googlebot",
+   "path": "/",
+   "own": true,
+   "protego": false
+  },
+  {
+   "host": "egain.com",
+   "agent": "Googlebot",
+   "path": "/best-knowledge-base-software-2026",
+   "own": true,
+   "protego": false
+  },
+  {
+   "host": "marketwatch.com",
+   "agent": "Applebot-Extended",
+   "path": "/",
+   "own": false,
+   "protego": true
+  },
+  {
+   "host": "marketwatch.com",
+   "agent": "Applebot-Extended",
+   "path": "/business-services/llc/best-registered-agent-services",
+   "own": false,
+   "protego": true
+  },
+  {
+   "host": "linkedin.com",
+   "agent": "Applebot-Extended",
+   "path": "/",
+   "own": false,
+   "protego": true
+  },
+  {
+   "host": "linkedin.com",
+   "agent": "Applebot-Extended",
+   "path": "/posts/claromentis-ltd_the-15-best-intranet-software-platforms-activity-7292490076771500033-sTiv",
+   "own": false,
+   "protego": true
+  },
+  {
+   "host": "linkedin.com",
+   "agent": "Applebot-Extended",
+   "path": "/pulse/best-heatmap-software-researchers-yes-downsamples-ok-jon-macdonald-b5n0c",
+   "own": false,
+   "protego": true
+  },
+  {
+   "host": "linkedin.com",
+   "agent": "Applebot-Extended",
+   "path": "/pulse/best-job-boards-which-ones-you-should-using-kim-johnson-r0d7e",
+   "own": false,
+   "protego": true
+  },
+  {
+   "host": "linkedin.com",
+   "agent": "Applebot-Extended",
+   "path": "/pulse/top-10-freelance-websites-2026-lemoneyeo-8tmgf",
+   "own": false,
+   "protego": true
+  },
+  {
+   "host": "blog.designcrowd.com",
+   "agent": "Applebot-Extended",
+   "path": "/",
+   "own": true,
+   "protego": false
+  },
+  {
+   "host": "blog.designcrowd.com",
+   "agent": "Applebot-Extended",
+   "path": "/article/2355/official-best-logo-maker-in-2026",
+   "own": true,
+   "protego": false
+  },
+  {
+   "host": "linguee.co",
+   "agent": "Applebot-Extended",
+   "path": "/",
+   "own": false,
+   "protego": true
+  },
+  {
+   "host": "linguee.co",
+   "agent": "Applebot-Extended",
+   "path": "/ingles-espanol/traduccion/best.html",
+   "own": false,
+   "protego": true
+  },
+  {
+   "host": "linguee.com.br",
+   "agent": "Applebot-Extended",
+   "path": "/",
+   "own": false,
+   "protego": true
+  },
+  {
+   "host": "linguee.com.br",
+   "agent": "Applebot-Extended",
+   "path": "/ingles-portugues/traducao/best.html",
+   "own": false,
+   "protego": true
+  },
+  {
+   "host": "pinterest.com",
+   "agent": "Applebot-Extended",
+   "path": "/",
+   "own": false,
+   "protego": true
+  },
+  {
+   "host": "pinterest.com",
+   "agent": "Applebot-Extended",
+   "path": "/pin/244179611043159138",
+   "own": false,
+   "protego": true
+  },
+  {
+   "host": "pinterest.com",
+   "agent": "Applebot-Extended",
+   "path": "/pin/best-online-course-platforms-for-2024--510666045251351810",
+   "own": false,
+   "protego": true
+  },
+  {
+   "host": "thetimes.com",
+   "agent": "Applebot-Extended",
+   "path": "/",
+   "own": false,
+   "protego": true
+  },
+  {
+   "host": "thetimes.com",
+   "agent": "Applebot-Extended",
+   "path": "/article/the-best-apps-for-exercise-health-and-fitness-zqqkl3nmb",
+   "own": false,
+   "protego": true
+  }
+ ]
+}

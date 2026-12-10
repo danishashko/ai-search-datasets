@@ -1,0 +1,9 @@
+{
+ "fields": {
+  "engine": "gemini or copilot_search",
+  "page": "cited page as host, path and non-tracking query (as in the citation-rate dataset)",
+  "google_extended_allowed": "1 allowed, 0 disallowed by the host's robots.txt for Google-Extended; unreadable if the host's file could not be read",
+  "googlebot_allowed": "same for Googlebot",
+  "bingbot_allowed": "same for Bingbot"
+ }
+}

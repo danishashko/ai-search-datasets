@@ -1,0 +1,166 @@
+{
+ "copilot_search": {
+  "ai": {
+   "fetched": 2122,
+   "with_pub": 78.7,
+   "with_mod": 79.3,
+   "any_date": 86.9,
+   "changed_after_capture": 11.1,
+   "dated_n": 1757,
+   "median_upd": 63,
+   "median_pub": 251.0,
+   "pub_n": 1628,
+   "upd_30": 34.3,
+   "upd_90": 57.3,
+   "upd_365": 92.3,
+   "title_2026": 84.5,
+   "title_2025": 0.5,
+   "title_older": 0.1,
+   "title_none": 12.0
+  },
+  "search": {
+   "fetched": 1332,
+   "with_pub": 71.1,
+   "with_mod": 71.0,
+   "any_date": 77.4,
+   "changed_after_capture": 0.0,
+   "dated_n": 1031,
+   "median_upd": 55,
+   "median_pub": 302,
+   "pub_n": 947,
+   "upd_30": 39.1,
+   "upd_90": 61.6,
+   "upd_365": 93.2,
+   "title_2026": 69.6,
+   "title_2025": 1.1,
+   "title_older": 0.2,
+   "title_none": 26.4
+  },
+  "ai_unique_pages": 2141,
+  "search_unique_pages": 1367,
+  "paired": {
+   "prompts": 159,
+   "median_diff_days": 6,
+   "ai_newer": 68,
+   "ai_older": 90,
+   "ties": 1,
+   "sign_p": 0.09447453522193175
+  },
+  "by_segment": {
+   "b2b": {
+    "prompts": 60,
+    "median_diff_days": 3.75,
+    "ai_newer": 26,
+    "ai_older": 33
+   },
+   "con": {
+    "prompts": 40,
+    "median_diff_days": 7.5,
+    "ai_newer": 18,
+    "ai_older": 22
+   },
+   "dev": {
+    "prompts": 30,
+    "median_diff_days": 3.25,
+    "ai_newer": 14,
+    "ai_older": 16
+   },
+   "svc": {
+    "prompts": 29,
+    "median_diff_days": 28.0,
+    "ai_newer": 10,
+    "ai_older": 19
+   }
+  },
+  "overlap": {
+   "ai_prompt_pages": 2155,
+   "in_top10": 32.3,
+   "median_upd_in_both": 55.5,
+   "n_both": 574,
+   "median_upd_ai_only": 65.0,
+   "n_only": 1194
+  }
+ },
+ "gemini": {
+  "ai": {
+   "fetched": 1271,
+   "with_pub": 79.2,
+   "with_mod": 72.4,
+   "any_date": 80.8,
+   "changed_after_capture": 7.7,
+   "dated_n": 1004,
+   "median_upd": 62.0,
+   "median_pub": 198.5,
+   "pub_n": 988,
+   "upd_30": 35.2,
+   "upd_90": 58.4,
+   "upd_365": 95.0,
+   "title_2026": 80.3,
+   "title_2025": 0.2,
+   "title_older": 0.0,
+   "title_none": 15.6
+  },
+  "search": {
+   "fetched": 1555,
+   "with_pub": 61.9,
+   "with_mod": 54.9,
+   "any_date": 67.1,
+   "changed_after_capture": 0.0,
+   "dated_n": 1044,
+   "median_upd": 180.0,
+   "median_pub": 764,
+   "pub_n": 963,
+   "upd_30": 25.1,
+   "upd_90": 39.5,
+   "upd_365": 64.4,
+   "title_2026": 34.6,
+   "title_2025": 2.7,
+   "title_older": 4.0,
+   "title_none": 57.0
+  },
+  "ai_unique_pages": 1282,
+  "search_unique_pages": 1596,
+  "paired": {
+   "prompts": 157,
+   "median_diff_days": -112,
+   "ai_newer": 127,
+   "ai_older": 29,
+   "ties": 1,
+   "sign_p": 7.912444002627413e-16
+  },
+  "by_segment": {
+   "b2b": {
+    "prompts": 60,
+    "median_diff_days": -48.0,
+    "ai_newer": 43,
+    "ai_older": 17
+   },
+   "con": {
+    "prompts": 39,
+    "median_diff_days": -159.5,
+    "ai_newer": 35,
+    "ai_older": 4
+   },
+   "dev": {
+    "prompts": 30,
+    "median_diff_days": -168.25,
+    "ai_newer": 25,
+    "ai_older": 4
+   },
+   "svc": {
+    "prompts": 28,
+    "median_diff_days": -137.5,
+    "ai_newer": 24,
+    "ai_older": 4
+   }
+  },
+  "overlap": {
+   "ai_prompt_pages": 1313,
+   "in_top10": 12.2,
+   "median_upd_in_both": 62.5,
+   "n_both": 126,
+   "median_upd_ai_only": 58.5,
+   "n_only": 906
+  }
+ }
+}

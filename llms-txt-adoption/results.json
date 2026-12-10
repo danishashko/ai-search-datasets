@@ -1,0 +1,542 @@
+{
+ "date_note": "AI answers 2 Dec 2026; SERPs 9 Dec 2026; llms.txt fetched 9-10 Dec 2026; Tranco GQ5JK",
+ "m1_adoption": {
+  "A_cited|llms": {
+   "n": 1487,
+   "counts": {
+    "valid": 819,
+    "absent": 571,
+    "invalid": 57,
+    "unreachable": 35,
+    "blocked": 5
+   },
+   "known": 1447,
+   "adoption": 56.6,
+   "ci": [
+    54.0,
+    59.1
+   ],
+   "adoption_all": 55.1,
+   "invalid_share": 3.9,
+   "html200_share": 2.1
+  },
+  "A_cited|full": {
+   "n": 1487,
+   "counts": {
+    "absent": 1230,
+    "valid": 205,
+    "invalid": 8,
+    "unreachable": 34,
+    "blocked": 10
+   },
+   "known": 1443,
+   "adoption": 14.2,
+   "ci": [
+    12.5,
+    16.1
+   ],
+   "adoption_all": 13.8,
+   "invalid_share": 0.6,
+   "html200_share": 3.3
+  },
+  "B_ranked_not_cited|llms": {
+   "n": 858,
+   "counts": {
+    "absent": 477,
+    "valid": 272,
+    "invalid": 44,
+    "blocked": 8,
+    "unreachable": 57
+   },
+   "known": 793,
+   "adoption": 34.3,
+   "ci": [
+    31.1,
+    37.7
+   ],
+   "adoption_all": 31.7,
+   "invalid_share": 5.5,
+   "html200_share": 5.9
+  },
+  "B_ranked_not_cited|full": {
+   "n": 858,
+   "counts": {
+    "absent": 714,
+    "valid": 68,
+    "blocked": 9,
+    "unreachable": 61,
+    "invalid": 6
+   },
+   "known": 788,
+   "adoption": 8.6,
+   "ci": [
+    6.9,
+    10.8
+   ],
+   "adoption_all": 7.9,
+   "invalid_share": 0.8,
+   "html200_share": 9.1
+  },
+  "AB_cited_or_ranked|llms": {
+   "n": 2345,
+   "counts": {
+    "valid": 1091,
+    "absent": 1048,
+    "invalid": 101,
+    "blocked": 13,
+    "unreachable": 92
+   },
+   "known": 2240,
+   "adoption": 48.7,
+   "ci": [
+    46.6,
+    50.8
+   ],
+   "adoption_all": 46.5,
+   "invalid_share": 4.5,
+   "html200_share": 3.4
+  },
+  "AB_cited_or_ranked|full": {
+   "n": 2345,
+   "counts": {
+    "absent": 1944,
+    "valid": 273,
+    "blocked": 19,
+    "unreachable": 95,
+    "invalid": 14
+   },
+   "known": 2231,
+   "adoption": 12.2,
+   "ci": [
+    10.9,
+    13.7
+   ],
+   "adoption_all": 11.6,
+   "invalid_share": 0.6,
+   "html200_share": 5.3
+  },
+  "T_top1k|llms": {
+   "n": 1000,
+   "counts": {
+    "absent": 507,
+    "valid": 135,
+    "unreachable": 325,
+    "blocked": 26,
+    "invalid": 7
+   },
+   "known": 649,
+   "adoption": 20.8,
+   "ci": [
+    17.9,
+    24.1
+   ],
+   "adoption_all": 13.5,
+   "invalid_share": 1.1,
+   "html200_share": 14.6
+  },
+  "T_top1k|full": {
+   "n": 1000,
+   "counts": {
+    "unreachable": 333,
+    "valid": 24,
+    "absent": 608,
+    "blocked": 31,
+    "invalid": 4
+   },
+   "known": 636,
+   "adoption": 3.8,
+   "ci": [
+    2.5,
+    5.6
+   ],
+   "adoption_all": 2.4,
+   "invalid_share": 0.6,
+   "html200_share": 15.6
+  },
+  "T_top10k|llms": {
+   "n": 10000,
+   "counts": {
+    "absent": 5986,
+    "valid": 1156,
+    "unreachable": 2432,
+    "blocked": 336,
+    "invalid": 90
+   },
+   "known": 7232,
+   "adoption": 16.0,
+   "ci": [
+    15.2,
+    16.8
+   ],
+   "adoption_all": 11.6,
+   "invalid_share": 1.2,
+   "html200_share": 13.3
+  },
+  "T_top10k|full": {
+   "n": 10000,
+   "counts": {
+    "unreachable": 2437,
+    "valid": 163,
+    "absent": 6983,
+    "blocked": 365,
+    "invalid": 52
+   },
+   "known": 7198,
+   "adoption": 2.3,
+   "ci": [
+    1.9,
+    2.6
+   ],
+   "adoption_all": 1.6,
+   "invalid_share": 0.7,
+   "html200_share": 14.1
+  }
+ },
+ "x_adoption_by_tier": {
+  "AB_cited_or_ranked": {
+   "10k-100k": {
+    "n": 460,
+    "adoption": 52.4
+   },
+   "100k-1M": {
+    "n": 660,
+    "adoption": 53.5
+   },
+   "unranked": {
+    "n": 831,
+    "adoption": 45.7
+   },
+   "1-10k": {
+    "n": 289,
+    "adoption": 40.5
+   }
+  }
+ },
+ "x_tranco_by_1k_band": {
+  "1k": {
+   "known": 649,
+   "adoption": 20.8
+  },
+  "2k": {
+   "known": 744,
+   "adoption": 12.2
+  },
+  "3k": {
+   "known": 676,
+   "adoption": 21.4
+  },
+  "4k": {
+   "known": 674,
+   "adoption": 18.7
+  },
+  "5k": {
+   "known": 683,
+   "adoption": 15.4
+  },
+  "6k": {
+   "known": 740,
+   "adoption": 18.9
+  },
+  "7k": {
+   "known": 738,
+   "adoption": 14.2
+  },
+  "8k": {
+   "known": 757,
+   "adoption": 14.7
+  },
+  "9k": {
+   "known": 789,
+   "adoption": 12.8
+  },
+  "10k": {
+   "known": 782,
+   "adoption": 12.4
+  }
+ },
+ "m2_crude": {
+  "U": 1416,
+  "known": 1335,
+  "with_llms": 563,
+  "without": 772,
+  "cited_with": 291,
+  "cited_without": 251,
+  "share_with": 51.7,
+  "share_without": 32.5,
+  "ci_with": [
+   47.6,
+   55.8
+  ],
+  "ci_without": [
+   29.3,
+   35.9
+  ]
+ },
+ "m2_by_segment_tables": {
+  "b2b": {
+   "a": 130,
+   "b": 129,
+   "c": 67,
+   "d": 200,
+   "share_with": 50.2,
+   "share_without": 25.1
+  },
+  "con": {
+   "a": 44,
+   "b": 53,
+   "c": 89,
+   "d": 172,
+   "share_with": 45.4,
+   "share_without": 34.1
+  },
+  "dev": {
+   "a": 96,
+   "b": 63,
+   "c": 57,
+   "d": 119,
+   "share_with": 60.4,
+   "share_without": 32.4
+  },
+  "svc": {
+   "a": 66,
+   "b": 57,
+   "c": 66,
+   "d": 121,
+   "share_with": 53.7,
+   "share_without": 35.3
+  }
+ },
+ "m2_mh_segment": {
+  "strata": 4,
+  "or_mh": 2.486,
+  "ci": [
+   2.006,
+   3.081
+  ],
+  "cmh_chi2": 69.46,
+  "p": 7.798e-17
+ },
+ "m2_mh_segment_x_tier": {
+  "strata": 16,
+  "or_mh": 2.367,
+  "ci": [
+   1.894,
+   2.96
+  ],
+  "cmh_chi2": 57.604,
+  "p": 3.206e-14
+ },
+ "m2_tier_tables": {
+  "b2b|1-10k": {
+   "a": 29,
+   "b": 17,
+   "c": 14,
+   "d": 33
+  },
+  "b2b|10k-100k": {
+   "a": 38,
+   "b": 29,
+   "c": 16,
+   "d": 36
+  },
+  "b2b|100k-1M": {
+   "a": 46,
+   "b": 41,
+   "c": 27,
+   "d": 41
+  },
+  "b2b|unranked": {
+   "a": 17,
+   "b": 42,
+   "c": 10,
+   "d": 90
+  },
+  "con|1-10k": {
+   "a": 10,
+   "b": 12,
+   "c": 35,
+   "d": 47
+  },
+  "con|10k-100k": {
+   "a": 10,
+   "b": 10,
+   "c": 23,
+   "d": 32
+  },
+  "con|100k-1M": {
+   "a": 12,
+   "b": 12,
+   "c": 14,
+   "d": 33
+  },
+  "con|unranked": {
+   "a": 12,
+   "b": 19,
+   "c": 17,
+   "d": 60
+  },
+  "svc|1-10k": {
+   "a": 16,
+   "b": 4,
+   "c": 22,
+   "d": 25
+  },
+  "svc|10k-100k": {
+   "a": 25,
+   "b": 12,
+   "c": 14,
+   "d": 15
+  },
+  "svc|100k-1M": {
+   "a": 13,
+   "b": 18,
+   "c": 17,
+   "d": 28
+  },
+  "svc|unranked": {
+   "a": 12,
+   "b": 23,
+   "c": 13,
+   "d": 53
+  },
+  "dev|1-10k": {
+   "a": 17,
+   "b": 8,
+   "c": 13,
+   "d": 21
+  },
+  "dev|10k-100k": {
+   "a": 27,
+   "b": 8,
+   "c": 16,
+   "d": 15
+  },
+  "dev|100k-1M": {
+   "a": 31,
+   "b": 25,
+   "c": 14,
+   "d": 21
+  },
+  "dev|unranked": {
+   "a": 21,
+   "b": 22,
+   "c": 14,
+   "d": 62
+  }
+ },
+ "m3_prompt_level": {
+  "copilot_search_vs_bing": {
+   "prompts": 160,
+   "domain_prompt_pairs": 1218,
+   "pooled": {
+    "a": 389,
+    "b": 132,
+    "c": 303,
+    "d": 394
+   },
+   "share_with": 74.7,
+   "share_without": 43.5,
+   "strata": 135,
+   "or_mh": 3.099,
+   "ci": [
+    2.266,
+    4.238
+   ],
+   "cmh_chi2": 52.919,
+   "p": 3.476e-13
+  },
+  "gemini_vs_google": {
+   "prompts": 160,
+   "domain_prompt_pairs": 1385,
+   "pooled": {
+    "a": 92,
+    "b": 390,
+    "c": 147,
+    "d": 756
+   },
+   "share_with": 19.1,
+   "share_without": 16.3,
+   "strata": 147,
+   "or_mh": 1.204,
+   "ci": [
+    0.859,
+    1.688
+   ],
+   "cmh_chi2": 0.972,
+   "p": 0.3241
+  }
+ },
+ "m4_answers_listing": {
+  "copilot_search": {
+   "n_with": 502,
+   "n_without": 402,
+   "median_with": 3.0,
+   "median_without": 3.0,
+   "mean_with": 4.65,
+   "mean_without": 4.65,
+   "U": 103684.5,
+   "z": 0.737,
+   "p": 0.4613,
+   "auc": 0.514
+  },
+  "gemini": {
+   "n_with": 436,
+   "n_without": 318,
+   "median_with": 2.0,
+   "median_without": 2.0,
+   "mean_with": 2.53,
+   "mean_without": 3.16,
+   "U": 68434.5,
+   "z": -0.318,
+   "p": 0.7504,
+   "auc": 0.494
+  }
+ },
+ "m5_file_shape": {
+  "n": 2130,
+  "bytes": {
+   "median": 9320.5,
+   "p25": 4484.75,
+   "p75": 21511.5,
+   "min": 6,
+   "max": 10170477
+  },
+  "links": {
+   "median": 46.0,
+   "p25": 19.0,
+   "p75": 101.25,
+   "min": 0,
+   "max": 18272
+  },
+  "sections": {
+   "median": 7.0,
+   "p25": 5.0,
+   "p75": 11.0,
+   "min": 0,
+   "max": 5842
+  },
+  "zero_links": 172,
+  "summary_share": 84.9,
+  "any_md_link_share": 16.6,
+  "cross_host": 101,
+  "with_full_valid": 407,
+  "full_share": 19.1,
+  "ctype": {
+   "text/plain": 2015,
+   "text/markdown": 105,
+   "text/html": 5,
+   "text/plain, text/plain": 2,
+   "text/xhtml": 1,
+   "text/vnd.llms-amplifier.manifest+markdown": 1
+  },
+  "generators_exploratory": {
+   "yoast": 94,
+   "aioseo": 19,
+   "hostinger": 15,
+   "wix": 12,
+   "shopify": 2,
+   "llmstxt_generator": 2,
+   "webflow": 1
+  }
+ }
+}

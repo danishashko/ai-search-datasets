@@ -1,0 +1,2760 @@
+query,segment,search_engine,ai_engine,domain,cited,llms_status
+best ab testing tools,b2b,bing,copilot_search,contentsquare.com,1,valid
+best ab testing tools,b2b,bing,copilot_search,g2.com,1,valid
+best ab testing tools,b2b,bing,copilot_search,gartner.com,1,absent
+best ab testing tools,b2b,bing,copilot_search,producthunt.com,1,valid
+best ab testing tools,b2b,bing,copilot_search,talkie-ai.com,0,absent
+best ab testing tools,b2b,bing,copilot_search,thecxlead.com,1,valid
+best ab testing tools,b2b,bing,copilot_search,toolradar.com,1,valid
+best ab testing tools,b2b,bing,copilot_search,wingify.com,1,valid
+best accounting software,b2b,bing,copilot_search,appvizer.it,0,absent
+best accounting software,b2b,bing,copilot_search,capterra.com,0,valid
+best accounting software,b2b,bing,copilot_search,forbes.com,1,absent
+best accounting software,b2b,bing,copilot_search,g2.com,0,valid
+best accounting software,b2b,bing,copilot_search,geekflare.com,0,valid
+best accounting software,b2b,bing,copilot_search,nerdwallet.com,1,absent
+best accounting software,b2b,bing,copilot_search,pcmag.com,0,absent
+best accounting software,b2b,bing,copilot_search,reddit.com,0,absent
+best accounting software,b2b,bing,copilot_search,softwareadvice.com,1,valid
+best ai chatbot for website,b2b,bing,copilot_search,botpress.com,0,invalid
+best ai chatbot for website,b2b,bing,copilot_search,chatloom.app,1,valid
+best ai chatbot for website,b2b,bing,copilot_search,elfsight.com,1,valid
+best ai chatbot for website,b2b,bing,copilot_search,fastbots.ai,1,valid
+best ai chatbot for website,b2b,bing,copilot_search,grok.com,0,absent
+best ai chatbot for website,b2b,bing,copilot_search,igmguru.com,0,valid
+best ai chatbot for website,b2b,bing,copilot_search,text.com,0,valid
+best ai chatbot for website,b2b,bing,copilot_search,wpbeginner.com,1,valid
+best ai chatbot for website,b2b,bing,copilot_search,zapier.com,1,valid
+best ai coding assistant,dev,bing,copilot_search,awesomeagents.ai,1,valid
+best ai coding assistant,dev,bing,copilot_search,bestbuy.com,0,unreachable
+best ai coding assistant,dev,bing,copilot_search,cambridge.org,0,absent
+best ai coding assistant,dev,bing,copilot_search,cybernews.com,1,valid
+best ai coding assistant,dev,bing,copilot_search,g2.com,1,valid
+best ai coding assistant,dev,bing,copilot_search,merriam-webster.com,0,absent
+best ai coding assistant,dev,bing,copilot_search,thefreedictionary.com,0,absent
+best ai coding assistant,dev,bing,copilot_search,usefulai.com,1,valid
+best ai coding assistant,dev,bing,copilot_search,whatsthebest.co.uk,0,absent
+best ai coding assistant,dev,bing,copilot_search,wikipedia.org,0,absent
+best ai sdr tools,b2b,bing,copilot_search,amplemarket.com,1,valid
+best ai sdr tools,b2b,bing,copilot_search,g2.com,1,valid
+best ai sdr tools,b2b,bing,copilot_search,heygen.com,1,valid
+best ai sdr tools,b2b,bing,copilot_search,linkedhelper.com,1,valid
+best ai sdr tools,b2b,bing,copilot_search,salescaptain.io,1,valid
+best ai sdr tools,b2b,bing,copilot_search,saleshandy.com,1,valid
+best ai sdr tools,b2b,bing,copilot_search,unite.ai,1,unreachable
+best ai voice agents,b2b,bing,copilot_search,bestbuy.com,0,unreachable
+best ai voice agents,b2b,bing,copilot_search,bestsecret.com,0,absent
+best ai voice agents,b2b,bing,copilot_search,cambridge.org,0,absent
+best ai voice agents,b2b,bing,copilot_search,dictionary.com,0,absent
+best ai voice agents,b2b,bing,copilot_search,lindy.ai,1,valid
+best ai voice agents,b2b,bing,copilot_search,merriam-webster.com,0,absent
+best ai voice agents,b2b,bing,copilot_search,producthunt.com,1,valid
+best ai voice agents,b2b,bing,copilot_search,thefreedictionary.com,0,absent
+best air fryer,con,bing,copilot_search,bestbuy.com,0,unreachable
+best air fryer,con,bing,copilot_search,britannicaenglish.com,0,unreachable
+best air fryer,con,bing,copilot_search,cambridge.org,0,absent
+best air fryer,con,bing,copilot_search,foodandwine.com,0,absent
+best air fryer,con,bing,copilot_search,foodnetwork.com,1,absent
+best air fryer,con,bing,copilot_search,goodhousekeeping.com,0,valid
+best air fryer,con,bing,copilot_search,merriam-webster.com,0,absent
+best air fryer,con,bing,copilot_search,thebestegypt.com,0,absent
+best air fryer,con,bing,copilot_search,wikipedia.org,0,absent
+best air fryer,con,bing,copilot_search,wordreference.com,0,absent
+best air purifier,con,bing,copilot_search,bestbuy.com,0,unreachable
+best air purifier,con,bing,copilot_search,besthf.com,0,unreachable
+best air purifier,con,bing,copilot_search,cambridge.org,0,absent
+best air purifier,con,bing,copilot_search,consumerreports.org,1,absent
+best air purifier,con,bing,copilot_search,forbes.com,1,absent
+best air purifier,con,bing,copilot_search,merriam-webster.com,0,absent
+best air purifier,con,bing,copilot_search,thefreedictionary.com,0,absent
+best air purifier,con,bing,copilot_search,wikipedia.org,0,absent
+best answering service,svc,bing,copilot_search,99businessideas.com,1,absent
+best answering service,svc,bing,copilot_search,consumeraffairs.com,0,valid
+best answering service,svc,bing,copilot_search,fitsmallbusiness.com,1,valid
+best answering service,svc,bing,copilot_search,forbes.com,1,absent
+best answering service,svc,bing,copilot_search,goodfirms.co,1,valid
+best answering service,svc,bing,copilot_search,marlie.ai,0,valid
+best answering service,svc,bing,copilot_search,retellai.com,1,valid
+best answering service,svc,bing,copilot_search,ringly.io,1,valid
+best answering service,svc,bing,copilot_search,sidebysidereviews.com,0,absent
+best antivirus,con,bing,copilot_search,av-test.org,0,absent
+best antivirus,con,bing,copilot_search,chip.de,0,absent
+best antivirus,con,bing,copilot_search,cnbc.com,1,absent
+best antivirus,con,bing,copilot_search,forbes.com,1,absent
+best antivirus,con,bing,copilot_search,nytimes.com,0,absent
+best antivirus,con,bing,copilot_search,pcmag.com,1,absent
+best antivirus,con,bing,copilot_search,zdnet.com,0,unreachable
+best api testing tools,dev,bing,copilot_search,bestbuy.com,0,unreachable
+best api testing tools,dev,bing,copilot_search,bestmoves.de,0,unreachable
+best api testing tools,dev,bing,copilot_search,bestsecret.com,0,absent
+best api testing tools,dev,bing,copilot_search,bestservice.com,0,absent
+best api testing tools,dev,bing,copilot_search,bw-best.de,0,absent
+best api testing tools,dev,bing,copilot_search,cambridge.org,0,absent
+best api testing tools,dev,bing,copilot_search,geekflare.com,1,valid
+best api testing tools,dev,bing,copilot_search,softwaretestinghelp.com,1,absent
+best api testing tools,dev,bing,copilot_search,steuerberaterplattform-bstbk.de,0,absent
+best api testing tools,dev,bing,copilot_search,wikipedia.org,0,absent
+best apm tools,dev,bing,copilot_search,bestapmtools.com,0,unreachable
+best apm tools,dev,bing,copilot_search,bestbuy.com,0,unreachable
+best apm tools,dev,bing,copilot_search,cambridge.org,0,absent
+best apm tools,dev,bing,copilot_search,comparitech.com,1,valid
+best apm tools,dev,bing,copilot_search,merriam-webster.com,0,absent
+best apm tools,dev,bing,copilot_search,rollbar.com,0,valid
+best apm tools,dev,bing,copilot_search,thectoclub.com,1,valid
+best apm tools,dev,bing,copilot_search,thefreedictionary.com,0,absent
+best applicant tracking system,b2b,bing,copilot_search,checkr.com,0,absent
+best applicant tracking system,b2b,bing,copilot_search,corriere.it,0,absent
+best applicant tracking system,b2b,bing,copilot_search,forbes.com,1,absent
+best applicant tracking system,b2b,bing,copilot_search,g2.com,1,valid
+best applicant tracking system,b2b,bing,copilot_search,geekflare.com,1,valid
+best applicant tracking system,b2b,bing,copilot_search,peoplemanagingpeople.com,1,unreachable
+best applicant tracking system,b2b,bing,copilot_search,selectsoftwarereviews.com,1,absent
+best applicant tracking system,b2b,bing,copilot_search,softwaretestinghelp.com,0,absent
+best applicant tracking system,b2b,bing,copilot_search,techrepublic.com,1,valid
+best applicant tracking system,b2b,bing,copilot_search,toolradar.com,1,valid
+best background check service,svc,bing,copilot_search,bestbuy.com,0,unreachable
+best background check service,svc,bing,copilot_search,bestguide.com,1,valid
+best background check service,svc,bing,copilot_search,cambridge.org,0,absent
+best background check service,svc,bing,copilot_search,checkr.com,1,absent
+best background check service,svc,bing,copilot_search,merriam-webster.com,0,absent
+best background check service,svc,bing,copilot_search,peoplemanagingpeople.com,1,unreachable
+best background check service,svc,bing,copilot_search,thefreedictionary.com,0,absent
+best background check service,svc,bing,copilot_search,thesaurus.com,0,absent
+best background check service,svc,bing,copilot_search,topconsumerreviews.com,1,absent
+best backup software,con,bing,copilot_search,bestbackupreviews.com,0,absent
+best backup software,con,bing,copilot_search,gartner.com,0,absent
+best backup software,con,bing,copilot_search,pcmag.com,1,absent
+best backup software,con,bing,copilot_search,reddit.com,0,absent
+best backup software,con,bing,copilot_search,techradar.com,0,absent
+best backup software,con,bing,copilot_search,toolradar.com,1,valid
+best bank for small business,svc,bing,copilot_search,airwallex.com,0,valid
+best bank for small business,svc,bing,copilot_search,creditdonkey.com,0,absent
+best bank for small business,svc,bing,copilot_search,fitsmallbusiness.com,0,valid
+best bank for small business,svc,bing,copilot_search,investopedia.com,0,absent
+best bank for small business,svc,bing,copilot_search,legalplace.fr,0,valid
+best bank for small business,svc,bing,copilot_search,moneyunder30.com,0,absent
+best bank for small business,svc,bing,copilot_search,usbank.com,0,invalid
+best bank for small business,svc,bing,copilot_search,wallethub.com,1,absent
+best blender,con,bing,copilot_search,allrecipes.com,1,absent
+best blender,con,bing,copilot_search,bbcgoodfood.com,1,absent
+best blender,con,bing,copilot_search,blendersonline.com.au,0,valid
+best blender,con,bing,copilot_search,cnn.com,0,absent
+best blender,con,bing,copilot_search,goodhousekeeping.com,1,valid
+best blender,con,bing,copilot_search,nytimes.com,0,absent
+best blender,con,bing,copilot_search,rtings.com,1,absent
+best blender,con,bing,copilot_search,seriouseats.com,0,absent
+best blender,con,bing,copilot_search,techradar.com,0,absent
+best blender,con,bing,copilot_search,tomsguide.com,0,absent
+best budgeting app,con,bing,copilot_search,cnbc.com,1,absent
+best budgeting app,con,bing,copilot_search,cnet.com,0,absent
+best budgeting app,con,bing,copilot_search,co.za,0,absent
+best budgeting app,con,bing,copilot_search,forbes.com,1,absent
+best budgeting app,con,bing,copilot_search,moneycrashers.com,1,absent
+best budgeting app,con,bing,copilot_search,nerdwallet.com,1,absent
+best budgeting app,con,bing,copilot_search,pcmag.com,0,absent
+best budgeting app,con,bing,copilot_search,thepennyhoarder.com,1,absent
+best business insurance,svc,bing,copilot_search,bestguide.com,1,valid
+best business insurance,svc,bing,copilot_search,bizinsurancecompare.com,1,valid
+best business insurance,svc,bing,copilot_search,business.com,1,absent
+best business insurance,svc,bing,copilot_search,compare.com,1,valid
+best business insurance,svc,bing,copilot_search,forbes.com,1,absent
+best business insurance,svc,bing,copilot_search,galtinsurance.com,0,absent
+best business insurance,svc,bing,copilot_search,insurify.com,1,valid
+best business insurance,svc,bing,copilot_search,management.org,1,absent
+best business insurance,svc,bing,copilot_search,moneygeek.com,1,absent
+best business insurance,svc,bing,copilot_search,nav.com,1,absent
+best business intelligence tools,b2b,bing,copilot_search,capterra.com,1,valid
+best business intelligence tools,b2b,bing,copilot_search,g2.com,1,valid
+best business intelligence tools,b2b,bing,copilot_search,kitchnadvisor.com,0,absent
+best business intelligence tools,b2b,bing,copilot_search,thedigitalprojectmanager.com,1,valid
+best business intelligence tools,b2b,bing,copilot_search,toolradar.com,1,valid
+best business password manager,b2b,bing,copilot_search,bestbuy.com,0,unreachable
+best business password manager,b2b,bing,copilot_search,bestsaude.com.br,0,absent
+best business password manager,b2b,bing,copilot_search,cambridge.org,0,absent
+best business password manager,b2b,bing,copilot_search,google.com.br,0,unreachable
+best business password manager,b2b,bing,copilot_search,ind.br,0,unreachable
+best business password manager,b2b,bing,copilot_search,linguee.com.br,0,absent
+best business password manager,b2b,bing,copilot_search,merriam-webster.com,0,absent
+best business password manager,b2b,bing,copilot_search,pcmag.com,0,absent
+best business password manager,b2b,bing,copilot_search,premioibest.com,0,absent
+best business password manager,b2b,bing,copilot_search,security.org,1,valid
+best calendar app,con,bing,copilot_search,2sync.com,1,absent
+best calendar app,con,bing,copilot_search,efficient.app,1,absent
+best calendar app,con,bing,copilot_search,g2.com,1,valid
+best calendar app,con,bing,copilot_search,mindfulsuite.com,1,absent
+best calendar app,con,bing,copilot_search,niftypm.com,0,valid
+best calendar app,con,bing,copilot_search,readdle.com,1,absent
+best calendar app,con,bing,copilot_search,techradar.com,0,absent
+best calendar app,con,bing,copilot_search,thedigitalprojectmanager.com,1,valid
+best calendar app,con,bing,copilot_search,zapier.com,1,valid
+best call center software,b2b,bing,copilot_search,capterra.com,1,valid
+best call center software,b2b,bing,copilot_search,forbes.com,1,absent
+best call center software,b2b,bing,copilot_search,g2.com,1,valid
+best call center software,b2b,bing,copilot_search,goodfirms.co,0,valid
+best call center software,b2b,bing,copilot_search,hubspot.com,1,valid
+best call center software,b2b,bing,copilot_search,softwareadvice.com,1,valid
+best call center software,b2b,bing,copilot_search,sprinklr.com,0,valid
+best call center software,b2b,bing,copilot_search,techradar.com,0,absent
+best call center software,b2b,bing,copilot_search,techrepublic.com,0,valid
+best cdn,dev,bing,copilot_search,bestcdnproviders.com,1,absent
+best cdn,dev,bing,copilot_search,cdnetworks.com,1,valid
+best cdn,dev,bing,copilot_search,fastly.com,1,valid
+best cdn,dev,bing,copilot_search,geeksforgeeks.org,1,absent
+best cdn,dev,bing,copilot_search,guru99.com,1,unreachable
+best cdn,dev,bing,copilot_search,pagespeedmatters.com,1,valid
+best cdn,dev,bing,copilot_search,sourceforge.net,0,valid
+best cdn,dev,bing,copilot_search,worldmetrics.org,1,absent
+best cdn,dev,bing,copilot_search,wpforms.com,1,valid
+best ci cd tools,dev,bing,copilot_search,geeksforgeeks.org,1,absent
+best ci cd tools,dev,bing,copilot_search,hostinger.com,1,valid
+best ci cd tools,dev,bing,copilot_search,indiatimes.com,0,absent
+best ci cd tools,dev,bing,copilot_search,jetbrains.com,1,absent
+best ci cd tools,dev,bing,copilot_search,novelvista.com,0,absent
+best ci cd tools,dev,bing,copilot_search,softwaretestinghelp.com,1,absent
+best ci cd tools,dev,bing,copilot_search,spacelift.io,1,invalid
+best ci cd tools,dev,bing,copilot_search,testmuai.com,1,valid
+best ci cd tools,dev,bing,copilot_search,thectoclub.com,1,valid
+best ci cd tools,dev,bing,copilot_search,toolradar.com,1,valid
+best cloud hosting,dev,bing,copilot_search,forbes.com,1,absent
+best cloud hosting,dev,bing,copilot_search,pcmag.com,0,absent
+best cloud hosting,dev,bing,copilot_search,techwench.com,0,absent
+best cloud hosting,dev,bing,copilot_search,zhihu.com,0,absent
+best cloud storage,con,bing,copilot_search,bestbuy.com,0,unreachable
+best cloud storage,con,bing,copilot_search,besthf.com,0,unreachable
+best cloud storage,con,bing,copilot_search,cambridge.org,0,absent
+best cloud storage,con,bing,copilot_search,cloudwards.net,1,absent
+best cloud storage,con,bing,copilot_search,merriam-webster.com,0,absent
+best cloud storage,con,bing,copilot_search,pcmag.com,1,absent
+best cloud storage,con,bing,copilot_search,thefreedictionary.com,0,absent
+best cloud storage,con,bing,copilot_search,toolradar.com,1,valid
+best code editor,dev,bing,copilot_search,devshot.co,1,valid
+best code editor,dev,bing,copilot_search,hostinger.com,1,valid
+best code editor,dev,bing,copilot_search,producthunt.com,1,valid
+best code editor,dev,bing,copilot_search,softwaretestinghelp.com,1,absent
+best code editor,dev,bing,copilot_search,sourceforge.net,1,valid
+best code editor,dev,bing,copilot_search,toolradar.com,1,valid
+best code editor,dev,bing,copilot_search,worldmetrics.org,1,absent
+best code editor,dev,bing,copilot_search,zapier.com,1,valid
+best code review tools,dev,bing,copilot_search,codeant.ai,0,invalid
+best code review tools,dev,bing,copilot_search,getoptimal.ai,0,valid
+best code review tools,dev,bing,copilot_search,gogloby.com,0,valid
+best code review tools,dev,bing,copilot_search,greptile.com,1,valid
+best code review tools,dev,bing,copilot_search,handpickedai.com,0,absent
+best code review tools,dev,bing,copilot_search,medium.com,0,absent
+best code review tools,dev,bing,copilot_search,ones.com,0,valid
+best code review tools,dev,bing,copilot_search,sourcegraph.com,0,absent
+best code review tools,dev,bing,copilot_search,theairankings.com,0,absent
+best code review tools,dev,bing,copilot_search,thectoclub.com,1,valid
+best coffee maker,con,bing,copilot_search,10osusume.jp,0,absent
+best coffee maker,con,bing,copilot_search,co.jp,0,unreachable
+best coffee maker,con,bing,copilot_search,coffee-guide.jp,0,valid
+best coffee maker,con,bing,copilot_search,consumerreports.org,0,absent
+best coffee maker,con,bing,copilot_search,forbes.com,1,absent
+best coffee maker,con,bing,copilot_search,kadekura.com,0,absent
+best coffee maker,con,bing,copilot_search,nytimes.com,0,absent
+best coffee maker,con,bing,copilot_search,sakidori.co,0,absent
+best coffee maker,con,bing,copilot_search,seriouseats.com,0,absent
+best coffee maker,con,bing,copilot_search,tomsguide.com,0,absent
+best cold email software,b2b,bing,copilot_search,brandid.app,1,valid
+best cold email software,b2b,bing,copilot_search,brevo.com,1,valid
+best cold email software,b2b,bing,copilot_search,close.com,0,valid
+best cold email software,b2b,bing,copilot_search,hunter.io,1,valid
+best cold email software,b2b,bing,copilot_search,leadsmonky.com,0,invalid
+best cold email software,b2b,bing,copilot_search,saleshandy.com,1,valid
+best cold email software,b2b,bing,copilot_search,snov.io,1,absent
+best cold email software,b2b,bing,copilot_search,worldmetrics.org,1,absent
+best container orchestration tools,dev,bing,copilot_search,bestbuy.com,0,unreachable
+best container orchestration tools,dev,bing,copilot_search,cambridge.org,0,absent
+best container orchestration tools,dev,bing,copilot_search,google.com.br,0,unreachable
+best container orchestration tools,dev,bing,copilot_search,ind.br,0,unreachable
+best container orchestration tools,dev,bing,copilot_search,linguee.com.br,0,absent
+best container orchestration tools,dev,bing,copilot_search,merriam-webster.com,0,absent
+best container orchestration tools,dev,bing,copilot_search,premioibest.com,0,absent
+best container orchestration tools,dev,bing,copilot_search,thectoclub.com,1,valid
+best container orchestration tools,dev,bing,copilot_search,toolradar.com,1,valid
+best container orchestration tools,dev,bing,copilot_search,worldmetrics.org,1,absent
+best contract management software,b2b,bing,copilot_search,capterra.com,1,valid
+best contract management software,b2b,bing,copilot_search,comparitech.com,0,valid
+best contract management software,b2b,bing,copilot_search,contractsafe.com,1,valid
+best contract management software,b2b,bing,copilot_search,g2.com,1,valid
+best contract management software,b2b,bing,copilot_search,indiatimes.com,1,absent
+best contract management software,b2b,bing,copilot_search,salesforce.com,1,invalid
+best contract management software,b2b,bing,copilot_search,softwareadvice.com,1,valid
+best contract management software,b2b,bing,copilot_search,softwaretestinghelp.com,1,absent
+best contract management software,b2b,bing,copilot_search,thenextweb.com,1,absent
+best contract management software,b2b,bing,copilot_search,worldmetrics.org,1,absent
+best credit monitoring service,svc,bing,copilot_search,csviewrl.com,1,absent
+best credit monitoring service,svc,bing,copilot_search,experian.com,0,absent
+best credit monitoring service,svc,bing,copilot_search,financebuzz.com,1,valid
+best credit monitoring service,svc,bing,copilot_search,finder.com,1,absent
+best credit monitoring service,svc,bing,copilot_search,forbes.com,1,absent
+best credit monitoring service,svc,bing,copilot_search,money.com,1,valid
+best credit monitoring service,svc,bing,copilot_search,nerdwallet.com,0,absent
+best credit monitoring service,svc,bing,copilot_search,security.org,0,valid
+best crm for real estate,b2b,bing,copilot_search,bestbuy.com,0,unreachable
+best crm for real estate,b2b,bing,copilot_search,cambridge.org,0,absent
+best crm for real estate,b2b,bing,copilot_search,collinsdictionary.com,0,absent
+best crm for real estate,b2b,bing,copilot_search,forbes.com,1,absent
+best crm for real estate,b2b,bing,copilot_search,merriam-webster.com,0,absent
+best crm for real estate,b2b,bing,copilot_search,sparrowcrm.com,1,valid
+best crm for real estate,b2b,bing,copilot_search,thefreedictionary.com,0,absent
+best crm for real estate,b2b,bing,copilot_search,whatsthebest.co.uk,0,absent
+best crm for real estate,b2b,bing,copilot_search,wikipedia.org,0,absent
+best crm for real estate,b2b,bing,copilot_search,wordreference.com,0,absent
+best crm for small business,b2b,bing,copilot_search,capterra.com,1,valid
+best crm for small business,b2b,bing,copilot_search,crm.org,1,absent
+best crm for small business,b2b,bing,copilot_search,forbes.com,1,absent
+best crm for small business,b2b,bing,copilot_search,pcmag.com,0,absent
+best crm for small business,b2b,bing,copilot_search,softwareadvice.com,1,valid
+best crm for small business,b2b,bing,copilot_search,techradar.com,0,absent
+best crm for small business,b2b,bing,copilot_search,zapier.com,1,valid
+best crm software,b2b,bing,copilot_search,bestbuy.com,0,unreachable
+best crm software,b2b,bing,copilot_search,bestsecret.com,0,absent
+best crm software,b2b,bing,copilot_search,cambridge.org,0,absent
+best crm software,b2b,bing,copilot_search,forbes.com,1,absent
+best crm software,b2b,bing,copilot_search,g2.com,1,valid
+best crm software,b2b,bing,copilot_search,merriam-webster.com,0,absent
+best crm software,b2b,bing,copilot_search,naturesbest.co.uk,0,valid
+best crm software,b2b,bing,copilot_search,pcmag.com,1,absent
+best crm software,b2b,bing,copilot_search,rottentomatoes.com,0,absent
+best crowdfunding platform,svc,bing,copilot_search,bestbuy.com,0,unreachable
+best crowdfunding platform,svc,bing,copilot_search,bestcrowdfunding.com,1,absent
+best crowdfunding platform,svc,bing,copilot_search,finantres.com,0,valid
+best crowdfunding platform,svc,bing,copilot_search,merriam-webster.com,0,absent
+best crowdfunding platform,svc,bing,copilot_search,sourceforge.net,1,valid
+best crowdfunding platform,svc,bing,copilot_search,startupsavant.com,1,valid
+best crowdfunding platform,svc,bing,copilot_search,thescaleuplab.com,1,absent
+best crowdfunding platform,svc,bing,copilot_search,top10.com,1,valid
+best crowdfunding platform,svc,bing,copilot_search,youstartups.com,1,valid
+best customer feedback tools,b2b,bing,copilot_search,chattermill.com,1,valid
+best customer feedback tools,b2b,bing,copilot_search,guideflow.com,1,absent
+best customer feedback tools,b2b,bing,copilot_search,hubspot.com,1,valid
+best customer feedback tools,b2b,bing,copilot_search,superuser.com,0,absent
+best customer feedback tools,b2b,bing,copilot_search,techradar.com,0,absent
+best customer feedback tools,b2b,bing,copilot_search,thecxlead.com,1,valid
+best customer feedback tools,b2b,bing,copilot_search,toolradar.com,1,valid
+best dashboard software,b2b,bing,copilot_search,capterra.com,1,valid
+best dashboard software,b2b,bing,copilot_search,croclub.com,1,valid
+best dashboard software,b2b,bing,copilot_search,julius.ai,1,absent
+best dashboard software,b2b,bing,copilot_search,saasworthy.com,0,absent
+best dashboard software,b2b,bing,copilot_search,softwareconnect.com,1,absent
+best dashboard software,b2b,bing,copilot_search,techrepublic.com,1,valid
+best dashboard software,b2b,bing,copilot_search,thoughtspot.com,1,valid
+best dashboard software,b2b,bing,copilot_search,worldmetrics.org,1,absent
+best dashboard software,b2b,bing,copilot_search,zoho.com,1,valid
+best data warehouse,b2b,bing,copilot_search,coursera.org,0,valid
+best data warehouse,b2b,bing,copilot_search,databricks.com,0,valid
+best data warehouse,b2b,bing,copilot_search,dataforest.ai,0,valid
+best data warehouse,b2b,bing,copilot_search,domo.com,1,valid
+best data warehouse,b2b,bing,copilot_search,dqlab.id,0,blocked
+best data warehouse,b2b,bing,copilot_search,g2.com,1,valid
+best data warehouse,b2b,bing,copilot_search,metabase.com,0,valid
+best data warehouse,b2b,bing,copilot_search,softwareadvice.com,1,valid
+best data warehouse,b2b,bing,copilot_search,thectoclub.com,1,valid
+best database for startups,dev,bing,copilot_search,chatgpt.com,0,absent
+best database for startups,dev,bing,copilot_search,makerkit.dev,1,valid
+best database for startups,dev,bing,copilot_search,rankite.com,1,valid
+best database for startups,dev,bing,copilot_search,softwr.com,0,valid
+best database for startups,dev,bing,copilot_search,sourceforge.net,1,valid
+best database for startups,dev,bing,copilot_search,techvendorindex.com,1,absent
+best database for startups,dev,bing,copilot_search,toolradar.com,1,valid
+best dating app,con,bing,copilot_search,bestdaters.com,0,absent
+best dating app,con,bing,copilot_search,bestguide.com,1,valid
+best dating app,con,bing,copilot_search,datescout.us,1,absent
+best dating app,con,bing,copilot_search,datezie.com,1,absent
+best dating app,con,bing,copilot_search,datingadvice.com,1,absent
+best dating app,con,bing,copilot_search,forbes.com,1,absent
+best dating app,con,bing,copilot_search,pcmag.com,0,absent
+best dating app,con,bing,copilot_search,remessaonline.com.br,0,absent
+best dating app,con,bing,copilot_search,techtudo.com.br,0,absent
+best document management software,b2b,bing,copilot_search,besthotels.es,0,absent
+best document management software,b2b,bing,copilot_search,bestsecret.com,0,absent
+best document management software,b2b,bing,copilot_search,business.com,1,absent
+best document management software,b2b,bing,copilot_search,cambridge.org,0,absent
+best document management software,b2b,bing,copilot_search,capterra.com,1,valid
+best document management software,b2b,bing,copilot_search,com.es,0,absent
+best document management software,b2b,bing,copilot_search,eu.org,0,unreachable
+best document management software,b2b,bing,copilot_search,softwareadvice.com,1,valid
+best document management software,b2b,bing,copilot_search,thedigitalprojectmanager.com,1,valid
+best domain registrar,svc,bing,copilot_search,cybernews.com,1,valid
+best domain registrar,svc,bing,copilot_search,forbes.com,1,absent
+best domain registrar,svc,bing,copilot_search,godaddy.com,1,absent
+best domain registrar,svc,bing,copilot_search,hostinger.com,1,valid
+best domain registrar,svc,bing,copilot_search,openprovider.com,1,absent
+best domain registrar,svc,bing,copilot_search,wix.com,1,valid
+best domain registrar,svc,bing,copilot_search,wpbeginner.com,1,valid
+best dropshipping suppliers,svc,bing,copilot_search,dodropshipping.com,1,invalid
+best dropshipping suppliers,svc,bing,copilot_search,easync.io,1,absent
+best dropshipping suppliers,svc,bing,copilot_search,salehoo.com,1,valid
+best dropshipping suppliers,svc,bing,copilot_search,shopify.com,1,valid
+best dropshipping suppliers,svc,bing,copilot_search,worldfirst.com,0,valid
+best dropshipping suppliers,svc,bing,copilot_search,zendrop.com,1,invalid
+best ecommerce platform,b2b,bing,copilot_search,ecommerceguide.com,0,absent
+best ecommerce platform,b2b,bing,copilot_search,elementor.com,0,valid
+best ecommerce platform,b2b,bing,copilot_search,forbes.com,1,absent
+best ecommerce platform,b2b,bing,copilot_search,g2.com,1,valid
+best ecommerce platform,b2b,bing,copilot_search,mobiletransaction.org,0,absent
+best ecommerce platform,b2b,bing,copilot_search,startups.co.uk,0,valid
+best ecommerce platform,b2b,bing,copilot_search,techtiqsolutions.com,0,absent
+best electric toothbrush,con,bing,copilot_search,com.hk,0,unreachable
+best electric toothbrush,con,bing,copilot_search,forbes.com,1,absent
+best electric toothbrush,con,bing,copilot_search,goodhousekeeping.com,0,valid
+best electric toothbrush,con,bing,copilot_search,hkgolden.com,0,absent
+best electric toothbrush,con,bing,copilot_search,instagram.com,0,absent
+best electric toothbrush,con,bing,copilot_search,on.cc,0,absent
+best electric toothbrush,con,bing,copilot_search,raypeople.com,0,absent
+best electric toothbrush,con,bing,copilot_search,vinkiproduction.com,0,valid
+best electric toothbrush,con,bing,copilot_search,youtube.com,1,absent
+best email client,con,bing,copilot_search,bestbuy.com,0,unreachable
+best email client,con,bing,copilot_search,emailanalytics.com,1,valid
+best email client,con,bing,copilot_search,google.com.br,0,unreachable
+best email client,con,bing,copilot_search,ind.br,0,unreachable
+best email client,con,bing,copilot_search,linguee.com.br,0,absent
+best email client,con,bing,copilot_search,pcmag.com,1,absent
+best email client,con,bing,copilot_search,premioibest.com,0,absent
+best email client,con,bing,copilot_search,techradar.com,0,absent
+best email client,con,bing,copilot_search,toolradar.com,1,valid
+best email client,con,bing,copilot_search,zapier.com,1,valid
+best email hosting,svc,bing,copilot_search,forbes.com,1,absent
+best email hosting,svc,bing,copilot_search,prehost.com,0,absent
+best email hosting,svc,bing,copilot_search,techradar.com,0,absent
+best email hosting,svc,bing,copilot_search,top10.com,1,valid
+best email hosting,svc,bing,copilot_search,worldmetrics.org,1,absent
+best email hosting,svc,bing,copilot_search,zdnet.com,0,unreachable
+best email marketing software,b2b,bing,copilot_search,capterra.com,1,valid
+best email marketing software,b2b,bing,copilot_search,emailplatformguide.com,1,absent
+best email marketing software,b2b,bing,copilot_search,emailvendorselection.com,1,valid
+best email marketing software,b2b,bing,copilot_search,forbes.com,1,absent
+best email marketing software,b2b,bing,copilot_search,g2.com,1,valid
+best email marketing software,b2b,bing,copilot_search,hostinger.com,0,valid
+best email marketing software,b2b,bing,copilot_search,pcmag.com,0,absent
+best endpoint protection,b2b,bing,copilot_search,astrologyanswers.com,0,absent
+best endpoint protection,b2b,bing,copilot_search,capterra.com,1,valid
+best endpoint protection,b2b,bing,copilot_search,gartner.com,1,absent
+best endpoint protection,b2b,bing,copilot_search,huaweicloud.com,0,blocked
+best endpoint protection,b2b,bing,copilot_search,thectoclub.com,1,valid
+best endpoint protection,b2b,bing,copilot_search,worldmetrics.org,1,absent
+best endpoint protection,b2b,bing,copilot_search,zhihu.com,0,absent
+best erp software,b2b,bing,copilot_search,erpresearch.com,1,valid
+best erp software,b2b,bing,copilot_search,forbes.com,1,absent
+best erp software,b2b,bing,copilot_search,kladana.com,0,absent
+best erp software,b2b,bing,copilot_search,omr.com,0,valid
+best erp software,b2b,bing,copilot_search,panorama-consulting.com,0,invalid
+best erp software,b2b,bing,copilot_search,reddit.com,0,absent
+best erp software,b2b,bing,copilot_search,valueadders.com.au,0,absent
+best erp software,b2b,bing,copilot_search,zoho.com,0,valid
+best error tracking tools,dev,bing,copilot_search,aapc.com,0,valid
+best error tracking tools,dev,bing,copilot_search,betterstack.com,1,invalid
+best error tracking tools,dev,bing,copilot_search,bing.com,0,absent
+best error tracking tools,dev,bing,copilot_search,microsoft.com,0,absent
+best error tracking tools,dev,bing,copilot_search,posthog.com,0,valid
+best error tracking tools,dev,bing,copilot_search,toolradar.com,1,valid
+best error tracking tools,dev,bing,copilot_search,usgs.gov,0,absent
+best esignature software,b2b,bing,copilot_search,bestbuy.com,0,unreachable
+best esignature software,b2b,bing,copilot_search,bestsecret.com,0,absent
+best esignature software,b2b,bing,copilot_search,boldsign.com,1,valid
+best esignature software,b2b,bing,copilot_search,cambridge.org,0,absent
+best esignature software,b2b,bing,copilot_search,facebook.com,0,absent
+best esignature software,b2b,bing,copilot_search,merriam-webster.com,0,absent
+best esignature software,b2b,bing,copilot_search,naturesbest.co.uk,0,valid
+best esignature software,b2b,bing,copilot_search,rottentomatoes.com,0,absent
+best esignature software,b2b,bing,copilot_search,thedigitalprojectmanager.com,1,valid
+best etl tools,b2b,bing,copilot_search,airbyte.com,1,valid
+best etl tools,b2b,bing,copilot_search,best-etl.tools,1,absent
+best etl tools,b2b,bing,copilot_search,datacamp.com,1,valid
+best etl tools,b2b,bing,copilot_search,geekflare.com,0,valid
+best etl tools,b2b,bing,copilot_search,hevodata.com,1,valid
+best etl tools,b2b,bing,copilot_search,mammoth.io,1,valid
+best etl tools,b2b,bing,copilot_search,softwaretestinghelp.com,1,absent
+best etl tools,b2b,bing,copilot_search,solutionsreview.com,1,absent
+best etl tools,b2b,bing,copilot_search,thectoclub.com,1,valid
+best etl tools,b2b,bing,copilot_search,weld.app,1,absent
+best expense management software,b2b,bing,copilot_search,g2.com,1,valid
+best expense management software,b2b,bing,copilot_search,gartner.com,1,absent
+best expense management software,b2b,bing,copilot_search,gazzetta.it,0,absent
+best expense management software,b2b,bing,copilot_search,thecfoclub.com,1,valid
+best feature flag tools,dev,bing,copilot_search,amplitude.com,1,valid
+best feature flag tools,dev,bing,copilot_search,cpoclub.com,1,valid
+best feature flag tools,dev,bing,copilot_search,flagsmith.com,1,valid
+best feature flag tools,dev,bing,copilot_search,getunleash.io,1,valid
+best feature flag tools,dev,bing,copilot_search,harness.io,1,valid
+best feature flag tools,dev,bing,copilot_search,kameleoon.com,1,valid
+best feature flag tools,dev,bing,copilot_search,posthog.com,1,valid
+best feature flag tools,dev,bing,copilot_search,stackhyre.com,0,valid
+best feature flag tools,dev,bing,copilot_search,toolradar.com,0,valid
+best field service management software,b2b,bing,copilot_search,coastapp.com,0,absent
+best field service management software,b2b,bing,copilot_search,fieldservicepro.io,0,valid
+best field service management software,b2b,bing,copilot_search,g2.com,1,valid
+best field service management software,b2b,bing,copilot_search,salesforce.com,1,invalid
+best field service management software,b2b,bing,copilot_search,softwaretestinghelp.com,0,absent
+best fitness app,con,bing,copilot_search,appnavi.jp,0,valid
+best fitness app,con,bing,copilot_search,comparesubscriptions.com,1,invalid
+best fitness app,con,bing,copilot_search,forbes.com,1,absent
+best fitness app,con,bing,copilot_search,garagegymreviews.com,1,absent
+best fitness app,con,bing,copilot_search,gymdone.com,0,valid
+best fitness app,con,bing,copilot_search,independent.co.uk,1,absent
+best fitness app,con,bing,copilot_search,medicalnewstoday.com,1,absent
+best fitness app,con,bing,copilot_search,mindbodygreen.com,1,unreachable
+best fitness app,con,bing,copilot_search,pcmag.com,0,absent
+best fitness app,con,bing,copilot_search,zapier.com,1,valid
+best food delivery app,con,bing,copilot_search,appswerecommend.com,0,valid
+best food delivery app,con,bing,copilot_search,capterra.com,0,valid
+best food delivery app,con,bing,copilot_search,choosemy.food,1,valid
+best food delivery app,con,bing,copilot_search,cnet.com,0,absent
+best food delivery app,con,bing,copilot_search,hearsmart.org,1,valid
+best food delivery app,con,bing,copilot_search,rankred.com,1,absent
+best food delivery app,con,bing,copilot_search,takeout.ai,1,absent
+best food delivery app,con,bing,copilot_search,thepointsguy.com,1,absent
+best food delivery app,con,bing,copilot_search,top10.com,1,valid
+best food delivery app,con,bing,copilot_search,upmenu.com,1,valid
+best form builder,b2b,bing,copilot_search,bestformbuilders.net,1,valid
+best form builder,b2b,bing,copilot_search,forms.app,1,valid
+best form builder,b2b,bing,copilot_search,jotform.com,1,absent
+best form builder,b2b,bing,copilot_search,paperform.com,1,valid
+best form builder,b2b,bing,copilot_search,thecxlead.com,1,valid
+best form builder,b2b,bing,copilot_search,worldmetrics.org,1,absent
+best form builder,b2b,bing,copilot_search,zapier.com,1,valid
+best freelance websites,svc,bing,copilot_search,colorlib.com,1,valid
+best freelance websites,svc,bing,copilot_search,fastwork.com,1,absent
+best freelance websites,svc,bing,copilot_search,financesonline.com,0,absent
+best freelance websites,svc,bing,copilot_search,fiverr.com,1,valid
+best freelance websites,svc,bing,copilot_search,freelancemile.com,1,valid
+best freelance websites,svc,bing,copilot_search,getmany.com,1,absent
+best freelance websites,svc,bing,copilot_search,hostinger.com,1,valid
+best freelance websites,svc,bing,copilot_search,linkedin.com,1,absent
+best freelance websites,svc,bing,copilot_search,upwork.com,1,valid
+best gaming laptop,con,bing,copilot_search,whidbeyorchestras.org,0,absent
+best git gui,dev,bing,copilot_search,devart.com,1,valid
+best git gui,dev,bing,copilot_search,git-scm.com,1,absent
+best git gui,dev,bing,copilot_search,gitoryx.com,1,valid
+best git gui,dev,bing,copilot_search,gitsquid.dev,0,valid
+best git gui,dev,bing,copilot_search,hostinger.com,1,valid
+best git gui,dev,bing,copilot_search,reddit.com,1,absent
+best git gui,dev,bing,copilot_search,sourceforge.net,1,valid
+best git gui,dev,bing,copilot_search,thesoftwarescout.com,1,absent
+best git gui,dev,bing,copilot_search,toolradar.com,0,valid
+best headless cms,dev,bing,copilot_search,brightseotools.com,1,valid
+best headless cms,dev,bing,copilot_search,cybernews.com,1,valid
+best headless cms,dev,bing,copilot_search,g2.com,1,valid
+best headless cms,dev,bing,copilot_search,hubspot.com,1,valid
+best headless cms,dev,bing,copilot_search,innowise.com,1,valid
+best headless cms,dev,bing,copilot_search,progressionagency.com,0,unreachable
+best headless cms,dev,bing,copilot_search,stateofdigitalpublishing.com,1,absent
+best headless cms,dev,bing,copilot_search,thecmo.com,1,valid
+best headless cms,dev,bing,copilot_search,worldmetrics.org,1,absent
+best heatmap software,b2b,bing,copilot_search,bloggingwizard.com,1,absent
+best heatmap software,b2b,bing,copilot_search,cpoclub.com,1,valid
+best heatmap software,b2b,bing,copilot_search,microsoft.com,0,absent
+best help desk software,b2b,bing,copilot_search,helpspot.com,1,valid
+best help desk software,b2b,bing,copilot_search,intercom.com,1,valid
+best help desk software,b2b,bing,copilot_search,pcmag.com,0,absent
+best help desk software,b2b,bing,copilot_search,softwaretestinghelp.com,1,absent
+best help desk software,b2b,bing,copilot_search,techradar.com,0,absent
+best help desk software,b2b,bing,copilot_search,thecxlead.com,1,valid
+best help desk software,b2b,bing,copilot_search,zendesk.com,1,valid
+best hr software,b2b,bing,copilot_search,business.com,1,absent
+best hr software,b2b,bing,copilot_search,capterra.com,1,valid
+best hr software,b2b,bing,copilot_search,com.de,0,absent
+best hr software,b2b,bing,copilot_search,forbes.com,1,absent
+best hr software,b2b,bing,copilot_search,haufe.de,0,absent
+best hr software,b2b,bing,copilot_search,leapsome.com,0,valid
+best hr software,b2b,bing,copilot_search,peoplemanagingpeople.com,1,unreachable
+best hr software,b2b,bing,copilot_search,rippling.com,0,valid
+best hr software,b2b,bing,copilot_search,selectsoftwarereviews.com,0,absent
+best hr software,b2b,bing,copilot_search,techradar.com,0,absent
+best ide for python,dev,bing,copilot_search,geeksforgeeks.org,1,absent
+best ide for python,dev,bing,copilot_search,guru99.com,1,unreachable
+best ide for python,dev,bing,copilot_search,hackr.io,1,absent
+best ide for python,dev,bing,copilot_search,jetbrains.com,1,absent
+best ide for python,dev,bing,copilot_search,realpython.com,1,absent
+best ide for python,dev,bing,copilot_search,simplilearn.com,1,invalid
+best ide for python,dev,bing,copilot_search,techradar.com,0,absent
+best ide for python,dev,bing,copilot_search,uvik.net,1,valid
+best ide for python,dev,bing,copilot_search,worldmetrics.org,1,absent
+best identity management software,b2b,bing,copilot_search,bestbuy.com,0,unreachable
+best identity management software,b2b,bing,copilot_search,cambridge.org,0,absent
+best identity management software,b2b,bing,copilot_search,capterra.com,1,valid
+best identity management software,b2b,bing,copilot_search,g2.com,1,valid
+best identity management software,b2b,bing,copilot_search,merriam-webster.com,0,absent
+best identity management software,b2b,bing,copilot_search,thefreedictionary.com,0,absent
+best identity management software,b2b,bing,copilot_search,thesaurus.com,0,absent
+best identity management software,b2b,bing,copilot_search,worldmetrics.org,1,absent
+best identity theft protection,svc,bing,copilot_search,allaboutcookies.org,0,valid
+best identity theft protection,svc,bing,copilot_search,axis-intelligence.com,0,invalid
+best identity theft protection,svc,bing,copilot_search,consumeraffairs.com,0,valid
+best identity theft protection,svc,bing,copilot_search,consumersadvocate.org,0,valid
+best identity theft protection,svc,bing,copilot_search,cyberguy.com,0,absent
+best identity theft protection,svc,bing,copilot_search,forbes.com,1,absent
+best identity theft protection,svc,bing,copilot_search,identityprotectionreview.com,0,absent
+best identity theft protection,svc,bing,copilot_search,usnews.com,1,unreachable
+best intranet software,b2b,bing,copilot_search,capterra.com,1,valid
+best intranet software,b2b,bing,copilot_search,gitnux.org,1,absent
+best intranet software,b2b,bing,copilot_search,guideflow.com,1,absent
+best intranet software,b2b,bing,copilot_search,peoplemanagingpeople.com,1,unreachable
+best intranet software,b2b,bing,copilot_search,softwareadvice.com,1,valid
+best intranet software,b2b,bing,copilot_search,thoughtfarmer.com,1,valid
+best intranet software,b2b,bing,copilot_search,worldmetrics.org,1,absent
+best inventory management software,b2b,bing,copilot_search,forbes.com,1,absent
+best inventory management software,b2b,bing,copilot_search,g2.com,1,valid
+best inventory management software,b2b,bing,copilot_search,pcmag.com,0,absent
+best inventory management software,b2b,bing,copilot_search,softwareadvice.com,1,valid
+best inventory management software,b2b,bing,copilot_search,softwareconnect.com,1,absent
+best inventory management software,b2b,bing,copilot_search,theretailexec.com,1,valid
+best inventory management software,b2b,bing,copilot_search,zoho.com,0,valid
+best investing app,con,bing,copilot_search,changeinvest.com,0,absent
+best investing app,con,bing,copilot_search,cnbc.com,1,absent
+best investing app,con,bing,copilot_search,finder.com,1,absent
+best investing app,con,bing,copilot_search,forbes.com,1,absent
+best investing app,con,bing,copilot_search,investing.com,1,absent
+best investing app,con,bing,copilot_search,investopedia.com,0,absent
+best investing app,con,bing,copilot_search,moneywise.com,0,absent
+best investing app,con,bing,copilot_search,nerdwallet.com,1,absent
+best investing app,con,bing,copilot_search,thepennyhoarder.com,1,absent
+best invoicing software,b2b,bing,copilot_search,fitsmallbusiness.com,1,valid
+best invoicing software,b2b,bing,copilot_search,forbes.com,1,absent
+best invoicing software,b2b,bing,copilot_search,geekflare.com,1,valid
+best invoicing software,b2b,bing,copilot_search,sleekbill.in,0,absent
+best invoicing software,b2b,bing,copilot_search,techjockey.com,0,valid
+best invoicing software,b2b,bing,copilot_search,techrepublic.com,0,valid
+best invoicing software,b2b,bing,copilot_search,thecfoclub.com,1,valid
+best invoicing software,b2b,bing,copilot_search,xero.com,0,valid
+best itsm tools,b2b,bing,copilot_search,bestaccess.com,0,absent
+best itsm tools,b2b,bing,copilot_search,bestbuy.com,0,unreachable
+best itsm tools,b2b,bing,copilot_search,cambridge.org,0,absent
+best itsm tools,b2b,bing,copilot_search,gartner.com,1,absent
+best itsm tools,b2b,bing,copilot_search,merriam-webster.com,0,absent
+best itsm tools,b2b,bing,copilot_search,softwaretestinghelp.com,1,absent
+best itsm tools,b2b,bing,copilot_search,thefreedictionary.com,0,absent
+best itsm tools,b2b,bing,copilot_search,wikipedia.org,0,absent
+best javascript framework,dev,bing,copilot_search,designveloper.com,1,absent
+best javascript framework,dev,bing,copilot_search,g2.com,1,valid
+best javascript framework,dev,bing,copilot_search,geeksforgeeks.org,1,absent
+best javascript framework,dev,bing,copilot_search,guideflow.com,1,absent
+best javascript framework,dev,bing,copilot_search,hackr.io,1,absent
+best javascript framework,dev,bing,copilot_search,kvassiliou.com,1,valid
+best javascript framework,dev,bing,copilot_search,mindinventory.com,1,invalid
+best javascript framework,dev,bing,copilot_search,softwaretestinghelp.com,1,absent
+best javascript framework,dev,bing,copilot_search,strapi.io,1,absent
+best javascript framework,dev,bing,copilot_search,testmuai.com,1,valid
+best job boards,svc,bing,copilot_search,articuler.ai,0,valid
+best job boards,svc,bing,copilot_search,builtin.com,1,absent
+best job boards,svc,bing,copilot_search,careertoolbox.org,1,absent
+best job boards,svc,bing,copilot_search,g2.com,0,valid
+best job boards,svc,bing,copilot_search,resumegenius.com,1,valid
+best job boards,svc,bing,copilot_search,scale.jobs,0,valid
+best job boards,svc,bing,copilot_search,theinterviewguys.com,1,absent
+best keyword research tools,b2b,bing,copilot_search,cambridge.org,0,absent
+best keyword research tools,b2b,bing,copilot_search,cybernews.com,0,valid
+best keyword research tools,b2b,bing,copilot_search,merriam-webster.com,0,absent
+best keyword research tools,b2b,bing,copilot_search,nealschaffer.com,1,valid
+best keyword research tools,b2b,bing,copilot_search,semrush.com,1,valid
+best keyword research tools,b2b,bing,copilot_search,seo.com,1,valid
+best keyword research tools,b2b,bing,copilot_search,surfer.ai,0,valid
+best keyword research tools,b2b,bing,copilot_search,thecmo.com,1,valid
+best keyword research tools,b2b,bing,copilot_search,wordstream.com,1,valid
+best keyword research tools,b2b,bing,copilot_search,wpbeginner.com,1,valid
+best knowledge base software,b2b,bing,copilot_search,docsio.co,0,valid
+best knowledge base software,b2b,bing,copilot_search,g2.com,1,valid
+best knowledge base software,b2b,bing,copilot_search,helpscout.com,1,valid
+best knowledge base software,b2b,bing,copilot_search,peoplemanagingpeople.com,1,unreachable
+best knowledge base software,b2b,bing,copilot_search,softwaretestinghelp.com,0,absent
+best knowledge base software,b2b,bing,copilot_search,sparrowdesk.com,1,valid
+best knowledge base software,b2b,bing,copilot_search,thedigitalprojectmanager.com,1,valid
+best knowledge base software,b2b,bing,copilot_search,toolradar.com,1,valid
+best knowledge base software,b2b,bing,copilot_search,zendesk.com,1,valid
+best landing page builder,b2b,bing,copilot_search,bloggingwizard.com,1,absent
+best landing page builder,b2b,bing,copilot_search,emailtooltester.com,0,absent
+best landing page builder,b2b,bing,copilot_search,guideflow.com,1,absent
+best landing page builder,b2b,bing,copilot_search,landingi.com,1,valid
+best landing page builder,b2b,bing,copilot_search,moosend.com,0,valid
+best landing page builder,b2b,bing,copilot_search,searchenginejournal.com,1,valid
+best landing page builder,b2b,bing,copilot_search,websiteplanet.com,0,blocked
+best landing page builder,b2b,bing,copilot_search,zapier.com,1,valid
+best language learning app,con,bing,copilot_search,apprundown.com,1,valid
+best language learning app,con,bing,copilot_search,italki.com,0,valid
+best language learning app,con,bing,copilot_search,langmitra.com,0,valid
+best language learning app,con,bing,copilot_search,lingopie.com,1,valid
+best language learning app,con,bing,copilot_search,lingq.com,1,absent
+best language learning app,con,bing,copilot_search,nytimes.com,0,absent
+best language learning app,con,bing,copilot_search,onlinecourseing.com,1,valid
+best language learning app,con,bing,copilot_search,pcmag.com,0,absent
+best language learning app,con,bing,copilot_search,techradar.com,0,absent
+best language learning app,con,bing,copilot_search,wordy.info,0,unreachable
+best laptop for students,con,bing,copilot_search,nytimes.com,0,absent
+best laptop for students,con,bing,copilot_search,pcmag.com,0,absent
+best laptop for students,con,bing,copilot_search,techradar.com,0,absent
+best laptop for students,con,bing,copilot_search,telstra.com.au,0,absent
+best laptop for students,con,bing,copilot_search,trustedreviews.com,1,absent
+best live chat software,b2b,bing,copilot_search,bestbuy.com,0,unreachable
+best live chat software,b2b,bing,copilot_search,bestsecret.com,0,absent
+best live chat software,b2b,bing,copilot_search,capterra.com,1,valid
+best live chat software,b2b,bing,copilot_search,dragapp.com,1,valid
+best live chat software,b2b,bing,copilot_search,hiverhq.com,0,invalid
+best live chat software,b2b,bing,copilot_search,intercom.com,1,valid
+best live chat software,b2b,bing,copilot_search,steuerberaterplattform-bstbk.de,0,absent
+best live chat software,b2b,bing,copilot_search,techradar.com,0,absent
+best live chat software,b2b,bing,copilot_search,wallu.ai,1,valid
+best live chat software,b2b,bing,copilot_search,worldmetrics.org,1,absent
+best llc formation service,svc,bing,copilot_search,bestbuy.com,0,unreachable
+best llc formation service,svc,bing,copilot_search,bestcycling.com,0,absent
+best llc formation service,svc,bing,copilot_search,cambridge.org,0,absent
+best llc formation service,svc,bing,copilot_search,forbes.com,1,absent
+best llc formation service,svc,bing,copilot_search,laboratoriosbest.com,0,unreachable
+best llc formation service,svc,bing,copilot_search,linguee.co,0,absent
+best llc formation service,svc,bing,copilot_search,nerdwallet.com,1,absent
+best llc formation service,svc,bing,copilot_search,venturesmarter.com,1,valid
+best llc formation service,svc,bing,copilot_search,wordreference.com,0,absent
+best lms software,b2b,bing,copilot_search,capterra.com,1,valid
+best lms software,b2b,bing,copilot_search,elearningindustry.com,1,absent
+best lms software,b2b,bing,copilot_search,forbes.com,1,absent
+best lms software,b2b,bing,copilot_search,selecthub.com,1,absent
+best lms software,b2b,bing,copilot_search,softwareadvice.com,1,valid
+best lms software,b2b,bing,copilot_search,softwaretestinghelp.com,1,absent
+best lms software,b2b,bing,copilot_search,worldmetrics.org,1,absent
+best lms software,b2b,bing,copilot_search,youtube.com,0,absent
+best log management tools,dev,bing,copilot_search,betterstack.com,1,invalid
+best log management tools,dev,bing,copilot_search,comparitech.com,1,valid
+best log management tools,dev,bing,copilot_search,expertinsights.com,1,absent
+best log management tools,dev,bing,copilot_search,middleware.io,1,valid
+best log management tools,dev,bing,copilot_search,parseable.com,1,valid
+best log management tools,dev,bing,copilot_search,signoz.io,1,valid
+best log management tools,dev,bing,copilot_search,thectoclub.com,1,valid
+best log management tools,dev,bing,copilot_search,youstable.com,0,valid
+best logo maker,svc,bing,copilot_search,ailogocreator.io,0,valid
+best logo maker,svc,bing,copilot_search,brandcrowd.com,0,valid
+best logo maker,svc,bing,copilot_search,canva.com,1,absent
+best logo maker,svc,bing,copilot_search,creativebloq.com,0,absent
+best logo maker,svc,bing,copilot_search,design.com,1,valid
+best logo maker,svc,bing,copilot_search,magichour.ai,0,valid
+best logo maker,svc,bing,copilot_search,reddit.com,0,absent
+best logo maker,svc,bing,copilot_search,techradar.com,0,absent
+best logo maker,svc,bing,copilot_search,worldmetrics.org,1,absent
+best low code platform,dev,bing,copilot_search,g2.com,1,valid
+best low code platform,dev,bing,copilot_search,guideflow.com,1,absent
+best low code platform,dev,bing,copilot_search,ngenioussolutions.com,0,absent
+best low code platform,dev,bing,copilot_search,softwaretestinghelp.com,1,absent
+best low code platform,dev,bing,copilot_search,thectoclub.com,1,valid
+best low code platform,dev,bing,copilot_search,tooljet.com,1,valid
+best low code platform,dev,bing,copilot_search,weweb.io,0,valid
+best low code platform,dev,bing,copilot_search,zapier.com,0,valid
+best marketing automation software,b2b,bing,copilot_search,brevo.com,1,valid
+best marketing automation software,b2b,bing,copilot_search,capterra.com,1,valid
+best marketing automation software,b2b,bing,copilot_search,fitsmallbusiness.com,1,valid
+best marketing automation software,b2b,bing,copilot_search,g2.com,1,valid
+best marketing automation software,b2b,bing,copilot_search,hubspot.com,0,valid
+best marketing automation software,b2b,bing,copilot_search,softwareadvice.com,0,valid
+best marketing automation software,b2b,bing,copilot_search,thecmo.com,1,valid
+best marketing automation software,b2b,bing,copilot_search,toolradar.com,1,valid
+best marketing automation software,b2b,bing,copilot_search,worldmetrics.org,1,absent
+best mattress,con,bing,copilot_search,forbes.com,1,absent
+best mattress,con,bing,copilot_search,goodhousekeeping.com,0,valid
+best mattress,con,bing,copilot_search,mattressnerd.com,0,absent
+best mattress,con,bing,copilot_search,mattressnut.com,0,valid
+best mattress,con,bing,copilot_search,nytimes.com,0,absent
+best mattress,con,bing,copilot_search,rtings.com,0,absent
+best mattress,con,bing,copilot_search,sleepdoctor.com,0,valid
+best mattress,con,bing,copilot_search,sleepfoundation.org,1,absent
+best mattress,con,bing,copilot_search,thespruce.com,0,absent
+best mattress,con,bing,copilot_search,tomsguide.com,0,absent
+best meal kit delivery,con,bing,copilot_search,cnet.com,1,absent
+best meal kit delivery,con,bing,copilot_search,csnearmelk.com,0,absent
+best meal kit delivery,con,bing,copilot_search,deliveryrank.com,0,absent
+best meal kit delivery,con,bing,copilot_search,foodandwine.com,0,absent
+best meal kit delivery,con,bing,copilot_search,foodnetwork.com,1,absent
+best meal kit delivery,con,bing,copilot_search,goodhousekeeping.com,0,valid
+best meal kit delivery,con,bing,copilot_search,pcmag.com,0,absent
+best meal kit delivery,con,bing,copilot_search,seriouseats.com,0,absent
+best meal kit delivery,con,bing,copilot_search,tasteofhome.com,1,absent
+best meal kit delivery,con,bing,copilot_search,wired.com,0,absent
+best meditation app,con,bing,copilot_search,cnet.com,0,absent
+best meditation app,con,bing,copilot_search,declutterthemind.com,1,valid
+best meditation app,con,bing,copilot_search,forbes.com,1,absent
+best meditation app,con,bing,copilot_search,garagegymreviews.com,1,absent
+best meditation app,con,bing,copilot_search,innercalmguide.com,1,valid
+best meditation app,con,bing,copilot_search,lifewire.com,0,absent
+best meditation app,con,bing,copilot_search,medicalnewstoday.com,0,absent
+best meditation app,con,bing,copilot_search,mindfulsuite.com,1,absent
+best meditation app,con,bing,copilot_search,nytimes.com,0,absent
+best meditation app,con,bing,copilot_search,verywellmind.com,0,absent
+best meeting scheduler app,b2b,bing,copilot_search,calendly.com,0,valid
+best meeting scheduler app,b2b,bing,copilot_search,forbes.com,1,absent
+best meeting scheduler app,b2b,bing,copilot_search,github.com,0,valid
+best meeting scheduler app,b2b,bing,copilot_search,larksuite.com,1,absent
+best meeting scheduler app,b2b,bing,copilot_search,meetingnotes.com,1,absent
+best meeting scheduler app,b2b,bing,copilot_search,peoplemanagingpeople.com,1,unreachable
+best meeting scheduler app,b2b,bing,copilot_search,pumble.com,0,valid
+best meeting scheduler app,b2b,bing,copilot_search,worldmetrics.org,1,absent
+best meeting scheduler app,b2b,bing,copilot_search,zapier.com,1,valid
+best meeting scheduler app,b2b,bing,copilot_search,zhihu.com,0,absent
+best moving companies,svc,bing,copilot_search,checkatrade.com,0,valid
+best moving companies,svc,bing,copilot_search,comparemymove.com,0,absent
+best moving companies,svc,bing,copilot_search,imoveuk.co.uk,0,absent
+best moving companies,svc,bing,copilot_search,movequotelocal.co.uk,0,valid
+best moving companies,svc,bing,copilot_search,rightmove.co.uk,0,absent
+best moving companies,svc,bing,copilot_search,shiftrow.co.uk,0,absent
+best moving companies,svc,bing,copilot_search,trustatrader.com,0,valid
+best moving companies,svc,bing,copilot_search,trustpilot.com,0,absent
+best music streaming service,con,bing,copilot_search,cnet.com,0,absent
+best music streaming service,con,bing,copilot_search,com.py,0,unreachable
+best music streaming service,con,bing,copilot_search,freeyourmusic.com,1,valid
+best music streaming service,con,bing,copilot_search,headphonesty.com,1,absent
+best music streaming service,con,bing,copilot_search,pcmag.com,1,absent
+best music streaming service,con,bing,copilot_search,techradar.com,0,absent
+best music streaming service,con,bing,copilot_search,whathifi.com,0,absent
+best no code app builder,dev,bing,copilot_search,adalo.com,0,valid
+best no code app builder,dev,bing,copilot_search,baserow.io,0,valid
+best no code app builder,dev,bing,copilot_search,mindstudio.ai,0,valid
+best no code app builder,dev,bing,copilot_search,shipper.now,0,absent
+best no code app builder,dev,bing,copilot_search,softr.io,0,valid
+best no code app builder,dev,bing,copilot_search,thectoclub.com,1,valid
+best no code app builder,dev,bing,copilot_search,zapier.com,1,valid
+best note taking app,con,bing,copilot_search,bestbuy.com,0,unreachable
+best note taking app,con,bing,copilot_search,britannicaenglish.com,0,unreachable
+best note taking app,con,bing,copilot_search,cambridge.org,0,absent
+best note taking app,con,bing,copilot_search,lifewire.com,0,absent
+best note taking app,con,bing,copilot_search,merriam-webster.com,0,absent
+best note taking app,con,bing,copilot_search,pcmag.com,1,absent
+best note taking app,con,bing,copilot_search,techshout.com,1,invalid
+best note taking app,con,bing,copilot_search,thebestegypt.com,0,absent
+best note taking app,con,bing,copilot_search,wikipedia.org,0,absent
+best note taking app,con,bing,copilot_search,wordreference.com,0,absent
+best nps software,b2b,bing,copilot_search,amplitude.com,1,valid
+best nps software,b2b,bing,copilot_search,capterra.com,1,valid
+best nps software,b2b,bing,copilot_search,questionpro.com,1,absent
+best nps software,b2b,bing,copilot_search,referralrock.com,0,valid
+best nps software,b2b,bing,copilot_search,softwareadvice.com,1,valid
+best nps software,b2b,bing,copilot_search,surveysensum.com,1,absent
+best nps software,b2b,bing,copilot_search,thecxlead.com,1,valid
+best nps software,b2b,bing,copilot_search,toolradar.com,1,valid
+best nps software,b2b,bing,copilot_search,worldmetrics.org,1,absent
+best office chair,con,bing,copilot_search,forbes.com,1,absent
+best office chair,con,bing,copilot_search,lesnumeriques.com,0,unreachable
+best office chair,con,bing,copilot_search,nytimes.com,0,absent
+best office chair,con,bing,copilot_search,pcmag.com,1,absent
+best office chair,con,bing,copilot_search,techradar.com,0,absent
+best office chair,con,bing,copilot_search,wired.com,1,absent
+best online course platform,svc,bing,copilot_search,absorbai.com,0,valid
+best online course platform,svc,bing,copilot_search,learnworlds.com,0,valid
+best online course platform,svc,bing,copilot_search,learnybox.com,0,valid
+best online course platform,svc,bing,copilot_search,onlinecourseing.com,1,valid
+best online course platform,svc,bing,copilot_search,pcmag.com,0,absent
+best online course platform,svc,bing,copilot_search,reddit.com,0,absent
+best orm for nodejs,dev,bing,copilot_search,chat2db.ai,1,valid
+best orm for nodejs,dev,bing,copilot_search,dev.to,1,valid
+best orm for nodejs,dev,bing,copilot_search,dotcubetechnologies.com,1,absent
+best orm for nodejs,dev,bing,copilot_search,kerneldaily.com,0,absent
+best orm for nodejs,dev,bing,copilot_search,medium.com,1,absent
+best orm for nodejs,dev,bing,copilot_search,prisma.io,1,valid
+best orm for nodejs,dev,bing,copilot_search,strapi.io,1,absent
+best orm for nodejs,dev,bing,copilot_search,thedataguy.pro,1,absent
+best password manager,con,bing,copilot_search,consumerreports.org,1,absent
+best password manager,con,bing,copilot_search,cyberguy.com,0,absent
+best password manager,con,bing,copilot_search,cyberinsider.com,1,absent
+best password manager,con,bing,copilot_search,engadget.com,0,absent
+best password manager,con,bing,copilot_search,passwordmanager.com,1,absent
+best password manager,con,bing,copilot_search,pcmag.com,0,absent
+best password manager,con,bing,copilot_search,pcworld.com,0,absent
+best password manager,con,bing,copilot_search,wired.com,0,absent
+best password manager,con,bing,copilot_search,zdnet.com,0,unreachable
+best payroll service,svc,bing,copilot_search,adp.com,1,valid
+best payroll service,svc,bing,copilot_search,forbes.com,1,absent
+best payroll service,svc,bing,copilot_search,onpay.com,1,absent
+best payroll service,svc,bing,copilot_search,pcmag.com,0,absent
+best payroll service,svc,bing,copilot_search,peoplemanagingpeople.com,1,unreachable
+best payroll service,svc,bing,copilot_search,topconsumerreviews.com,0,absent
+best payroll software,b2b,bing,copilot_search,capterra.com,0,valid
+best payroll software,b2b,bing,copilot_search,comparebusinessbills.co.uk,0,absent
+best payroll software,b2b,bing,copilot_search,forbes.com,1,absent
+best payroll software,b2b,bing,copilot_search,g2.com,0,valid
+best payroll software,b2b,bing,copilot_search,pcmag.com,0,absent
+best payroll software,b2b,bing,copilot_search,peoplemanagingpeople.com,0,unreachable
+best payroll software,b2b,bing,copilot_search,techrepublic.com,1,valid
+best payroll software,b2b,bing,copilot_search,techround.co.uk,0,valid
+best pdf editor,con,bing,copilot_search,bestbuy.com,0,unreachable
+best pdf editor,con,bing,copilot_search,britannicaenglish.com,0,unreachable
+best pdf editor,con,bing,copilot_search,cambridge.org,0,absent
+best pdf editor,con,bing,copilot_search,egybest.website,0,absent
+best pdf editor,con,bing,copilot_search,merriam-webster.com,0,absent
+best pdf editor,con,bing,copilot_search,pcmag.com,1,absent
+best pdf editor,con,bing,copilot_search,pcworld.com,1,absent
+best pdf editor,con,bing,copilot_search,thebestegypt.com,0,absent
+best pdf editor,con,bing,copilot_search,wikipedia.org,0,absent
+best pdf editor,con,bing,copilot_search,wordreference.com,0,absent
+best photo editing app,con,bing,copilot_search,elevenforum.com,0,absent
+best photo editing app,con,bing,copilot_search,microsoft.com,0,absent
+best photo editing app,con,bing,copilot_search,pcmag.com,0,absent
+best podcast hosting,svc,bing,copilot_search,contentmavericks.com,1,valid
+best podcast hosting,svc,bing,copilot_search,descript.com,1,invalid
+best podcast hosting,svc,bing,copilot_search,g2.com,1,valid
+best podcast hosting,svc,bing,copilot_search,podcastinsights.com,1,absent
+best podcast hosting,svc,bing,copilot_search,riverside.com,1,absent
+best podcast hosting,svc,bing,copilot_search,rss.com,1,absent
+best podcast hosting,svc,bing,copilot_search,thecmo.com,1,valid
+best podcast hosting,svc,bing,copilot_search,thepodcasthost.com,1,valid
+best podcast hosting,svc,bing,copilot_search,thepodosphere.com,0,valid
+best podcast hosting,svc,bing,copilot_search,wpbeginner.com,1,valid
+best pos system,b2b,bing,copilot_search,businessnewsdaily.com,0,absent
+best pos system,b2b,bing,copilot_search,forbes.com,1,absent
+best pos system,b2b,bing,copilot_search,technologyadvice.com,1,valid
+best pos system,b2b,bing,copilot_search,techradar.com,0,absent
+best pos system,b2b,bing,copilot_search,techrepublic.com,1,valid
+best pos system,b2b,bing,copilot_search,top10.com,0,valid
+best ppc agency,svc,bing,copilot_search,reddit.com,0,absent
+best print on demand companies,svc,bing,copilot_search,dodropshipping.com,1,invalid
+best print on demand companies,svc,bing,copilot_search,forbes.com,1,absent
+best print on demand companies,svc,bing,copilot_search,merchone.com,1,valid
+best print on demand companies,svc,bing,copilot_search,michaelessek.com,1,absent
+best print on demand companies,svc,bing,copilot_search,mockuphq.com,1,absent
+best print on demand companies,svc,bing,copilot_search,printful.com,1,valid
+best print on demand companies,svc,bing,copilot_search,printify.com,1,valid
+best print on demand companies,svc,bing,copilot_search,printkk.com,0,valid
+best print on demand companies,svc,bing,copilot_search,shopify.com,1,valid
+best print on demand companies,svc,bing,copilot_search,wix.com,0,valid
+best product analytics tools,b2b,bing,copilot_search,amplitude.com,1,valid
+best product analytics tools,b2b,bing,copilot_search,clickup.com,1,valid
+best product analytics tools,b2b,bing,copilot_search,cpoclub.com,1,valid
+best product analytics tools,b2b,bing,copilot_search,g2.com,1,valid
+best product analytics tools,b2b,bing,copilot_search,guideflow.com,1,absent
+best product analytics tools,b2b,bing,copilot_search,productanalyticstools.com,1,absent
+best product analytics tools,b2b,bing,copilot_search,softwareadvice.com,1,valid
+best product analytics tools,b2b,bing,copilot_search,softwarefinder.com,1,valid
+best product analytics tools,b2b,bing,copilot_search,toolradar.com,1,valid
+best project management software,b2b,bing,copilot_search,capterra.com,1,valid
+best project management software,b2b,bing,copilot_search,forbes.com,1,absent
+best project management software,b2b,bing,copilot_search,pcmag.com,0,absent
+best project management software,b2b,bing,copilot_search,project-management.com,1,valid
+best project management software,b2b,bing,copilot_search,projectmanager.com,1,valid
+best project management software,b2b,bing,copilot_search,smartsheet.com,0,valid
+best project management software,b2b,bing,copilot_search,techrepublic.com,1,valid
+best project management software,b2b,bing,copilot_search,thedigitalprojectmanager.com,1,valid
+best project management software,b2b,bing,copilot_search,toolradar.com,1,valid
+best project management software,b2b,bing,copilot_search,top10.com,1,valid
+best proxy service,dev,bing,copilot_search,cnet.com,0,absent
+best proxy service,dev,bing,copilot_search,codeless.co,1,absent
+best proxy service,dev,bing,copilot_search,geekflare.com,1,valid
+best proxy service,dev,bing,copilot_search,guru99.com,1,unreachable
+best proxy service,dev,bing,copilot_search,pcmag.com,0,absent
+best proxy service,dev,bing,copilot_search,privacyradar.com,1,valid
+best proxy service,dev,bing,copilot_search,security.org,1,valid
+best proxy service,dev,bing,copilot_search,thunderbit.com,0,valid
+best proxy service,dev,bing,copilot_search,top-proxy.com,0,valid
+best proxy service,dev,bing,copilot_search,zdnet.com,0,unreachable
+best rank tracker,b2b,bing,copilot_search,bloggingwizard.com,1,absent
+best rank tracker,b2b,bing,copilot_search,contentmavericks.com,1,valid
+best rank tracker,b2b,bing,copilot_search,guideflow.com,1,absent
+best rank tracker,b2b,bing,copilot_search,onelittleweb.com,1,invalid
+best rank tracker,b2b,bing,copilot_search,proranktracker.com,0,absent
+best rank tracker,b2b,bing,copilot_search,thecmo.com,1,valid
+best rank tracker,b2b,bing,copilot_search,thunderbit.com,1,valid
+best rank tracker,b2b,bing,copilot_search,worldmetrics.org,1,absent
+best rank tracker,b2b,bing,copilot_search,wpbeginner.com,0,valid
+best rank tracker,b2b,bing,copilot_search,zapier.com,1,valid
+best react component library,dev,bing,copilot_search,bankier.pl,0,absent
+best react component library,dev,bing,copilot_search,best-online.pl,0,absent
+best react component library,dev,bing,copilot_search,builder.io,1,valid
+best react component library,dev,bing,copilot_search,com.pl,0,unreachable
+best react component library,dev,bing,copilot_search,eu.org,0,unreachable
+best react component library,dev,bing,copilot_search,prismic.io,1,valid
+best react component library,dev,bing,copilot_search,pwn.pl,0,blocked
+best recruiting software,b2b,bing,copilot_search,capterra.com,1,valid
+best recruiting software,b2b,bing,copilot_search,softwareadvice.com,1,valid
+best recruiting software,b2b,bing,copilot_search,softwareworld.co,0,valid
+best registered agent service,svc,bing,copilot_search,chamberofcommerce.org,1,absent
+best registered agent service,svc,bing,copilot_search,forbes.com,1,absent
+best registered agent service,svc,bing,copilot_search,foundedright.com,0,absent
+best registered agent service,svc,bing,copilot_search,stackoverflow.com,0,absent
+best robot vacuum,con,bing,copilot_search,bhg.com,0,absent
+best robot vacuum,con,bing,copilot_search,cnet.com,0,absent
+best robot vacuum,con,bing,copilot_search,consumerreports.org,0,absent
+best robot vacuum,con,bing,copilot_search,goodhousekeeping.com,0,valid
+best robot vacuum,con,bing,copilot_search,nytimes.com,0,absent
+best robot vacuum,con,bing,copilot_search,pcmag.com,1,absent
+best robot vacuum,con,bing,copilot_search,robotvacadvisor.com,1,absent
+best robot vacuum,con,bing,copilot_search,tomsguide.com,0,absent
+best robot vacuum,con,bing,copilot_search,vacuumwars.com,1,valid
+best robot vacuum,con,bing,copilot_search,wired.com,0,absent
+best running shoes,con,bing,copilot_search,marathonhandbook.com,0,absent
+best running shoes,con,bing,copilot_search,menshealth.com,0,absent
+best running shoes,con,bing,copilot_search,outdoorgearlab.com,1,absent
+best running shoes,con,bing,copilot_search,runnersworld.com,1,absent
+best running shoes,con,bing,copilot_search,runningstate.com,0,absent
+best running shoes,con,bing,copilot_search,runrepeat.com,1,absent
+best running shoes,con,bing,copilot_search,runtothefinish.com,1,absent
+best running shoes,con,bing,copilot_search,theruntesters.com,0,absent
+best sales engagement platform,b2b,bing,copilot_search,aimadefor.com,0,absent
+best sales engagement platform,b2b,bing,copilot_search,b2breviews.com,1,absent
+best sales engagement platform,b2b,bing,copilot_search,hubspot.com,1,valid
+best sales engagement platform,b2b,bing,copilot_search,reddit.com,0,absent
+best sales engagement platform,b2b,bing,copilot_search,salesforce.com,1,invalid
+best sales engagement platform,b2b,bing,copilot_search,supered.io,0,unreachable
+best sales engagement platform,b2b,bing,copilot_search,telstra.com.au,0,absent
+best screen recorder,con,bing,copilot_search,ispringsolutions.com,1,valid
+best screen recorder,con,bing,copilot_search,obsbot.com,1,valid
+best screen recorder,con,bing,copilot_search,screen-recorder.com,0,absent
+best screen recorder,con,bing,copilot_search,screenapp.io,1,valid
+best screen recorder,con,bing,copilot_search,screenrec.com,0,absent
+best screen recorder,con,bing,copilot_search,techradar.com,0,absent
+best screen recorder,con,bing,copilot_search,techsmith.com,1,absent
+best screen recorder,con,bing,copilot_search,thebestscreenrecorder.com,1,valid
+best screen recorder,con,bing,copilot_search,toolradar.com,1,valid
+best seo agency,svc,bing,copilot_search,clutch.co,0,absent
+best seo agency,svc,bing,copilot_search,fizjapan.com,0,absent
+best seo agency,svc,bing,copilot_search,g2.com,1,valid
+best seo agency,svc,bing,copilot_search,goodfirms.co,1,valid
+best seo agency,svc,bing,copilot_search,nealschaffer.com,1,valid
+best seo agency,svc,bing,copilot_search,redseo.io,0,valid
+best seo agency,svc,bing,copilot_search,searchbloom.com,1,invalid
+best seo agency,svc,bing,copilot_search,sortlist.com,0,valid
+best seo agency,svc,bing,copilot_search,techreviewer.co,0,unreachable
+best seo agency,svc,bing,copilot_search,thecmo.com,1,valid
+best seo tools,b2b,bing,copilot_search,github.com,0,valid
+best seo tools,b2b,bing,copilot_search,marketermilk.com,1,absent
+best seo tools,b2b,bing,copilot_search,reddit.com,0,absent
+best seo tools,b2b,bing,copilot_search,toolradar.com,1,valid
+best seo tools,b2b,bing,copilot_search,zapier.com,1,valid
+best seo tools,b2b,bing,copilot_search,zhihu.com,0,absent
+best server monitoring tools,dev,bing,copilot_search,betterstack.com,1,invalid
+best server monitoring tools,dev,bing,copilot_search,dotcom-monitor.com,0,valid
+best server monitoring tools,dev,bing,copilot_search,eginnovations.com,1,valid
+best server monitoring tools,dev,bing,copilot_search,geekflare.com,1,valid
+best server monitoring tools,dev,bing,copilot_search,guideflow.com,1,absent
+best server monitoring tools,dev,bing,copilot_search,ittsystems.com,1,absent
+best server monitoring tools,dev,bing,copilot_search,thectoclub.com,1,valid
+best server monitoring tools,dev,bing,copilot_search,uptimerobot.com,1,valid
+best server monitoring tools,dev,bing,copilot_search,worldmetrics.org,1,absent
+best server monitoring tools,dev,bing,copilot_search,xitoring.com,1,valid
+best serverless platform,dev,bing,copilot_search,ainotely.com,1,valid
+best serverless platform,dev,bing,copilot_search,back4app.com,1,valid
+best serverless platform,dev,bing,copilot_search,guideflow.com,1,absent
+best serverless platform,dev,bing,copilot_search,prisma.io,1,valid
+best serverless platform,dev,bing,copilot_search,railway.com,1,valid
+best serverless platform,dev,bing,copilot_search,rankite.com,1,valid
+best serverless platform,dev,bing,copilot_search,resource.fyi,1,valid
+best serverless platform,dev,bing,copilot_search,softwaresuggest.com,1,absent
+best serverless platform,dev,bing,copilot_search,sourceforge.net,1,valid
+best serverless platform,dev,bing,copilot_search,vercel.com,1,valid
+best session recording software,b2b,bing,copilot_search,contentsquare.com,1,valid
+best session recording software,b2b,bing,copilot_search,gitnux.org,1,absent
+best session recording software,b2b,bing,copilot_search,guideflow.com,1,absent
+best session recording software,b2b,bing,copilot_search,inspectlet.com,1,absent
+best session recording software,b2b,bing,copilot_search,motadata.com,1,valid
+best session recording software,b2b,bing,copilot_search,plerdy.com,1,valid
+best session recording software,b2b,bing,copilot_search,thecxlead.com,1,valid
+best session recording software,b2b,bing,copilot_search,thegeeksclub.com,1,valid
+best session recording software,b2b,bing,copilot_search,wingify.com,1,valid
+best session recording software,b2b,bing,copilot_search,worldmetrics.org,1,absent
+best siem tools,b2b,bing,copilot_search,axis-intelligence.com,1,invalid
+best siem tools,b2b,bing,copilot_search,cipherssecurity.com,0,absent
+best siem tools,b2b,bing,copilot_search,cybersecuritynews.com,1,unreachable
+best siem tools,b2b,bing,copilot_search,fortinet.com,1,absent
+best siem tools,b2b,bing,copilot_search,itreview.jp,0,absent
+best siem tools,b2b,bing,copilot_search,manageengine.com,1,valid
+best siem tools,b2b,bing,copilot_search,paloaltonetworks.com,1,valid
+best siem tools,b2b,bing,copilot_search,sentinelone.com,1,valid
+best siem tools,b2b,bing,copilot_search,thectoclub.com,1,valid
+best small business credit card,svc,bing,copilot_search,forbes.com,1,absent
+best small business credit card,svc,bing,copilot_search,nerdwallet.com,1,absent
+best small business credit card,svc,bing,copilot_search,reddit.com,0,absent
+best smartwatch,con,bing,copilot_search,amazon.in,0,absent
+best smartwatch,con,bing,copilot_search,digit.in,0,valid
+best smartwatch,con,bing,copilot_search,flipkart.com,0,absent
+best smartwatch,con,bing,copilot_search,guidespot.com,0,absent
+best smartwatch,con,bing,copilot_search,pcmag.com,1,absent
+best smartwatch,con,bing,copilot_search,slashgear.com,0,absent
+best smartwatch,con,bing,copilot_search,titan.co.in,0,absent
+best smartwatch,con,bing,copilot_search,trustedreviews.com,1,absent
+best smartwatch,con,bing,copilot_search,wearablexp.com,0,invalid
+best social media management tools,b2b,bing,copilot_search,buffer.com,1,valid
+best social media management tools,b2b,bing,copilot_search,canva.com,0,absent
+best social media management tools,b2b,bing,copilot_search,forbes.com,0,absent
+best social media management tools,b2b,bing,copilot_search,g2.com,1,valid
+best social media management tools,b2b,bing,copilot_search,guideflow.com,1,absent
+best social media management tools,b2b,bing,copilot_search,hootsuite.com,0,valid
+best social media management tools,b2b,bing,copilot_search,selecthub.com,1,absent
+best social media management tools,b2b,bing,copilot_search,toolradar.com,1,valid
+best social media management tools,b2b,bing,copilot_search,zapier.com,1,valid
+best standing desk,con,bing,copilot_search,businessinsider.com,1,valid
+best standing desk,con,bing,copilot_search,cnet.com,0,absent
+best standing desk,con,bing,copilot_search,forbes.com,1,absent
+best standing desk,con,bing,copilot_search,independent.co.uk,1,absent
+best standing desk,con,bing,copilot_search,nytimes.com,1,absent
+best standing desk,con,bing,copilot_search,standdesklab.com,1,valid
+best standing desk,con,bing,copilot_search,standingdeskpicks.com,0,absent
+best standing desk,con,bing,copilot_search,techradar.com,0,absent
+best standing desk,con,bing,copilot_search,tomsguide.com,0,absent
+best standing desk,con,bing,copilot_search,wired.com,0,absent
+best static site generator,dev,bing,copilot_search,geeksforgeeks.org,1,absent
+best static site generator,dev,bing,copilot_search,github.com,1,valid
+best static site generator,dev,bing,copilot_search,jamstack.org,1,unreachable
+best static site generator,dev,bing,copilot_search,jekyllpad.com,1,absent
+best static site generator,dev,bing,copilot_search,naturaily.com,1,valid
+best static site generator,dev,bing,copilot_search,sevalla.com,1,valid
+best static site generator,dev,bing,copilot_search,techradar.com,0,absent
+best static site generator,dev,bing,copilot_search,techwench.com,1,absent
+best static site generator,dev,bing,copilot_search,testmuai.com,1,valid
+best static site generator,dev,bing,copilot_search,voivoinfotech.com,1,absent
+best stock photo site,svc,bing,copilot_search,bestaccess.com,0,absent
+best stock photo site,svc,bing,copilot_search,bestbuy.com,0,unreachable
+best stock photo site,svc,bing,copilot_search,cambridge.org,0,absent
+best stock photo site,svc,bing,copilot_search,expertphotography.com,1,valid
+best stock photo site,svc,bing,copilot_search,merriam-webster.com,0,absent
+best stock photo site,svc,bing,copilot_search,photoworkout.com,1,invalid
+best stock photo site,svc,bing,copilot_search,thefreedictionary.com,0,absent
+best stock photo site,svc,bing,copilot_search,wikipedia.org,0,absent
+best streaming service,con,bing,copilot_search,businessinsider.com,1,valid
+best streaming service,con,bing,copilot_search,cabletv.com,1,absent
+best streaming service,con,bing,copilot_search,cnet.com,0,absent
+best streaming service,con,bing,copilot_search,engadget.com,0,absent
+best streaming service,con,bing,copilot_search,pcmag.com,1,absent
+best streaming service,con,bing,copilot_search,reviews.org,1,absent
+best streaming service,con,bing,copilot_search,showcase-tv.com,0,absent
+best streaming service,con,bing,copilot_search,tomsguide.com,0,absent
+best streaming service,con,bing,copilot_search,usnews.com,1,unreachable
+best streaming service,con,bing,copilot_search,whathifi.com,0,absent
+best subscription billing software,b2b,bing,copilot_search,apps365.com,0,invalid
+best subscription billing software,b2b,bing,copilot_search,g2.com,1,valid
+best subscription billing software,b2b,bing,copilot_search,salesforce.com,0,invalid
+best subscription billing software,b2b,bing,copilot_search,softwareadvice.com,1,valid
+best subscription billing software,b2b,bing,copilot_search,solidgate.com,1,valid
+best subscription billing software,b2b,bing,copilot_search,theretailexec.com,1,valid
+best subscription billing software,b2b,bing,copilot_search,whop.com,1,valid
+best survey tools,b2b,bing,copilot_search,best-magazin.com,0,absent
+best survey tools,b2b,bing,copilot_search,bestdinner.pet,0,absent
+best survey tools,b2b,bing,copilot_search,cambridge.org,0,absent
+best survey tools,b2b,bing,copilot_search,guideflow.com,1,absent
+best survey tools,b2b,bing,copilot_search,smartsurvey.com,1,valid
+best survey tools,b2b,bing,copilot_search,toolradar.com,1,valid
+best survey tools,b2b,bing,copilot_search,top-radio.ru,0,absent
+best survey tools,b2b,bing,copilot_search,wooordhunt.ru,0,absent
+best survey tools,b2b,bing,copilot_search,worldmetrics.org,1,absent
+best tax software,con,bing,copilot_search,axis-intelligence.com,1,invalid
+best tax software,con,bing,copilot_search,forbes.com,1,absent
+best tax software,con,bing,copilot_search,gov.it,0,unreachable
+best tax software,con,bing,copilot_search,investopedia.com,0,absent
+best tax software,con,bing,copilot_search,istruzione.it,0,absent
+best tax software,con,bing,copilot_search,pcmag.com,0,absent
+best tax software,con,bing,copilot_search,techradar.com,0,absent
+best tax software,con,bing,copilot_search,thecfoclub.com,1,valid
+best terminal emulator,dev,bing,copilot_search,devtoolreviews.com,1,valid
+best terminal emulator,dev,bing,copilot_search,devtoolsguide.com,1,absent
+best terminal emulator,dev,bing,copilot_search,g2.com,1,valid
+best terminal emulator,dev,bing,copilot_search,itsfoss.com,1,valid
+best terminal emulator,dev,bing,copilot_search,linuxstans.com,1,valid
+best terminal emulator,dev,bing,copilot_search,maketecheasier.com,1,absent
+best terminal emulator,dev,bing,copilot_search,sourceforge.net,1,valid
+best terminal emulator,dev,bing,copilot_search,thectoclub.com,1,valid
+best terminal emulator,dev,bing,copilot_search,worldmetrics.org,1,absent
+best todo list app,con,bing,copilot_search,buildin.ai,0,valid
+best todo list app,con,bing,copilot_search,lifestack.ai,0,absent
+best todo list app,con,bing,copilot_search,mylifeorganized.net,0,absent
+best todo list app,con,bing,copilot_search,nathanojaokomo.com,0,valid
+best todo list app,con,bing,copilot_search,pcmag.com,0,absent
+best todo list app,con,bing,copilot_search,techradar.com,0,absent
+best todo list app,con,bing,copilot_search,toolfinder.com,0,valid
+best todo list app,con,bing,copilot_search,zapier.com,1,valid
+best transcription service,svc,bing,copilot_search,bestbuy.com,0,unreachable
+best transcription service,svc,bing,copilot_search,bestgroup.co.in,0,absent
+best transcription service,svc,bing,copilot_search,bestundertaking.net,0,absent
+best transcription service,svc,bing,copilot_search,cambridge.org,0,absent
+best transcription service,svc,bing,copilot_search,merriam-webster.com,0,absent
+best transcription service,svc,bing,copilot_search,pcmag.com,1,absent
+best transcription service,svc,bing,copilot_search,thefreedictionary.com,0,absent
+best transcription service,svc,bing,copilot_search,topconsumerreviews.com,1,absent
+best transcription service,svc,bing,copilot_search,wikipedia.org,0,absent
+best transcription service,svc,bing,copilot_search,zigwheels.com,0,valid
+best translation service,svc,bing,copilot_search,bestbuy.com,0,unreachable
+best translation service,svc,bing,copilot_search,cambridge.org,0,absent
+best translation service,svc,bing,copilot_search,isaccurate.com,1,absent
+best translation service,svc,bing,copilot_search,merriam-webster.com,0,absent
+best translation service,svc,bing,copilot_search,pickwriters.com,1,valid
+best translation service,svc,bing,copilot_search,thefreedictionary.com,0,absent
+best translation service,svc,bing,copilot_search,worldmetrics.org,0,absent
+best travel booking site,con,bing,copilot_search,bestreviews.com,1,absent
+best travel booking site,con,bing,copilot_search,kayak.com,1,valid
+best travel booking site,con,bing,copilot_search,quora.com,0,absent
+best travel booking site,con,bing,copilot_search,reddit.com,0,absent
+best uptime monitoring tools,dev,bing,copilot_search,comparitech.com,1,valid
+best uptime monitoring tools,dev,bing,copilot_search,datadoghq.com,0,valid
+best uptime monitoring tools,dev,bing,copilot_search,debugbear.com,0,absent
+best uptime monitoring tools,dev,bing,copilot_search,dnsstuff.com,0,absent
+best uptime monitoring tools,dev,bing,copilot_search,g2.com,0,valid
+best uptime monitoring tools,dev,bing,copilot_search,geekflare.com,0,valid
+best uptime monitoring tools,dev,bing,copilot_search,sentry.io,0,valid
+best uptime monitoring tools,dev,bing,copilot_search,uptimerobot.com,1,valid
+best uptime monitoring tools,dev,bing,copilot_search,uptrack.app,0,valid
+best uptime monitoring tools,dev,bing,copilot_search,youstable.com,0,valid
+best vector database,dev,bing,copilot_search,datacamp.com,1,valid
+best vector database,dev,bing,copilot_search,encore.dev,1,valid
+best vector database,dev,bing,copilot_search,g2.com,1,valid
+best vector database,dev,bing,copilot_search,geeksforgeeks.org,0,absent
+best vector database,dev,bing,copilot_search,lakefs.io,1,invalid
+best vector database,dev,bing,copilot_search,mastra.ai,0,valid
+best vector database,dev,bing,copilot_search,pingcap.com,1,valid
+best vector database,dev,bing,copilot_search,rework.com,1,absent
+best vector database,dev,bing,copilot_search,sourceforge.net,1,valid
+best video conferencing software,b2b,bing,copilot_search,forbes.com,1,absent
+best video conferencing software,b2b,bing,copilot_search,g2.com,1,valid
+best video conferencing software,b2b,bing,copilot_search,pcmag.com,1,absent
+best video conferencing software,b2b,bing,copilot_search,peoplemanagingpeople.com,1,unreachable
+best video conferencing software,b2b,bing,copilot_search,softwarefinder.com,1,valid
+best video conferencing software,b2b,bing,copilot_search,softwaretestinghelp.com,1,absent
+best video conferencing software,b2b,bing,copilot_search,techrepublic.com,1,valid
+best video conferencing software,b2b,bing,copilot_search,toolradar.com,1,valid
+best video conferencing software,b2b,bing,copilot_search,vibe.us,1,valid
+best video conferencing software,b2b,bing,copilot_search,worldmetrics.org,1,absent
+best video editing software,con,bing,copilot_search,amateurphotographer.com,0,absent
+best video editing software,con,bing,copilot_search,capterra.com,1,valid
+best video editing software,con,bing,copilot_search,createandgo.com,0,absent
+best video editing software,con,bing,copilot_search,diyvideoeditor.com,0,valid
+best video editing software,con,bing,copilot_search,g2.com,1,valid
+best video editing software,con,bing,copilot_search,pcmag.com,1,absent
+best video editing software,con,bing,copilot_search,softwareadvice.com,0,valid
+best video editing software,con,bing,copilot_search,thecmo.com,1,valid
+best video hosting,svc,bing,copilot_search,cloudinary.com,1,valid
+best video hosting,svc,bing,copilot_search,dacast.com,1,valid
+best video hosting,svc,bing,copilot_search,g2.com,1,valid
+best video hosting,svc,bing,copilot_search,toolradar.com,1,valid
+best video hosting,svc,bing,copilot_search,veed.io,1,valid
+best virtual mailbox,svc,bing,copilot_search,bestbuy.com,0,unreachable
+best virtual mailbox,svc,bing,copilot_search,bestsecret.com,0,absent
+best virtual mailbox,svc,bing,copilot_search,cambridge.org,0,absent
+best virtual mailbox,svc,bing,copilot_search,dictionary.com,0,absent
+best virtual mailbox,svc,bing,copilot_search,merriam-webster.com,0,absent
+best virtual mailbox,svc,bing,copilot_search,postgrid.com,1,unreachable
+best virtual mailbox,svc,bing,copilot_search,thefreedictionary.com,0,absent
+best virtual mailbox,svc,bing,copilot_search,topconsumerreviews.com,1,absent
+best vpn,con,bing,copilot_search,cnet.com,0,absent
+best vpn,con,bing,copilot_search,forbes.com,1,absent
+best vpn,con,bing,copilot_search,gizmodo.com,1,absent
+best vpn,con,bing,copilot_search,ign.com,0,absent
+best vpn,con,bing,copilot_search,pcmag.com,0,absent
+best vpn,con,bing,copilot_search,security.org,1,valid
+best vpn,con,bing,copilot_search,techradar.com,0,absent
+best vpn,con,bing,copilot_search,tomsguide.com,0,absent
+best vpn,con,bing,copilot_search,top10vpn.com,1,absent
+best vpn,con,bing,copilot_search,wired.com,0,absent
+best vpn for business,b2b,bing,copilot_search,besthotels.es,0,absent
+best vpn for business,b2b,bing,copilot_search,bestwestern.com,0,absent
+best vpn for business,b2b,bing,copilot_search,cambridge.org,0,absent
+best vpn for business,b2b,bing,copilot_search,com.mx,0,unreachable
+best vpn for business,b2b,bing,copilot_search,management.org,1,absent
+best vpn for business,b2b,bing,copilot_search,pcmag.com,0,absent
+best vpn for business,b2b,bing,copilot_search,security.org,1,valid
+best vpn for business,b2b,bing,copilot_search,vpnoverview.com,1,absent
+best vpn for business,b2b,bing,copilot_search,wikipedia.org,0,absent
+best vps hosting,dev,bing,copilot_search,contabo.com,1,valid
+best vps hosting,dev,bing,copilot_search,cschoicetn.com,0,absent
+best vps hosting,dev,bing,copilot_search,forbes.com,1,absent
+best vps hosting,dev,bing,copilot_search,hostingadvice.com,1,absent
+best vps hosting,dev,bing,copilot_search,hostinger.com,1,valid
+best vps hosting,dev,bing,copilot_search,pcmag.com,0,absent
+best vps hosting,dev,bing,copilot_search,reddit.com,0,absent
+best web browser,con,bing,copilot_search,bestbuy.com,0,unreachable
+best web browser,con,bing,copilot_search,bestmoves.de,0,unreachable
+best web browser,con,bing,copilot_search,bestsecret.com,0,absent
+best web browser,con,bing,copilot_search,bestservice.com,0,absent
+best web browser,con,bing,copilot_search,bw-best.de,0,absent
+best web browser,con,bing,copilot_search,cambridge.org,0,absent
+best web browser,con,bing,copilot_search,pcmag.com,1,absent
+best web browser,con,bing,copilot_search,steuerberaterplattform-bstbk.de,0,absent
+best web browser,con,bing,copilot_search,techradar.com,0,absent
+best web browser,con,bing,copilot_search,wikipedia.org,0,absent
+best web hosting,svc,bing,copilot_search,bebeblanchecoco.com,0,absent
+best web hosting,svc,bing,copilot_search,co.jp,0,unreachable
+best web hosting,svc,bing,copilot_search,forbes.com,1,absent
+best web hosting,svc,bing,copilot_search,or.jp,0,absent
+best web hosting,svc,bing,copilot_search,pcmag.com,1,absent
+best web hosting,svc,bing,copilot_search,qqeng.com,0,absent
+best web hosting,svc,bing,copilot_search,tailorenglish.jp,0,valid
+best web hosting,svc,bing,copilot_search,tireworldkan.com,0,absent
+best web hosting,svc,bing,copilot_search,weblio.jp,0,absent
+best web scraping tools,dev,bing,copilot_search,apify.com,1,valid
+best web scraping tools,dev,bing,copilot_search,bestaccess.com,0,absent
+best web scraping tools,dev,bing,copilot_search,bestbuy.com,0,unreachable
+best web scraping tools,dev,bing,copilot_search,cambridge.org,0,absent
+best web scraping tools,dev,bing,copilot_search,geekflare.com,0,valid
+best web scraping tools,dev,bing,copilot_search,merriam-webster.com,0,absent
+best web scraping tools,dev,bing,copilot_search,scrapingbee.com,1,valid
+best web scraping tools,dev,bing,copilot_search,serpapi.com,1,valid
+best web scraping tools,dev,bing,copilot_search,worldmetrics.org,1,absent
+best webinar software,b2b,bing,copilot_search,capterra.com,1,valid
+best webinar software,b2b,bing,copilot_search,contentmavericks.com,1,valid
+best webinar software,b2b,bing,copilot_search,designrush.com,1,valid
+best webinar software,b2b,bing,copilot_search,forbes.com,1,absent
+best webinar software,b2b,bing,copilot_search,g2.com,0,valid
+best webinar software,b2b,bing,copilot_search,livewebinar.com,1,absent
+best webinar software,b2b,bing,copilot_search,softwareadvice.com,1,valid
+best webinar software,b2b,bing,copilot_search,techradar.com,0,absent
+best webinar software,b2b,bing,copilot_search,thecmo.com,1,valid
+best webinar software,b2b,bing,copilot_search,webinarninja.com,1,absent
+best website builder,b2b,bing,copilot_search,forbes.com,1,absent
+best website builder,b2b,bing,copilot_search,nytimes.com,0,absent
+best website builder,b2b,bing,copilot_search,pcmag.com,0,absent
+best website builder,b2b,bing,copilot_search,techradar.com,0,absent
+best website builder,b2b,bing,copilot_search,wpbeginner.com,1,valid
+best website monitoring service,svc,bing,copilot_search,capterra.com,1,valid
+best website monitoring service,svc,bing,copilot_search,comparitech.com,1,valid
+best website monitoring service,svc,bing,copilot_search,g2.com,1,valid
+best website monitoring service,svc,bing,copilot_search,pcmag.com,0,absent
+best website monitoring service,svc,bing,copilot_search,solitr.com,0,absent
+best wireless earbuds,con,bing,copilot_search,com.ai,0,unreachable
+best wireless earbuds,con,bing,copilot_search,com.nf,0,unreachable
+best wireless earbuds,con,bing,copilot_search,forbes.com,1,absent
+best wireless earbuds,con,bing,copilot_search,google.it,0,absent
+best wireless earbuds,con,bing,copilot_search,soundguys.com,1,absent
+best ab testing tools,b2b,google,gemini,cxl.com,0,absent
+best ab testing tools,b2b,google,gemini,flint.com,0,absent
+best ab testing tools,b2b,google,gemini,gartner.com,1,absent
+best ab testing tools,b2b,google,gemini,optibase.io,0,valid
+best ab testing tools,b2b,google,gemini,quora.com,0,absent
+best ab testing tools,b2b,google,gemini,reddit.com,0,absent
+best ab testing tools,b2b,google,gemini,speero.com,0,valid
+best ab testing tools,b2b,google,gemini,uxcam.com,1,valid
+best ab testing tools,b2b,google,gemini,wingify.com,1,valid
+best accounting software,b2b,google,gemini,bestreviews.com,0,absent
+best accounting software,b2b,google,gemini,cmp.cpa,0,invalid
+best accounting software,b2b,google,gemini,dancingnumbers.com,0,absent
+best accounting software,b2b,google,gemini,happay.com,0,absent
+best accounting software,b2b,google,gemini,productivityland.com,0,absent
+best accounting software,b2b,google,gemini,reddit.com,1,absent
+best accounting software,b2b,google,gemini,saasworthy.com,0,absent
+best accounting software,b2b,google,gemini,scottmax.com,0,absent
+best accounting software,b2b,google,gemini,topconsumerreviews.com,0,absent
+best accounting software,b2b,google,gemini,zarmoney.com,0,absent
+best ai chatbot for website,b2b,google,gemini,1mind.com,0,valid
+best ai chatbot for website,b2b,google,gemini,chatbot.com,1,valid
+best ai chatbot for website,b2b,google,gemini,chatimize.com,1,valid
+best ai chatbot for website,b2b,google,gemini,geekflare.com,0,valid
+best ai chatbot for website,b2b,google,gemini,giosg.com,0,absent
+best ai chatbot for website,b2b,google,gemini,reddit.com,0,absent
+best ai chatbot for website,b2b,google,gemini,respond.io,0,valid
+best ai chatbot for website,b2b,google,gemini,youtube.com,0,absent
+best ai chatbot for website,b2b,google,gemini,zapier.com,1,valid
+best ai coding assistant,dev,google,gemini,augmentcode.com,1,valid
+best ai coding assistant,dev,google,gemini,cogitodaily.com,0,absent
+best ai coding assistant,dev,google,gemini,gartner.com,0,absent
+best ai coding assistant,dev,google,gemini,pecollective.com,1,valid
+best ai coding assistant,dev,google,gemini,stackademic.com,0,absent
+best ai coding assistant,dev,google,gemini,trakkr.ai,0,valid
+best ai coding assistant,dev,google,gemini,youtube.com,0,absent
+best ai coding assistant,dev,google,gemini,zapier.com,1,valid
+best ai sdr tools,b2b,google,gemini,aisdr.com,0,valid
+best ai sdr tools,b2b,google,gemini,g2.com,0,valid
+best ai sdr tools,b2b,google,gemini,knock-ai.com,1,valid
+best ai sdr tools,b2b,google,gemini,reddit.com,0,absent
+best ai sdr tools,b2b,google,gemini,saassoftware.org,0,valid
+best ai sdr tools,b2b,google,gemini,simular.ai,0,valid
+best ai sdr tools,b2b,google,gemini,synapsa.ai,0,valid
+best ai sdr tools,b2b,google,gemini,ventureharbour.com,0,valid
+best ai sdr tools,b2b,google,gemini,youtube.com,0,absent
+best ai sdr tools,b2b,google,gemini,zoominfo.com,1,valid
+best ai voice agents,b2b,google,gemini,brilo.ai,0,absent
+best ai voice agents,b2b,google,gemini,facebook.com,0,absent
+best ai voice agents,b2b,google,gemini,frejun.com,0,valid
+best ai voice agents,b2b,google,gemini,reddit.com,1,absent
+best ai voice agents,b2b,google,gemini,ventureradar.com,0,absent
+best ai voice agents,b2b,google,gemini,voiceagentreviews.com,0,valid
+best ai voice agents,b2b,google,gemini,youtube.com,0,absent
+best ai voice agents,b2b,google,gemini,zoft.ai,0,valid
+best air fryer,con,google,gemini,abc27.com,0,absent
+best air fryer,con,google,gemini,aol.com,0,absent
+best air fryer,con,google,gemini,bestbuy.com,0,unreachable
+best air fryer,con,google,gemini,buyersguide.org,0,absent
+best air fryer,con,google,gemini,huffpost.com,0,absent
+best air fryer,con,google,gemini,inkl.com,0,absent
+best air fryer,con,google,gemini,recipesvibrant.com,0,absent
+best air fryer,con,google,gemini,reperch.com,0,valid
+best air fryer,con,google,gemini,swagbucks.com,0,absent
+best air purifier,con,google,gemini,airpurifierfirst.com,1,absent
+best air purifier,con,google,gemini,amazon.com,0,absent
+best air purifier,con,google,gemini,architecturaldigest.com,0,absent
+best air purifier,con,google,gemini,bestbuy.com,0,unreachable
+best air purifier,con,google,gemini,cnet.com,1,absent
+best air purifier,con,google,gemini,consumerreports.org,0,absent
+best air purifier,con,google,gemini,housefresh.com,1,absent
+best air purifier,con,google,gemini,nytimes.com,0,absent
+best air purifier,con,google,gemini,reddit.com,0,absent
+best air purifier,con,google,gemini,youtube.com,0,absent
+best answering service,svc,google,gemini,answerconnect.com,1,absent
+best answering service,svc,google,gemini,answeringservice.com,0,invalid
+best answering service,svc,google,gemini,consumeraffairs.com,0,valid
+best answering service,svc,google,gemini,fitsmallbusiness.com,1,valid
+best answering service,svc,google,gemini,goodfirms.co,0,valid
+best answering service,svc,google,gemini,receptionhq.com,0,invalid
+best answering service,svc,google,gemini,reddit.com,1,absent
+best answering service,svc,google,gemini,ringly.io,0,valid
+best answering service,svc,google,gemini,smash.vc,1,valid
+best answering service,svc,google,gemini,youtube.com,0,absent
+best antivirus,con,google,gemini,allaboutcookies.org,1,valid
+best antivirus,con,google,gemini,amazon.com,0,absent
+best antivirus,con,google,gemini,av-test.org,1,absent
+best antivirus,con,google,gemini,consumerreports.org,0,absent
+best antivirus,con,google,gemini,experte.com,0,absent
+best antivirus,con,google,gemini,pcmag.com,1,absent
+best antivirus,con,google,gemini,reddit.com,0,absent
+best antivirus,con,google,gemini,youtube.com,0,absent
+best api testing tools,dev,google,gemini,instagram.com,0,absent
+best api testing tools,dev,google,gemini,ip-label.com,0,absent
+best api testing tools,dev,google,gemini,postman.com,0,valid
+best api testing tools,dev,google,gemini,reddit.com,0,absent
+best api testing tools,dev,google,gemini,rockstardeveloperuniversity.com,0,unreachable
+best api testing tools,dev,google,gemini,servicenow.com,0,unreachable
+best api testing tools,dev,google,gemini,smartbear.com,0,valid
+best api testing tools,dev,google,gemini,softwaretestingmagazine.com,0,absent
+best api testing tools,dev,google,gemini,testguild.com,1,absent
+best api testing tools,dev,google,gemini,youtube.com,1,absent
+best apm tools,dev,google,gemini,carmatec.com,0,valid
+best apm tools,dev,google,gemini,devopsschool.com,0,valid
+best apm tools,dev,google,gemini,g2.com,0,valid
+best apm tools,dev,google,gemini,knowledgenile.com,0,absent
+best apm tools,dev,google,gemini,peerspot.com,0,invalid
+best apm tools,dev,google,gemini,spotsaas.com,0,valid
+best apm tools,dev,google,gemini,traffictail.com,0,absent
+best apm tools,dev,google,gemini,wethegeek.com,0,invalid
+best applicant tracking system,b2b,google,gemini,dover.com,0,valid
+best applicant tracking system,b2b,google,gemini,mokahr.io,0,valid
+best applicant tracking system,b2b,google,gemini,plumhq.com,0,valid
+best applicant tracking system,b2b,google,gemini,popularwow.com,0,absent
+best applicant tracking system,b2b,google,gemini,saassoftware.org,0,valid
+best applicant tracking system,b2b,google,gemini,systemratings.com,0,absent
+best applicant tracking system,b2b,google,gemini,teamleasedigital.global,0,absent
+best applicant tracking system,b2b,google,gemini,techimply.com,0,blocked
+best background check service,svc,google,gemini,accurate.com,0,valid
+best background check service,svc,google,gemini,backgroundchecks.com,0,valid
+best background check service,svc,google,gemini,backgroundchecks.org,0,absent
+best background check service,svc,google,gemini,baltimoremagazine.com,0,absent
+best background check service,svc,google,gemini,checkr.com,0,absent
+best background check service,svc,google,gemini,codesupply.co,0,absent
+best background check service,svc,google,gemini,goodhire.com,0,unreachable
+best background check service,svc,google,gemini,money.com,1,valid
+best background check service,svc,google,gemini,onlinerecruitersdirectory.com,0,valid
+best background check service,svc,google,gemini,reddit.com,0,absent
+best backup software,con,google,gemini,appschamp.com,0,absent
+best backup software,con,google,gemini,cbackup.com,0,absent
+best backup software,con,google,gemini,ionos.ca,0,unreachable
+best backup software,con,google,gemini,paperblog.com,0,absent
+best backup software,con,google,gemini,softwareworld.co,0,valid
+best backup software,con,google,gemini,spotsaas.com,0,valid
+best backup software,con,google,gemini,techimply.com,0,blocked
+best backup software,con,google,gemini,thectoclub.com,0,valid
+best backup software,con,google,gemini,webdew.com,0,absent
+best bank for small business,svc,google,gemini,bluevine.com,0,valid
+best bank for small business,svc,google,gemini,customersbank.com,0,absent
+best bank for small business,svc,google,gemini,investinganswers.com,0,unreachable
+best bank for small business,svc,google,gemini,wise.com,1,absent
+best bank for small business,svc,google,gemini,yahoo.com,0,absent
+best bank for small business,svc,google,gemini,youtube.com,0,absent
+best blender,con,google,gemini,amazon.com,0,absent
+best blender,con,google,gemini,bonappetit.com,0,absent
+best blender,con,google,gemini,cnn.com,0,absent
+best blender,con,google,gemini,nytimes.com,0,absent
+best blender,con,google,gemini,pressreader.com,0,valid
+best blender,con,google,gemini,reddit.com,1,absent
+best blender,con,google,gemini,seriouseats.com,0,absent
+best blender,con,google,gemini,target.com,0,valid
+best blender,con,google,gemini,theguardian.com,1,absent
+best blender,con,google,gemini,youtube.com,0,absent
+best budgeting app,con,google,gemini,chime.com,0,valid
+best budgeting app,con,google,gemini,forbes.com,1,absent
+best budgeting app,con,google,gemini,goodbudget.com,0,absent
+best budgeting app,con,google,gemini,intuit.com,0,valid
+best budgeting app,con,google,gemini,nerdwallet.com,0,absent
+best budgeting app,con,google,gemini,nytimes.com,0,absent
+best budgeting app,con,google,gemini,reddit.com,1,absent
+best budgeting app,con,google,gemini,thebudgeting.app,0,valid
+best budgeting app,con,google,gemini,youtube.com,0,absent
+best business insurance,svc,google,gemini,einsurance.com,0,absent
+best business insurance,svc,google,gemini,insurancegroupusa.com,0,valid
+best business insurance,svc,google,gemini,insuranceranked.com,0,absent
+best business insurance,svc,google,gemini,topconsumerreviews.com,0,absent
+best business insurance,svc,google,gemini,unboxfame.com,0,valid
+best business insurance,svc,google,gemini,unixcommerce.com,0,absent
+best business intelligence tools,b2b,google,gemini,actitime.com,0,valid
+best business intelligence tools,b2b,google,gemini,airbyte.com,0,valid
+best business intelligence tools,b2b,google,gemini,analyticssteps.com,0,absent
+best business intelligence tools,b2b,google,gemini,ciowomenmagazine.com,0,invalid
+best business intelligence tools,b2b,google,gemini,coincodecap.com,0,absent
+best business intelligence tools,b2b,google,gemini,cybernews.com,0,valid
+best business intelligence tools,b2b,google,gemini,globalcybersecuritynetwork.com,0,unreachable
+best business intelligence tools,b2b,google,gemini,octoparse.com,0,valid
+best business intelligence tools,b2b,google,gemini,polymersearch.com,0,absent
+best business intelligence tools,b2b,google,gemini,youtube.com,0,absent
+best business password manager,b2b,google,gemini,b2breviews.com,0,absent
+best business password manager,b2b,google,gemini,founderpass.com,0,invalid
+best business password manager,b2b,google,gemini,freedomtoascend.com,0,absent
+best business password manager,b2b,google,gemini,itology.com,0,valid
+best business password manager,b2b,google,gemini,ittsystems.com,0,absent
+best business password manager,b2b,google,gemini,osibeyond.com,0,absent
+best business password manager,b2b,google,gemini,passwarden.com,0,valid
+best business password manager,b2b,google,gemini,passwordhero.com,0,absent
+best business password manager,b2b,google,gemini,saveloom.com,0,absent
+best business password manager,b2b,google,gemini,wizcase.com,0,absent
+best calendar app,con,google,gemini,appleinsider.com,0,valid
+best calendar app,con,google,gemini,calendarbest.com,0,valid
+best calendar app,con,google,gemini,cellphones.ca,0,invalid
+best calendar app,con,google,gemini,innovation-village.com,0,absent
+best calendar app,con,google,gemini,reddit.com,0,absent
+best calendar app,con,google,gemini,refinery29.com,0,absent
+best calendar app,con,google,gemini,softlist.io,0,absent
+best calendar app,con,google,gemini,theverge.com,0,absent
+best calendar app,con,google,gemini,toolscouting.com,0,absent
+best calendar app,con,google,gemini,zilodigital.com,0,invalid
+best call center software,b2b,google,gemini,blitzz.co,1,absent
+best call center software,b2b,google,gemini,getvoip.com,1,absent
+best call center software,b2b,google,gemini,nextiva.com,0,valid
+best call center software,b2b,google,gemini,quora.com,0,absent
+best call center software,b2b,google,gemini,reddit.com,0,absent
+best call center software,b2b,google,gemini,salesforce.com,0,invalid
+best call center software,b2b,google,gemini,thecxlead.com,0,valid
+best call center software,b2b,google,gemini,vonage.com,0,valid
+best call center software,b2b,google,gemini,youtube.com,0,absent
+best call center software,b2b,google,gemini,zendesk.com,0,valid
+best cdn,dev,google,gemini,broadbandnow.com,1,valid
+best cdn,dev,google,gemini,cdncomparison.com,0,absent
+best cdn,dev,google,gemini,cdnplanet.com,0,absent
+best cdn,dev,google,gemini,fastly.com,0,valid
+best cdn,dev,google,gemini,g2.com,0,valid
+best cdn,dev,google,gemini,onlinemediamasters.com,0,absent
+best cdn,dev,google,gemini,reddit.com,0,absent
+best cdn,dev,google,gemini,wpbeginner.com,0,valid
+best cdn,dev,google,gemini,wpforms.com,1,valid
+best cdn,dev,google,gemini,youtube.com,0,absent
+best ci cd tools,dev,google,gemini,atlassian.com,1,valid
+best ci cd tools,dev,google,gemini,geeksforgeeks.org,0,absent
+best ci cd tools,dev,google,gemini,github.com,0,valid
+best ci cd tools,dev,google,gemini,jetbrains.com,1,absent
+best ci cd tools,dev,google,gemini,octopus.com,1,valid
+best ci cd tools,dev,google,gemini,orca.security,0,absent
+best ci cd tools,dev,google,gemini,reddit.com,0,absent
+best ci cd tools,dev,google,gemini,thectoclub.com,0,valid
+best ci cd tools,dev,google,gemini,youtube.com,1,absent
+best cloud hosting,dev,google,gemini,addictivetips.com,0,blocked
+best cloud hosting,dev,google,gemini,backup.education,0,absent
+best cloud hosting,dev,google,gemini,findstack.com,0,valid
+best cloud hosting,dev,google,gemini,ghostarchive.org,0,absent
+best cloud hosting,dev,google,gemini,googiehost.com,0,valid
+best cloud hosting,dev,google,gemini,hostadvice.com,0,valid
+best cloud hosting,dev,google,gemini,hostozilla.com,0,absent
+best cloud hosting,dev,google,gemini,hostscore.net,0,absent
+best cloud hosting,dev,google,gemini,milesweb.com,0,absent
+best cloud hosting,dev,google,gemini,webrecourse.com,0,invalid
+best cloud storage,con,google,gemini,business.com,0,absent
+best cloud storage,con,google,gemini,dropbox.com,0,valid
+best cloud storage,con,google,gemini,gobankingrates.com,0,absent
+best cloud storage,con,google,gemini,pcmag.com,1,absent
+best cloud storage,con,google,gemini,privacyguides.org,0,valid
+best cloud storage,con,google,gemini,reddit.com,0,absent
+best cloud storage,con,google,gemini,youtube.com,0,absent
+best cloud storage,con,google,gemini,zapier.com,1,valid
+best cloud storage,con,google,gemini,zdnet.com,0,unreachable
+best code editor,dev,google,gemini,appvizer.com,0,absent
+best code editor,dev,google,gemini,droidcrunch.com,0,invalid
+best code editor,dev,google,gemini,facebook.com,0,absent
+best code editor,dev,google,gemini,oudel.com,0,absent
+best code editor,dev,google,gemini,slicemypage.com,0,absent
+best code editor,dev,google,gemini,stratusclear.com,0,absent
+best code editor,dev,google,gemini,techcult.com,0,absent
+best code editor,dev,google,gemini,techiezlounge.com,0,absent
+best code editor,dev,google,gemini,usemynotes.com,0,invalid
+best code editor,dev,google,gemini,wethegeek.com,0,invalid
+best code review tools,dev,google,gemini,apidog.com,0,absent
+best code review tools,dev,google,gemini,atlassian.com,0,valid
+best code review tools,dev,google,gemini,codeant.ai,0,invalid
+best code review tools,dev,google,gemini,dupple.com,0,valid
+best code review tools,dev,google,gemini,facebook.com,0,absent
+best code review tools,dev,google,gemini,microtica.com,0,absent
+best code review tools,dev,google,gemini,verdantix.com,0,unreachable
+best code review tools,dev,google,gemini,webcatalog.io,0,absent
+best code review tools,dev,google,gemini,youtube.com,0,absent
+best coffee maker,con,google,gemini,bgr.com,0,absent
+best coffee maker,con,google,gemini,blakeyguides.com,0,invalid
+best coffee maker,con,google,gemini,coffeebrewster.com,0,absent
+best coffee maker,con,google,gemini,cornercoffeestore.com,0,absent
+best coffee maker,con,google,gemini,design.blog,0,absent
+best coffee maker,con,google,gemini,quora.com,0,absent
+best coffee maker,con,google,gemini,thecompletekitchencompany.com,0,absent
+best coffee maker,con,google,gemini,youtube.com,1,absent
+best cold email software,b2b,google,gemini,clickreach.io,0,absent
+best cold email software,b2b,google,gemini,gmass.co,0,absent
+best cold email software,b2b,google,gemini,instantly.ai,0,valid
+best cold email software,b2b,google,gemini,intentified.com,0,valid
+best cold email software,b2b,google,gemini,outreign.io,0,valid
+best cold email software,b2b,google,gemini,reddit.com,1,absent
+best cold email software,b2b,google,gemini,salestarget.ai,0,valid
+best cold email software,b2b,google,gemini,topo.io,0,valid
+best cold email software,b2b,google,gemini,woodpecker.co,0,valid
+best cold email software,b2b,google,gemini,youtube.com,0,absent
+best container orchestration tools,dev,google,gemini,cdops.tech,0,invalid
+best container orchestration tools,dev,google,gemini,codecondo.com,0,invalid
+best container orchestration tools,dev,google,gemini,demandtalk.com,0,absent
+best container orchestration tools,dev,google,gemini,docker.com,0,absent
+best container orchestration tools,dev,google,gemini,ecoruspace.me,0,unreachable
+best container orchestration tools,dev,google,gemini,medium.com,0,absent
+best container orchestration tools,dev,google,gemini,openalternative.co,0,valid
+best container orchestration tools,dev,google,gemini,sourceforge.net,0,valid
+best container orchestration tools,dev,google,gemini,techtarget.com,0,absent
+best contract management software,b2b,google,gemini,goodbusinesskit.com,0,absent
+best contract management software,b2b,google,gemini,itsupplychain.com,0,absent
+best contract management software,b2b,google,gemini,justanswer.com,0,absent
+best contract management software,b2b,google,gemini,kontractually.com,0,absent
+best contract management software,b2b,google,gemini,pdf.ai,0,absent
+best contract management software,b2b,google,gemini,redbricklabs.io,0,valid
+best contract management software,b2b,google,gemini,saashub.com,0,absent
+best contract management software,b2b,google,gemini,technologyadvice.com,0,valid
+best contract management software,b2b,google,gemini,volody.com,0,valid
+best contract management software,b2b,google,gemini,youtube.com,0,absent
+best credit monitoring service,svc,google,gemini,buyersguide.org,0,absent
+best credit monitoring service,svc,google,gemini,comparitech.com,0,valid
+best credit monitoring service,svc,google,gemini,getmozo.com,0,valid
+best credit monitoring service,svc,google,gemini,joingerald.com,0,valid
+best credit monitoring service,svc,google,gemini,reddit.com,0,absent
+best crm for real estate,b2b,google,gemini,forbes.com,0,absent
+best crm for real estate,b2b,google,gemini,housingwire.com,1,absent
+best crm for real estate,b2b,google,gemini,keetechnology.com,0,absent
+best crm for real estate,b2b,google,gemini,nethunt.com,0,invalid
+best crm for real estate,b2b,google,gemini,realscout.com,0,valid
+best crm for real estate,b2b,google,gemini,reddit.com,1,absent
+best crm for real estate,b2b,google,gemini,wiseagent.com,0,absent
+best crm for real estate,b2b,google,gemini,youtube.com,0,absent
+best crm for real estate,b2b,google,gemini,zoho.com,0,valid
+best crm for small business,b2b,google,gemini,crmone.com,0,absent
+best crm for small business,b2b,google,gemini,giveawaygoose.com,0,valid
+best crm for small business,b2b,google,gemini,larksuite.com,0,absent
+best crm for small business,b2b,google,gemini,podium.com,0,absent
+best crm for small business,b2b,google,gemini,searchforbusinesssoftware.com,0,absent
+best crm for small business,b2b,google,gemini,syncrafts.org,0,valid
+best crm for small business,b2b,google,gemini,traffictail.com,0,absent
+best crm for small business,b2b,google,gemini,venturz.co,0,absent
+best crm for small business,b2b,google,gemini,webzeto.com,0,absent
+best crm for small business,b2b,google,gemini,youtube.com,0,absent
+best crm software,b2b,google,gemini,6sense.com,0,valid
+best crm software,b2b,google,gemini,crowdreviews.com,0,absent
+best crm software,b2b,google,gemini,forbes.com,0,absent
+best crm software,b2b,google,gemini,g2.com,0,valid
+best crm software,b2b,google,gemini,pcmag.com,1,absent
+best crm software,b2b,google,gemini,salesforce.com,0,invalid
+best crm software,b2b,google,gemini,solutionsreview.com,0,absent
+best crm software,b2b,google,gemini,venturz.co,0,absent
+best crm software,b2b,google,gemini,youtube.com,0,absent
+best crm software,b2b,google,gemini,zapier.com,0,valid
+best crowdfunding platform,svc,google,gemini,accio.com,0,absent
+best crowdfunding platform,svc,google,gemini,crowdcrux.com,0,absent
+best crowdfunding platform,svc,google,gemini,get.tech,0,absent
+best crowdfunding platform,svc,google,gemini,gofundme.com,0,absent
+best crowdfunding platform,svc,google,gemini,parsherald.com,0,unreachable
+best crowdfunding platform,svc,google,gemini,quora.com,0,absent
+best crowdfunding platform,svc,google,gemini,sourceforge.net,0,valid
+best crowdfunding platform,svc,google,gemini,startupnation.com,0,absent
+best crowdfunding platform,svc,google,gemini,verifiedmarketresearch.com,0,valid
+best crowdfunding platform,svc,google,gemini,yahoo.com,0,absent
+best customer feedback tools,b2b,google,gemini,10xsheets.com,0,valid
+best customer feedback tools,b2b,google,gemini,cloudtalk.io,0,absent
+best customer feedback tools,b2b,google,gemini,cs-cart.com,0,valid
+best customer feedback tools,b2b,google,gemini,hellocustomer.com,0,valid
+best customer feedback tools,b2b,google,gemini,keeping.com,0,valid
+best customer feedback tools,b2b,google,gemini,listen360.com,0,absent
+best customer feedback tools,b2b,google,gemini,quora.com,0,absent
+best customer feedback tools,b2b,google,gemini,sendpulse.com,0,valid
+best customer feedback tools,b2b,google,gemini,softwareworld.co,0,valid
+best customer feedback tools,b2b,google,gemini,usero.io,0,valid
+best dashboard software,b2b,google,gemini,appvizer.com,0,absent
+best dashboard software,b2b,google,gemini,conversiongems.com,0,valid
+best dashboard software,b2b,google,gemini,devopsschool.com,0,valid
+best dashboard software,b2b,google,gemini,flumeanalytics.com,0,absent
+best dashboard software,b2b,google,gemini,getapp.co.nz,0,valid
+best dashboard software,b2b,google,gemini,getapp.com,0,absent
+best dashboard software,b2b,google,gemini,infomineo.com,0,valid
+best dashboard software,b2b,google,gemini,ones.com,0,valid
+best dashboard software,b2b,google,gemini,polymersearch.com,0,absent
+best dashboard software,b2b,google,gemini,webcatalog.io,0,absent
+best data warehouse,b2b,google,gemini,algoscale.com,0,valid
+best data warehouse,b2b,google,gemini,capterra.com,0,valid
+best data warehouse,b2b,google,gemini,careerfoundry.com,0,absent
+best data warehouse,b2b,google,gemini,censofinc.com,0,absent
+best data warehouse,b2b,google,gemini,citehawk.com,0,valid
+best data warehouse,b2b,google,gemini,datawarehouse.best,0,unreachable
+best data warehouse,b2b,google,gemini,godatawarehouse.com,0,absent
+best data warehouse,b2b,google,gemini,guideflow.com,0,absent
+best data warehouse,b2b,google,gemini,improvado.io,0,valid
+best data warehouse,b2b,google,gemini,verifiedmarketresearch.com,0,valid
+best database for startups,dev,google,gemini,baserow.io,0,valid
+best database for startups,dev,google,gemini,everythingstartups.com,1,absent
+best database for startups,dev,google,gemini,g2.com,0,valid
+best database for startups,dev,google,gemini,getproven.com,1,valid
+best database for startups,dev,google,gemini,harmonic.ai,1,absent
+best database for startups,dev,google,gemini,makerkit.dev,1,valid
+best database for startups,dev,google,gemini,medium.com,1,absent
+best database for startups,dev,google,gemini,reddit.com,1,absent
+best database for startups,dev,google,gemini,techjockey.com,0,valid
+best database for startups,dev,google,gemini,tryspecter.com,0,valid
+best dating app,con,google,gemini,astrolovecalculator.com,0,valid
+best dating app,con,google,gemini,buzzfeed.com,0,absent
+best dating app,con,google,gemini,facebook.com,0,absent
+best dating app,con,google,gemini,forbes.com,1,absent
+best dating app,con,google,gemini,mashable.com,1,absent
+best dating app,con,google,gemini,pcmag.com,1,absent
+best dating app,con,google,gemini,reddit.com,1,absent
+best dating app,con,google,gemini,substack.com,0,valid
+best dating app,con,google,gemini,youtube.com,0,absent
+best document management software,b2b,google,gemini,business.com,0,absent
+best document management software,b2b,google,gemini,folderit.com,1,valid
+best document management software,b2b,google,gemini,gartner.com,1,absent
+best document management software,b2b,google,gemini,manage-docu.com,0,unreachable
+best document management software,b2b,google,gemini,reddit.com,0,absent
+best document management software,b2b,google,gemini,revverdocs.com,0,valid
+best document management software,b2b,google,gemini,softwarereviews.com,0,absent
+best document management software,b2b,google,gemini,spiceworks.com,0,absent
+best document management software,b2b,google,gemini,thedigitalprojectmanager.com,1,valid
+best document management software,b2b,google,gemini,youtube.com,0,absent
+best domain registrar,svc,google,gemini,cloudflare.com,1,valid
+best domain registrar,svc,google,gemini,forbes.com,1,absent
+best domain registrar,svc,google,gemini,gartner.com,0,absent
+best domain registrar,svc,google,gemini,pragmaticengineer.com,0,unreachable
+best domain registrar,svc,google,gemini,quora.com,0,absent
+best domain registrar,svc,google,gemini,reddit.com,1,absent
+best domain registrar,svc,google,gemini,titan.email,1,absent
+best domain registrar,svc,google,gemini,youtube.com,1,absent
+best dropshipping suppliers,svc,google,gemini,affmaven.com,0,invalid
+best dropshipping suppliers,svc,google,gemini,avada.io,0,valid
+best dropshipping suppliers,svc,google,gemini,brandafy.com,0,absent
+best dropshipping suppliers,svc,google,gemini,cjdropshipping.cn,0,absent
+best dropshipping suppliers,svc,google,gemini,eboxman.com,0,invalid
+best dropshipping suppliers,svc,google,gemini,gempages.net,0,valid
+best dropshipping suppliers,svc,google,gemini,productsstorebase.org,0,unreachable
+best dropshipping suppliers,svc,google,gemini,reddit.com,0,absent
+best dropshipping suppliers,svc,google,gemini,shipeak.com,0,valid
+best ecommerce platform,b2b,google,gemini,bigcommerce.com,0,valid
+best ecommerce platform,b2b,google,gemini,emailvendorselection.com,1,valid
+best ecommerce platform,b2b,google,gemini,forbes.com,0,absent
+best ecommerce platform,b2b,google,gemini,g2.com,0,valid
+best ecommerce platform,b2b,google,gemini,rankthestack.com,0,absent
+best ecommerce platform,b2b,google,gemini,reddit.com,1,absent
+best ecommerce platform,b2b,google,gemini,youtube.com,0,absent
+best ecommerce platform,b2b,google,gemini,zapier.com,0,valid
+best electric toothbrush,con,google,gemini,bedbathandbeyond.com,0,absent
+best electric toothbrush,con,google,gemini,clinicadvisor.com,0,absent
+best electric toothbrush,con,google,gemini,dentistmckinneytexas.com,0,absent
+best electric toothbrush,con,google,gemini,inverse.com,0,absent
+best electric toothbrush,con,google,gemini,pix11.com,0,absent
+best electric toothbrush,con,google,gemini,shopsavvy.com,0,valid
+best electric toothbrush,con,google,gemini,theinventory.com,0,absent
+best electric toothbrush,con,google,gemini,youtube.com,0,absent
+best email client,con,google,gemini,10xsheets.com,0,valid
+best email client,con,google,gemini,emailsorters.com,0,absent
+best email client,con,google,gemini,maccablo.com,0,absent
+best email client,con,google,gemini,macpowerusers.com,0,absent
+best email client,con,google,gemini,quora.com,0,absent
+best email client,con,google,gemini,reddit.com,0,absent
+best email client,con,google,gemini,sudonix.org,0,absent
+best email client,con,google,gemini,telecommutingjournal.com,0,absent
+best email client,con,google,gemini,ycombinator.com,0,absent
+best email hosting,svc,google,gemini,allaboutcookies.org,1,valid
+best email hosting,svc,google,gemini,hostingadvice.com,1,absent
+best email hosting,svc,google,gemini,namehero.com,0,valid
+best email hosting,svc,google,gemini,quora.com,0,absent
+best email hosting,svc,google,gemini,reddit.com,1,absent
+best email hosting,svc,google,gemini,titan.email,0,absent
+best email hosting,svc,google,gemini,top10-websitehosting.co.uk,0,unreachable
+best email hosting,svc,google,gemini,youtube.com,0,absent
+best email hosting,svc,google,gemini,zdnet.com,1,unreachable
+best email marketing software,b2b,google,gemini,emailtooltester.com,0,absent
+best email marketing software,b2b,google,gemini,emailvendorselection.com,1,valid
+best email marketing software,b2b,google,gemini,g2.com,0,valid
+best email marketing software,b2b,google,gemini,gartner.com,0,absent
+best email marketing software,b2b,google,gemini,klaviyo.com,1,valid
+best email marketing software,b2b,google,gemini,technologyadvice.com,0,valid
+best email marketing software,b2b,google,gemini,ventureharbour.com,0,valid
+best email marketing software,b2b,google,gemini,youtube.com,0,absent
+best email marketing software,b2b,google,gemini,zapier.com,1,valid
+best endpoint protection,b2b,google,gemini,b2breviews.com,0,absent
+best endpoint protection,b2b,google,gemini,comparitech.com,0,valid
+best endpoint protection,b2b,google,gemini,crowdreviews.com,0,absent
+best endpoint protection,b2b,google,gemini,guideflow.com,0,absent
+best endpoint protection,b2b,google,gemini,infosecinstitute.com,0,valid
+best endpoint protection,b2b,google,gemini,itbusinessedge.com,0,valid
+best endpoint protection,b2b,google,gemini,itcompanies.net,0,valid
+best endpoint protection,b2b,google,gemini,softwareadvice.com,0,valid
+best endpoint protection,b2b,google,gemini,thectoclub.com,1,valid
+best erp software,b2b,google,gemini,6sense.com,1,valid
+best erp software,b2b,google,gemini,epsilon3.io,1,valid
+best erp software,b2b,google,gemini,erpfocus.com,1,absent
+best erp software,b2b,google,gemini,forbes.com,1,absent
+best erp software,b2b,google,gemini,g2.com,0,valid
+best erp software,b2b,google,gemini,gitnux.org,0,absent
+best erp software,b2b,google,gemini,reddit.com,0,absent
+best erp software,b2b,google,gemini,top10erp.org,0,valid
+best erp software,b2b,google,gemini,wikipedia.org,0,absent
+best error tracking tools,dev,google,gemini,drizz.dev,1,valid
+best error tracking tools,dev,google,gemini,glitchtip.com,0,absent
+best error tracking tools,dev,google,gemini,inspectlet.com,1,absent
+best error tracking tools,dev,google,gemini,posthog.com,1,valid
+best error tracking tools,dev,google,gemini,raygun.com,0,absent
+best error tracking tools,dev,google,gemini,reddit.com,0,absent
+best error tracking tools,dev,google,gemini,scoutapm.com,1,valid
+best error tracking tools,dev,google,gemini,sentry.io,0,valid
+best error tracking tools,dev,google,gemini,siteefy.com,0,valid
+best esignature software,b2b,google,gemini,boldsign.com,0,valid
+best esignature software,b2b,google,gemini,docusign.com,0,unreachable
+best esignature software,b2b,google,gemini,g2.com,0,valid
+best esignature software,b2b,google,gemini,gartner.com,1,absent
+best esignature software,b2b,google,gemini,pandadoc.com,0,valid
+best esignature software,b2b,google,gemini,reddit.com,0,absent
+best esignature software,b2b,google,gemini,signwell.com,0,valid
+best esignature software,b2b,google,gemini,techradar.com,0,absent
+best esignature software,b2b,google,gemini,thetechhacker.com,0,valid
+best esignature software,b2b,google,gemini,zapier.com,1,valid
+best etl tools,b2b,google,gemini,databricks.com,0,valid
+best etl tools,b2b,google,gemini,datacamp.com,0,valid
+best etl tools,b2b,google,gemini,g2.com,0,valid
+best etl tools,b2b,google,gemini,gartner.com,1,absent
+best etl tools,b2b,google,gemini,github.com,0,valid
+best etl tools,b2b,google,gemini,kleene.ai,0,valid
+best etl tools,b2b,google,gemini,matillion.com,0,valid
+best etl tools,b2b,google,gemini,reddit.com,0,absent
+best etl tools,b2b,google,gemini,youtube.com,0,absent
+best etl tools,b2b,google,gemini,zapier.com,1,valid
+best expense management software,b2b,google,gemini,autobillhq.com,0,absent
+best expense management software,b2b,google,gemini,bigtime.net,1,valid
+best expense management software,b2b,google,gemini,crowdreviews.com,0,absent
+best expense management software,b2b,google,gemini,g2.com,0,valid
+best expense management software,b2b,google,gemini,getapp.com,0,absent
+best expense management software,b2b,google,gemini,hashmicro.com,0,valid
+best expense management software,b2b,google,gemini,payhawk.com,0,valid
+best expense management software,b2b,google,gemini,pikaseo.com,0,valid
+best expense management software,b2b,google,gemini,talygen.com,0,absent
+best feature flag tools,dev,google,gemini,devopstraininginstitute.com,0,valid
+best feature flag tools,dev,google,gemini,featbit.co,0,valid
+best feature flag tools,dev,google,gemini,gitnux.org,0,absent
+best feature flag tools,dev,google,gemini,saashub.com,0,absent
+best feature flag tools,dev,google,gemini,wizbrand.com,0,absent
+best field service management software,b2b,google,gemini,businessgenieapp.com,1,valid
+best field service management software,b2b,google,gemini,connecteam.com,0,valid
+best field service management software,b2b,google,gemini,g2.com,1,valid
+best field service management software,b2b,google,gemini,gartner.com,1,absent
+best field service management software,b2b,google,gemini,reddit.com,0,absent
+best field service management software,b2b,google,gemini,salesforce.com,0,invalid
+best field service management software,b2b,google,gemini,scoop.solar,0,invalid
+best field service management software,b2b,google,gemini,smallbusinesscomputing.com,0,valid
+best field service management software,b2b,google,gemini,youtube.com,1,absent
+best field service management software,b2b,google,gemini,zingmatrix.com,0,valid
+best fitness app,con,google,gemini,garagegymreviews.com,1,absent
+best fitness app,con,google,gemini,lifehacker.com,0,absent
+best fitness app,con,google,gemini,loadmuscle.com,1,absent
+best fitness app,con,google,gemini,mensjournal.com,0,absent
+best fitness app,con,google,gemini,peachperfect.com,0,absent
+best fitness app,con,google,gemini,reddit.com,1,absent
+best fitness app,con,google,gemini,youtube.com,0,absent
+best fitness app,con,google,gemini,zapier.com,1,valid
+best food delivery app,con,google,gemini,21twelveinteractive.com,0,invalid
+best food delivery app,con,google,gemini,apple.com,0,absent
+best food delivery app,con,google,gemini,cnet.com,1,absent
+best food delivery app,con,google,gemini,culturemap.com,0,absent
+best food delivery app,con,google,gemini,doordash.com,1,absent
+best food delivery app,con,google,gemini,grubhub.com,0,absent
+best food delivery app,con,google,gemini,reddit.com,0,absent
+best food delivery app,con,google,gemini,retailmenot.com,0,absent
+best food delivery app,con,google,gemini,woodsidepawprint.com,0,absent
+best form builder,b2b,google,gemini,123formbuilder.com,0,absent
+best form builder,b2b,google,gemini,emailtooltester.com,1,absent
+best form builder,b2b,google,gemini,reddit.com,0,absent
+best form builder,b2b,google,gemini,tally.so,0,valid
+best form builder,b2b,google,gemini,thecxlead.com,0,valid
+best form builder,b2b,google,gemini,topformbuilders.com,0,valid
+best form builder,b2b,google,gemini,typeform.com,0,valid
+best form builder,b2b,google,gemini,zapier.com,1,valid
+best form builder,b2b,google,gemini,zite.com,1,valid
+best form builder,b2b,google,gemini,zoho.com,0,valid
+best freelance websites,svc,google,gemini,agencyanalytics.com,0,valid
+best freelance websites,svc,google,gemini,gigpilotai.com,0,absent
+best freelance websites,svc,google,gemini,hostomy.com,0,absent
+best freelance websites,svc,google,gemini,startupsoflondon.com,0,unreachable
+best freelance websites,svc,google,gemini,syzerra.com,0,invalid
+best freelance websites,svc,google,gemini,thinkwithniche.com,0,absent
+best freelance websites,svc,google,gemini,woncoder.com,0,absent
+best freelance websites,svc,google,gemini,yourstory.com,0,absent
+best freelance websites,svc,google,gemini,youtube.com,0,absent
+best gaming laptop,con,google,gemini,amazon.com,0,absent
+best gaming laptop,con,google,gemini,bestbuy.com,0,unreachable
+best gaming laptop,con,google,gemini,nymag.com,0,absent
+best gaming laptop,con,google,gemini,theverge.com,0,absent
+best gaming laptop,con,google,gemini,tomshardware.com,1,absent
+best gaming laptop,con,google,gemini,ultrabookreview.com,1,absent
+best gaming laptop,con,google,gemini,ultragamerz.com,0,absent
+best gaming laptop,con,google,gemini,wired.com,0,absent
+best gaming laptop,con,google,gemini,youtube.com,0,absent
+best git gui,dev,google,gemini,blogg.se,0,absent
+best git gui,dev,google,gemini,devart.com,1,valid
+best git gui,dev,google,gemini,git-scm.com,1,absent
+best git gui,dev,google,gemini,git-tower.com,1,valid
+best git gui,dev,google,gemini,gitkraken.com,1,invalid
+best git gui,dev,google,gemini,gittree.app,0,valid
+best git gui,dev,google,gemini,hashnode.dev,0,absent
+best git gui,dev,google,gemini,linux.com,0,absent
+best git gui,dev,google,gemini,medium.com,0,absent
+best git gui,dev,google,gemini,reddit.com,0,absent
+best headless cms,dev,google,gemini,agilitycms.com,0,unreachable
+best headless cms,dev,google,gemini,cosmicjs.com,1,valid
+best headless cms,dev,google,gemini,g2.com,1,valid
+best headless cms,dev,google,gemini,hygraph.com,0,valid
+best headless cms,dev,google,gemini,jamstack.org,0,unreachable
+best headless cms,dev,google,gemini,pantheon.io,1,absent
+best headless cms,dev,google,gemini,reddit.com,1,absent
+best headless cms,dev,google,gemini,sanity.io,0,valid
+best headless cms,dev,google,gemini,spotsaas.com,0,valid
+best headless cms,dev,google,gemini,strapi.io,0,absent
+best heatmap software,b2b,google,gemini,9cv9.com,0,absent
+best heatmap software,b2b,google,gemini,adpushup.com,0,absent
+best heatmap software,b2b,google,gemini,cleverx.com,0,valid
+best heatmap software,b2b,google,gemini,eyefi.com,0,absent
+best heatmap software,b2b,google,gemini,getapp.com,0,absent
+best heatmap software,b2b,google,gemini,izidigitalmarketing.com,0,blocked
+best heatmap software,b2b,google,gemini,linkedin.com,0,absent
+best heatmap software,b2b,google,gemini,merchynt.com,0,valid
+best heatmap software,b2b,google,gemini,quora.com,0,absent
+best help desk software,b2b,google,gemini,alloysoftware.com,1,valid
+best help desk software,b2b,google,gemini,crm.org,1,absent
+best help desk software,b2b,google,gemini,forbes.com,0,absent
+best help desk software,b2b,google,gemini,g2.com,0,valid
+best help desk software,b2b,google,gemini,pcmag.com,1,absent
+best help desk software,b2b,google,gemini,quora.com,0,absent
+best help desk software,b2b,google,gemini,reddit.com,0,absent
+best help desk software,b2b,google,gemini,softwareworld.co,0,valid
+best help desk software,b2b,google,gemini,thecxlead.com,0,valid
+best help desk software,b2b,google,gemini,thedigitalprojectmanager.com,1,valid
+best hr software,b2b,google,gemini,gitnux.org,0,absent
+best hr software,b2b,google,gemini,ones.com,0,valid
+best hr software,b2b,google,gemini,sutisoft.com,0,valid
+best hr software,b2b,google,gemini,techimply.com,0,blocked
+best hr software,b2b,google,gemini,theadcompare.com,0,valid
+best hr software,b2b,google,gemini,whatsthestack.com,0,absent
+best ide for python,dev,google,gemini,dev.to,0,valid
+best ide for python,dev,google,gemini,jetbrains.com,0,absent
+best ide for python,dev,google,gemini,k21academy.com,1,valid
+best ide for python,dev,google,gemini,pieces.app,0,valid
+best ide for python,dev,google,gemini,python.org,0,absent
+best ide for python,dev,google,gemini,realpython.com,1,absent
+best ide for python,dev,google,gemini,reddit.com,1,absent
+best ide for python,dev,google,gemini,simplilearn.com,0,invalid
+best ide for python,dev,google,gemini,youtube.com,0,absent
+best identity management software,b2b,google,gemini,1password.com,0,absent
+best identity management software,b2b,google,gemini,fivetran.com,0,valid
+best identity management software,b2b,google,gemini,gartner.com,0,absent
+best identity management software,b2b,google,gemini,huntress.com,0,valid
+best identity management software,b2b,google,gemini,pcmag.com,0,absent
+best identity management software,b2b,google,gemini,reddit.com,1,absent
+best identity management software,b2b,google,gemini,sentinelone.com,1,valid
+best identity management software,b2b,google,gemini,solutionsreview.com,0,absent
+best identity management software,b2b,google,gemini,techrepublic.com,0,valid
+best identity theft protection,svc,google,gemini,aura.com,0,absent
+best identity theft protection,svc,google,gemini,buyersguide.org,0,absent
+best identity theft protection,svc,google,gemini,cnet.com,1,absent
+best identity theft protection,svc,google,gemini,consumerreports.org,0,absent
+best identity theft protection,svc,google,gemini,forbes.com,0,absent
+best identity theft protection,svc,google,gemini,nerdwallet.com,1,absent
+best identity theft protection,svc,google,gemini,ramseysolutions.com,0,absent
+best identity theft protection,svc,google,gemini,safehome.org,1,valid
+best identity theft protection,svc,google,gemini,security.org,1,valid
+best identity theft protection,svc,google,gemini,youtube.com,0,absent
+best intranet software,b2b,google,gemini,clickup.com,0,valid
+best intranet software,b2b,google,gemini,com.sg,0,unreachable
+best intranet software,b2b,google,gemini,elink.io,0,absent
+best intranet software,b2b,google,gemini,joinassembly.com,0,absent
+best intranet software,b2b,google,gemini,linkedin.com,0,absent
+best intranet software,b2b,google,gemini,mangoapps.com,0,valid
+best intranet software,b2b,google,gemini,pinterest.com,0,absent
+best intranet software,b2b,google,gemini,quora.com,0,absent
+best intranet software,b2b,google,gemini,workvivo.com,0,absent
+best inventory management software,b2b,google,gemini,cleverence.com,0,valid
+best inventory management software,b2b,google,gemini,crozdesk.com,0,absent
+best inventory management software,b2b,google,gemini,dupple.com,0,valid
+best inventory management software,b2b,google,gemini,forbes.com,1,absent
+best inventory management software,b2b,google,gemini,metaoption.com,0,invalid
+best inventory management software,b2b,google,gemini,mitti.com,1,absent
+best inventory management software,b2b,google,gemini,reddit.com,0,absent
+best inventory management software,b2b,google,gemini,spotsaas.com,0,valid
+best inventory management software,b2b,google,gemini,zoho.com,0,valid
+best investing app,con,google,gemini,acorns.com,0,absent
+best investing app,con,google,gemini,apple.com,0,absent
+best investing app,con,google,gemini,betterment.com,1,valid
+best investing app,con,google,gemini,facebook.com,0,absent
+best investing app,con,google,gemini,forbes.com,0,absent
+best investing app,con,google,gemini,news5cleveland.com,0,absent
+best investing app,con,google,gemini,reddit.com,1,absent
+best investing app,con,google,gemini,robinhood.com,0,valid
+best investing app,con,google,gemini,smartasset.com,0,valid
+best invoicing software,b2b,google,gemini,forbes.com,1,absent
+best invoicing software,b2b,google,gemini,intuit.com,0,valid
+best invoicing software,b2b,google,gemini,invoicely.com,0,absent
+best invoicing software,b2b,google,gemini,invoiceninja.com,0,valid
+best invoicing software,b2b,google,gemini,nerdwallet.com,0,absent
+best invoicing software,b2b,google,gemini,reddit.com,0,absent
+best invoicing software,b2b,google,gemini,squareup.com,0,valid
+best invoicing software,b2b,google,gemini,waveapps.com,0,absent
+best invoicing software,b2b,google,gemini,zapier.com,0,valid
+best invoicing software,b2b,google,gemini,zoho.com,0,valid
+best itsm tools,b2b,google,gemini,certbolt.com,0,absent
+best itsm tools,b2b,google,gemini,gridlex.com,0,absent
+best itsm tools,b2b,google,gemini,itarian.com,0,valid
+best itsm tools,b2b,google,gemini,ones.com,0,valid
+best itsm tools,b2b,google,gemini,rapidoform.com,0,absent
+best itsm tools,b2b,google,gemini,simplilearn.com,0,invalid
+best javascript framework,dev,google,gemini,applify.co,0,valid
+best javascript framework,dev,google,gemini,bestofjs.org,0,valid
+best javascript framework,dev,google,gemini,coursera.org,0,valid
+best javascript framework,dev,google,gemini,mozilla.org,0,absent
+best javascript framework,dev,google,gemini,quora.com,0,absent
+best javascript framework,dev,google,gemini,reddit.com,1,absent
+best javascript framework,dev,google,gemini,seasiainfotech.com,1,valid
+best javascript framework,dev,google,gemini,stateofjs.com,1,absent
+best javascript framework,dev,google,gemini,strapi.io,1,absent
+best javascript framework,dev,google,gemini,wikipedia.org,1,absent
+best job boards,svc,google,gemini,debbiemastel.com,0,absent
+best job boards,svc,google,gemini,facebook.com,0,absent
+best job boards,svc,google,gemini,jobtarget.com,0,absent
+best job boards,svc,google,gemini,lemon8-app.com,0,absent
+best job boards,svc,google,gemini,linkedin.com,0,absent
+best job boards,svc,google,gemini,medium.com,0,absent
+best job boards,svc,google,gemini,ninjagig.com,0,absent
+best job boards,svc,google,gemini,reddit.com,1,absent
+best job boards,svc,google,gemini,weddles.com,0,unreachable
+best job boards,svc,google,gemini,youtube.com,0,absent
+best keyword research tools,b2b,google,gemini,autorank.so,0,absent
+best keyword research tools,b2b,google,gemini,damianqualter.com,0,unreachable
+best keyword research tools,b2b,google,gemini,embryo.com,0,absent
+best keyword research tools,b2b,google,gemini,freebiesmockup.com,0,invalid
+best keyword research tools,b2b,google,gemini,gablocal.co.uk,0,absent
+best keyword research tools,b2b,google,gemini,infidigit.com,0,valid
+best keyword research tools,b2b,google,gemini,seopressor.com,0,absent
+best keyword research tools,b2b,google,gemini,silverbackdigitalmarketing.com,0,valid
+best keyword research tools,b2b,google,gemini,youtube.com,0,absent
+best knowledge base software,b2b,google,gemini,document360.com,0,valid
+best knowledge base software,b2b,google,gemini,g2.com,1,valid
+best knowledge base software,b2b,google,gemini,gartner.com,1,absent
+best knowledge base software,b2b,google,gemini,getmacha.com,0,valid
+best knowledge base software,b2b,google,gemini,helpdocs.io,0,valid
+best knowledge base software,b2b,google,gemini,mevrik.com,0,absent
+best knowledge base software,b2b,google,gemini,peoplemanagingpeople.com,1,unreachable
+best knowledge base software,b2b,google,gemini,slite.com,0,absent
+best knowledge base software,b2b,google,gemini,uneed.best,0,valid
+best knowledge base software,b2b,google,gemini,usepylon.com,0,absent
+best landing page builder,b2b,google,gemini,affiliatebooster.com,0,invalid
+best landing page builder,b2b,google,gemini,astrogrowth.com,0,invalid
+best landing page builder,b2b,google,gemini,bloggingask.com,0,absent
+best landing page builder,b2b,google,gemini,massivepeak.com,0,absent
+best landing page builder,b2b,google,gemini,nichepursuits.com,0,absent
+best landing page builder,b2b,google,gemini,pages.dev,0,absent
+best landing page builder,b2b,google,gemini,scottmax.com,0,absent
+best landing page builder,b2b,google,gemini,technoven.com,0,absent
+best landing page builder,b2b,google,gemini,woorise.com,0,absent
+best landing page builder,b2b,google,gemini,wordpress.com,0,valid
+best language learning app,con,google,gemini,50languages.com,0,absent
+best language learning app,con,google,gemini,g2.com,0,valid
+best language learning app,con,google,gemini,learnme.pro,0,valid
+best language learning app,con,google,gemini,middlebury.edu,0,absent
+best language learning app,con,google,gemini,quora.com,0,absent
+best language learning app,con,google,gemini,reddit.com,1,absent
+best language learning app,con,google,gemini,stacksocial.com,0,absent
+best language learning app,con,google,gemini,world-linguistics.com,0,absent
+best language learning app,con,google,gemini,youtube.com,0,absent
+best laptop for students,con,google,gemini,bestbuy.com,0,unreachable
+best laptop for students,con,google,gemini,cnet.com,1,absent
+best laptop for students,con,google,gemini,consumerreports.org,0,absent
+best laptop for students,con,google,gemini,lenovo.com,0,valid
+best laptop for students,con,google,gemini,microsoft.com,0,absent
+best laptop for students,con,google,gemini,nytimes.com,0,absent
+best laptop for students,con,google,gemini,reddit.com,1,absent
+best laptop for students,con,google,gemini,theverge.com,0,absent
+best laptop for students,con,google,gemini,youtube.com,1,absent
+best live chat software,b2b,google,gemini,bloggingwizard.com,0,absent
+best live chat software,b2b,google,gemini,bolddesk.com,0,valid
+best live chat software,b2b,google,gemini,eiosys.com,0,invalid
+best live chat software,b2b,google,gemini,geekflare.com,0,valid
+best live chat software,b2b,google,gemini,gitnux.org,0,absent
+best live chat software,b2b,google,gemini,hiredsupport.com,0,unreachable
+best live chat software,b2b,google,gemini,softwarecronichle.com,0,valid
+best live chat software,b2b,google,gemini,softwareworld.co,0,valid
+best live chat software,b2b,google,gemini,sourceforge.net,0,valid
+best llc formation service,svc,google,gemini,10bestllcservices.com,0,absent
+best llc formation service,svc,google,gemini,creditdonkey.com,0,absent
+best llc formation service,svc,google,gemini,persuasion-nation.com,0,invalid
+best llc formation service,svc,google,gemini,thelawdictionary.org,0,absent
+best llc formation service,svc,google,gemini,topconsumerreviews.com,0,absent
+best lms software,b2b,google,gemini,devtrust.biz,0,absent
+best lms software,b2b,google,gemini,edtechscout.com,0,absent
+best lms software,b2b,google,gemini,ensaantech.com,0,absent
+best lms software,b2b,google,gemini,flozic.ai,0,valid
+best lms software,b2b,google,gemini,hi-network.com,0,unreachable
+best lms software,b2b,google,gemini,research.com,0,absent
+best lms software,b2b,google,gemini,softwareworld.co,0,valid
+best lms software,b2b,google,gemini,textglade.com,0,absent
+best lms software,b2b,google,gemini,trustradius.com,0,valid
+best log management tools,dev,google,gemini,crowdreviews.com,0,absent
+best log management tools,dev,google,gemini,exabeam.com,0,valid
+best log management tools,dev,google,gemini,gartner.com,1,absent
+best log management tools,dev,google,gemini,last9.io,0,valid
+best log management tools,dev,google,gemini,logz.io,1,absent
+best log management tools,dev,google,gemini,openobserve.ai,0,valid
+best log management tools,dev,google,gemini,reddit.com,0,absent
+best log management tools,dev,google,gemini,saashub.com,0,absent
+best log management tools,dev,google,gemini,solarwinds.com,0,valid
+best log management tools,dev,google,gemini,trustradius.com,0,valid
+best logo maker,svc,google,gemini,adobe.com,0,valid
+best logo maker,svc,google,gemini,canva.com,0,absent
+best logo maker,svc,google,gemini,designlab.com,1,absent
+best logo maker,svc,google,gemini,logo.com,0,absent
+best logo maker,svc,google,gemini,quora.com,0,absent
+best logo maker,svc,google,gemini,reddit.com,1,absent
+best logo maker,svc,google,gemini,squarespace.com,0,valid
+best logo maker,svc,google,gemini,vistaprint.com,0,absent
+best logo maker,svc,google,gemini,wix.com,0,valid
+best low code platform,dev,google,gemini,appollo-systems.com,0,unreachable
+best low code platform,dev,google,gemini,coderesist.com,0,valid
+best low code platform,dev,google,gemini,geekflare.com,0,valid
+best low code platform,dev,google,gemini,goinsight.ai,0,absent
+best low code platform,dev,google,gemini,katprotech.com,0,unreachable
+best low code platform,dev,google,gemini,kovaion.ai,0,absent
+best low code platform,dev,google,gemini,quokkalabs.com,0,valid
+best low code platform,dev,google,gemini,techtarget.com,0,absent
+best low code platform,dev,google,gemini,weetechsolution.com,0,valid
+best marketing automation software,b2b,google,gemini,bardeen.ai,0,absent
+best marketing automation software,b2b,google,gemini,digitalfirst.ai,0,absent
+best marketing automation software,b2b,google,gemini,getapp.com,0,absent
+best marketing automation software,b2b,google,gemini,octoparse.ai,0,valid
+best marketing automation software,b2b,google,gemini,performancemarketinghub.com,0,valid
+best marketing automation software,b2b,google,gemini,quora.com,0,absent
+best marketing automation software,b2b,google,gemini,seosandwitch.com,0,absent
+best marketing automation software,b2b,google,gemini,softwareworld.co,0,valid
+best marketing automation software,b2b,google,gemini,webmaxy.co,0,valid
+best mattress,con,google,gemini,consumermattressguide.com,0,absent
+best mattress,con,google,gemini,mattressworldnorthwest.com,0,valid
+best mattress,con,google,gemini,oursleepguide.com,0,valid
+best mattress,con,google,gemini,today.com,0,absent
+best mattress,con,google,gemini,youtube.com,0,absent
+best meal kit delivery,con,google,gemini,bestreviews.com,0,absent
+best meal kit delivery,con,google,gemini,gobble.com,0,valid
+best meal kit delivery,con,google,gemini,moneypantry.com,0,invalid
+best meal kit delivery,con,google,gemini,mysubscriptionaddiction.com,0,valid
+best meal kit delivery,con,google,gemini,propertynest.com,0,absent
+best meal kit delivery,con,google,gemini,several.com,0,absent
+best meal kit delivery,con,google,gemini,themealkitreview.com,0,absent
+best meal kit delivery,con,google,gemini,youtube.com,0,absent
+best meditation app,con,google,gemini,bookshelfdiscovery.com,1,absent
+best meditation app,con,google,gemini,catmeffan.com,0,absent
+best meditation app,con,google,gemini,insighttimer.com,0,unreachable
+best meditation app,con,google,gemini,iu.edu,0,absent
+best meditation app,con,google,gemini,mindful.technology,0,absent
+best meditation app,con,google,gemini,nidafarheen.blog,0,valid
+best meditation app,con,google,gemini,nytimes.com,0,absent
+best meditation app,con,google,gemini,reddit.com,0,absent
+best meditation app,con,google,gemini,theguardian.com,1,absent
+best meditation app,con,google,gemini,themindfulnessapp.com,0,absent
+best meeting scheduler app,b2b,google,gemini,calendly.com,0,valid
+best meeting scheduler app,b2b,google,gemini,doodle.com,0,absent
+best meeting scheduler app,b2b,google,gemini,peoplemanagingpeople.com,1,unreachable
+best meeting scheduler app,b2b,google,gemini,prezi.com,0,valid
+best meeting scheduler app,b2b,google,gemini,quora.com,0,absent
+best meeting scheduler app,b2b,google,gemini,rallly.co,0,valid
+best meeting scheduler app,b2b,google,gemini,reclaim.ai,0,absent
+best meeting scheduler app,b2b,google,gemini,whenavailable.com,0,valid
+best meeting scheduler app,b2b,google,gemini,youtube.com,0,absent
+best meeting scheduler app,b2b,google,gemini,zapier.com,1,valid
+best moving companies,svc,google,gemini,allied.com,0,valid
+best moving companies,svc,google,gemini,boxie24.com,0,absent
+best moving companies,svc,google,gemini,consumeraffairs.com,1,valid
+best moving companies,svc,google,gemini,facebook.com,0,absent
+best moving companies,svc,google,gemini,lorea.ai,0,absent
+best moving companies,svc,google,gemini,move.org,1,absent
+best moving companies,svc,google,gemini,moverjunction.com,0,absent
+best moving companies,svc,google,gemini,nerdwallet.com,0,absent
+best moving companies,svc,google,gemini,thisoldhouse.com,1,valid
+best moving companies,svc,google,gemini,usnews.com,0,unreachable
+best music streaming service,con,google,gemini,audioadvice.com,0,valid
+best music streaming service,con,google,gemini,cnet.com,1,absent
+best music streaming service,con,google,gemini,jamwise.org,0,valid
+best music streaming service,con,google,gemini,popsugar.com,0,absent
+best music streaming service,con,google,gemini,reddit.com,0,absent
+best music streaming service,con,google,gemini,theneedledrop.com,0,absent
+best music streaming service,con,google,gemini,whathifi.com,1,absent
+best music streaming service,con,google,gemini,wikipedia.org,0,absent
+best music streaming service,con,google,gemini,youtube.com,0,absent
+best no code app builder,dev,google,gemini,dev.to,0,valid
+best no code app builder,dev,google,gemini,g2.com,0,valid
+best no code app builder,dev,google,gemini,inappstory.com,0,valid
+best no code app builder,dev,google,gemini,knack.com,0,valid
+best no code app builder,dev,google,gemini,mobileappdaily.com,0,absent
+best no code app builder,dev,google,gemini,swiftspeed.app,0,absent
+best no code app builder,dev,google,gemini,thectoclub.com,0,valid
+best no code app builder,dev,google,gemini,thinkific.com,0,valid
+best no code app builder,dev,google,gemini,wearenocode.com,0,absent
+best no code app builder,dev,google,gemini,youtube.com,1,absent
+best note taking app,con,google,gemini,boardmix.com,0,absent
+best note taking app,con,google,gemini,brit.co,0,valid
+best note taking app,con,google,gemini,calltutors.com,0,absent
+best note taking app,con,google,gemini,onethreadapp.com,0,invalid
+best note taking app,con,google,gemini,rankred.com,0,absent
+best note taking app,con,google,gemini,talkandroid.com,0,absent
+best note taking app,con,google,gemini,teamcamp.app,0,absent
+best note taking app,con,google,gemini,techimply.com,0,blocked
+best note taking app,con,google,gemini,youtube.com,0,absent
+best nps software,b2b,google,gemini,1flow.ai,0,absent
+best nps software,b2b,google,gemini,customergauge.com,1,absent
+best nps software,b2b,google,gemini,marquiz.io,0,valid
+best nps software,b2b,google,gemini,nps.edu,0,absent
+best nps software,b2b,google,gemini,qualtrics.com,0,absent
+best nps software,b2b,google,gemini,reddit.com,0,absent
+best nps software,b2b,google,gemini,sogolytics.com,0,valid
+best nps software,b2b,google,gemini,surveysparrow.com,1,absent
+best nps software,b2b,google,gemini,surveyvista.com,1,valid
+best office chair,con,google,gemini,bgr.com,0,absent
+best office chair,con,google,gemini,buzzfeed.com,0,absent
+best office chair,con,google,gemini,ergodirect.com,0,valid
+best office chair,con,google,gemini,homedepot.com,0,absent
+best office chair,con,google,gemini,newegg.com,0,valid
+best office chair,con,google,gemini,tomsguide.com,0,absent
+best office chair,con,google,gemini,walmart.com,0,absent
+best office chair,con,google,gemini,yahoo.com,0,absent
+best office chair,con,google,gemini,youtube.com,1,absent
+best online course platform,svc,google,gemini,barrazacarlos.com,0,valid
+best online course platform,svc,google,gemini,builderallninja.com,0,blocked
+best online course platform,svc,google,gemini,givingassistant.org,0,absent
+best online course platform,svc,google,gemini,hi-network.com,0,unreachable
+best online course platform,svc,google,gemini,onlinecoursereport.com,0,absent
+best online course platform,svc,google,gemini,paperblog.com,0,absent
+best online course platform,svc,google,gemini,pinterest.com,0,absent
+best online course platform,svc,google,gemini,shiken.ai,0,valid
+best online course platform,svc,google,gemini,superprofile.bio,0,valid
+best orm for nodejs,dev,google,gemini,bestofjs.org,0,valid
+best orm for nodejs,dev,google,gemini,facebook.com,0,absent
+best orm for nodejs,dev,google,gemini,joist-orm.io,0,valid
+best orm for nodejs,dev,google,gemini,kindacode.com,0,absent
+best orm for nodejs,dev,google,gemini,quora.com,0,absent
+best orm for nodejs,dev,google,gemini,reddit.com,1,absent
+best orm for nodejs,dev,google,gemini,serverless.com,0,valid
+best orm for nodejs,dev,google,gemini,stackoverflow.com,0,absent
+best orm for nodejs,dev,google,gemini,ycombinator.com,0,absent
+best password manager,con,google,gemini,bitwarden.com,0,valid
+best password manager,con,google,gemini,gartner.com,0,absent
+best password manager,con,google,gemini,lastpass.com,0,absent
+best password manager,con,google,gemini,nytimes.com,0,absent
+best password manager,con,google,gemini,pcmag.com,1,absent
+best password manager,con,google,gemini,privacyguides.org,0,valid
+best password manager,con,google,gemini,reddit.com,0,absent
+best password manager,con,google,gemini,youtube.com,0,absent
+best password manager,con,google,gemini,zapier.com,0,valid
+best payroll service,svc,google,gemini,1099-etc.com,0,absent
+best payroll service,svc,google,gemini,findstack.com,0,valid
+best payroll service,svc,google,gemini,goodfirms.co,0,valid
+best payroll service,svc,google,gemini,gusto.com,1,valid
+best payroll service,svc,google,gemini,ngulas.com,0,invalid
+best payroll service,svc,google,gemini,softwareadvice.com,0,valid
+best payroll service,svc,google,gemini,startupsavant.com,0,valid
+best payroll service,svc,google,gemini,techrepublic.com,0,valid
+best payroll service,svc,google,gemini,top6payroll.com,0,absent
+best payroll service,svc,google,gemini,toproute.org,0,absent
+best payroll software,b2b,google,gemini,99businessideas.com,0,absent
+best payroll software,b2b,google,gemini,crowdreviews.com,0,absent
+best payroll software,b2b,google,gemini,joinhomebase.com,0,valid
+best payroll software,b2b,google,gemini,kurums.com,0,invalid
+best payroll software,b2b,google,gemini,realcheckstubs.com,0,absent
+best payroll software,b2b,google,gemini,rebellink.com,0,unreachable
+best payroll software,b2b,google,gemini,softwareadvice.com,0,valid
+best payroll software,b2b,google,gemini,softwareworld.co,0,valid
+best payroll software,b2b,google,gemini,toproute.org,0,absent
+best pdf editor,con,google,gemini,drawboard.com,0,absent
+best pdf editor,con,google,gemini,g2.com,1,valid
+best pdf editor,con,google,gemini,gonitro.com,0,valid
+best pdf editor,con,google,gemini,pcmag.com,1,absent
+best pdf editor,con,google,gemini,pcworld.com,1,absent
+best pdf editor,con,google,gemini,reddit.com,0,absent
+best pdf editor,con,google,gemini,techradar.com,1,absent
+best pdf editor,con,google,gemini,xda-developers.com,0,absent
+best pdf editor,con,google,gemini,youtube.com,0,absent
+best pdf editor,con,google,gemini,zapier.com,1,valid
+best photo editing app,con,google,gemini,adobe.com,0,valid
+best photo editing app,con,google,gemini,amateurphotographer.com,1,absent
+best photo editing app,con,google,gemini,facebook.com,0,absent
+best photo editing app,con,google,gemini,nytimes.com,0,absent
+best photo editing app,con,google,gemini,reddit.com,0,absent
+best photo editing app,con,google,gemini,themframes.com,0,absent
+best photo editing app,con,google,gemini,thephotomethod.com,0,unreachable
+best photo editing app,con,google,gemini,zapier.com,1,valid
+best podcast hosting,svc,google,gemini,facebook.com,0,absent
+best podcast hosting,svc,google,gemini,g2.com,0,valid
+best podcast hosting,svc,google,gemini,googiehost.com,0,valid
+best podcast hosting,svc,google,gemini,medium.com,0,absent
+best podcast hosting,svc,google,gemini,pody.io,0,valid
+best podcast hosting,svc,google,gemini,quora.com,0,absent
+best podcast hosting,svc,google,gemini,reddit.com,0,absent
+best podcast hosting,svc,google,gemini,scottmax.com,0,absent
+best podcast hosting,svc,google,gemini,youtube.com,0,absent
+best pos system,b2b,google,gemini,agms.com,0,valid
+best pos system,b2b,google,gemini,forbes.com,1,absent
+best pos system,b2b,google,gemini,nerdwallet.com,0,absent
+best pos system,b2b,google,gemini,posusa.com,1,absent
+best pos system,b2b,google,gemini,reddit.com,0,absent
+best pos system,b2b,google,gemini,retailsystemsinc.com,0,absent
+best pos system,b2b,google,gemini,squareup.com,0,valid
+best pos system,b2b,google,gemini,weebly.com,0,absent
+best pos system,b2b,google,gemini,youtube.com,0,absent
+best ppc agency,svc,google,gemini,codeanddesigngroup.com,0,valid
+best ppc agency,svc,google,gemini,croe-ai.com,0,absent
+best ppc agency,svc,google,gemini,goodfirms.co,0,valid
+best ppc agency,svc,google,gemini,rankyfy.com,0,valid
+best ppc agency,svc,google,gemini,registeam.net,0,valid
+best ppc agency,svc,google,gemini,reverbico.com,0,valid
+best ppc agency,svc,google,gemini,topsalesagencies.com,0,valid
+best ppc agency,svc,google,gemini,uforocks.com,0,absent
+best print on demand companies,svc,google,gemini,elandersamericas.com,0,absent
+best print on demand companies,svc,google,gemini,merchtitans.com,0,valid
+best print on demand companies,svc,google,gemini,michaelessek.com,1,absent
+best print on demand companies,svc,google,gemini,printful.com,1,valid
+best print on demand companies,svc,google,gemini,printify.com,0,valid
+best print on demand companies,svc,google,gemini,quora.com,0,absent
+best print on demand companies,svc,google,gemini,reddit.com,1,absent
+best print on demand companies,svc,google,gemini,youtube.com,0,absent
+best product analytics tools,b2b,google,gemini,citehawk.com,0,valid
+best product analytics tools,b2b,google,gemini,coldiq.com,0,valid
+best product analytics tools,b2b,google,gemini,countly.com,0,valid
+best product analytics tools,b2b,google,gemini,fabi.ai,0,valid
+best product analytics tools,b2b,google,gemini,facebook.com,0,absent
+best product analytics tools,b2b,google,gemini,mitzu.io,0,unreachable
+best product analytics tools,b2b,google,gemini,spotsaas.com,0,valid
+best product analytics tools,b2b,google,gemini,statsig.com,0,absent
+best product analytics tools,b2b,google,gemini,techimply.com,0,blocked
+best product analytics tools,b2b,google,gemini,techjockey.com,0,valid
+best project management software,b2b,google,gemini,g2.com,0,valid
+best project management software,b2b,google,gemini,hackernoon.com,0,valid
+best project management software,b2b,google,gemini,icagile.com,0,absent
+best project management software,b2b,google,gemini,project-management.com,1,valid
+best project management software,b2b,google,gemini,projectmanager.com,0,valid
+best project management software,b2b,google,gemini,reddit.com,1,absent
+best project management software,b2b,google,gemini,teamwork.com,0,valid
+best project management software,b2b,google,gemini,thedigitalprojectmanager.com,1,valid
+best project management software,b2b,google,gemini,youtube.com,0,absent
+best project management software,b2b,google,gemini,zapier.com,0,valid
+best proxy service,dev,google,gemini,analyzify.com,0,valid
+best proxy service,dev,google,gemini,hidemium.io,0,valid
+best proxy service,dev,google,gemini,hidemyacc.com,0,valid
+best proxy service,dev,google,gemini,joshwp.com,0,valid
+best proxy service,dev,google,gemini,oflox.com,0,valid
+best proxy service,dev,google,gemini,reddit.com,1,absent
+best proxy service,dev,google,gemini,thordata.com,0,valid
+best proxy service,dev,google,gemini,wegic.ai,0,absent
+best rank tracker,b2b,google,gemini,hubspot.com,0,valid
+best rank tracker,b2b,google,gemini,marketermilk.com,1,absent
+best rank tracker,b2b,google,gemini,olostep.com,0,valid
+best rank tracker,b2b,google,gemini,quora.com,0,absent
+best rank tracker,b2b,google,gemini,reddit.com,0,absent
+best rank tracker,b2b,google,gemini,seranking.com,0,absent
+best rank tracker,b2b,google,gemini,siteoscope.com,0,absent
+best rank tracker,b2b,google,gemini,swydo.com,1,absent
+best rank tracker,b2b,google,gemini,youtube.com,0,absent
+best rank tracker,b2b,google,gemini,zapier.com,1,valid
+best react component library,dev,google,gemini,anishde.dev,0,absent
+best react component library,dev,google,gemini,bacancytechnology.com,0,absent
+best react component library,dev,google,gemini,bootstrapbrain.com,0,unreachable
+best react component library,dev,google,gemini,brisktechsol.com,0,invalid
+best react component library,dev,google,gemini,designorbital.com,0,unreachable
+best react component library,dev,google,gemini,duvien.com,0,absent
+best react component library,dev,google,gemini,quora.com,0,absent
+best react component library,dev,google,gemini,reddit.com,1,absent
+best react component library,dev,google,gemini,sterlingtechnolabs.com,0,valid
+best react component library,dev,google,gemini,writeupcafe.com,0,absent
+best recruiting software,b2b,google,gemini,bullhorn.com,1,valid
+best recruiting software,b2b,google,gemini,g2.com,0,valid
+best recruiting software,b2b,google,gemini,gartner.com,0,absent
+best recruiting software,b2b,google,gemini,greenhouse.com,1,invalid
+best recruiting software,b2b,google,gemini,hiretruffle.com,1,valid
+best recruiting software,b2b,google,gemini,peoplemanagingpeople.com,0,unreachable
+best recruiting software,b2b,google,gemini,reddit.com,1,absent
+best recruiting software,b2b,google,gemini,selecthub.com,0,absent
+best recruiting software,b2b,google,gemini,selectsoftwarereviews.com,0,absent
+best recruiting software,b2b,google,gemini,technologyadvice.com,0,valid
+best registered agent service,svc,google,gemini,persuasion-nation.com,0,invalid
+best registered agent service,svc,google,gemini,quora.com,0,absent
+best registered agent service,svc,google,gemini,rebellink.com,0,unreachable
+best registered agent service,svc,google,gemini,switchonbusiness.com,0,absent
+best robot vacuum,con,google,gemini,amazon.com,0,absent
+best robot vacuum,con,google,gemini,buyersguide.org,0,absent
+best robot vacuum,con,google,gemini,thebeautyhomes.com,0,absent
+best robot vacuum,con,google,gemini,thesmartconsumer.com,0,absent
+best robot vacuum,con,google,gemini,topconsumerreviews.com,0,absent
+best robot vacuum,con,google,gemini,vacuummastery.com,0,absent
+best robot vacuum,con,google,gemini,youtube.com,1,absent
+best running shoes,con,google,gemini,abcnews.com,0,absent
+best running shoes,con,google,gemini,active.com,0,valid
+best running shoes,con,google,gemini,everydayhealth.com,0,absent
+best running shoes,con,google,gemini,ewmotiontherapy.com,0,absent
+best running shoes,con,google,gemini,gq.com,0,absent
+best running shoes,con,google,gemini,hibbett.com,0,valid
+best running shoes,con,google,gemini,nymag.com,0,absent
+best running shoes,con,google,gemini,youtube.com,0,absent
+best sales engagement platform,b2b,google,gemini,cliently.com,0,absent
+best sales engagement platform,b2b,google,gemini,g2.com,0,valid
+best sales engagement platform,b2b,google,gemini,kixie.com,0,valid
+best sales engagement platform,b2b,google,gemini,pipedrive.com,0,valid
+best sales engagement platform,b2b,google,gemini,reddit.com,0,absent
+best sales engagement platform,b2b,google,gemini,salesforce.com,0,invalid
+best sales engagement platform,b2b,google,gemini,salesvue.com,0,absent
+best sales engagement platform,b2b,google,gemini,softwarereviews.com,0,absent
+best sales engagement platform,b2b,google,gemini,zoominfo.com,1,valid
+best screen recorder,con,google,gemini,arkthinker.com,0,absent
+best screen recorder,con,google,gemini,bluraycopys.com,0,absent
+best screen recorder,con,google,gemini,free-videoconverter.net,0,absent
+best screen recorder,con,google,gemini,nestify.io,0,absent
+best screen recorder,con,google,gemini,savedelete.com,0,absent
+best screen recorder,con,google,gemini,techimply.com,0,blocked
+best screen recorder,con,google,gemini,technewztop.com,0,absent
+best screen recorder,con,google,gemini,techrrival.com,0,absent
+best screen recorder,con,google,gemini,youtube.com,0,absent
+best seo agency,svc,google,gemini,citiesagencies.com,0,absent
+best seo agency,svc,google,gemini,designrush.com,0,valid
+best seo agency,svc,google,gemini,g2.com,0,valid
+best seo agency,svc,google,gemini,goodfirms.co,0,valid
+best seo agency,svc,google,gemini,influencedigest.com,0,unreachable
+best seo agency,svc,google,gemini,ninjapromo.io,0,unreachable
+best seo agency,svc,google,gemini,seofutureidea.com,0,absent
+best seo agency,svc,google,gemini,seosandwitch.com,0,absent
+best seo agency,svc,google,gemini,seosupremacy.net,0,invalid
+best seo agency,svc,google,gemini,sstechservices.net,0,absent
+best seo tools,b2b,google,gemini,aioseo.com,0,valid
+best seo tools,b2b,google,gemini,amarinfotech.com,0,invalid
+best seo tools,b2b,google,gemini,catchupdates.com,0,absent
+best seo tools,b2b,google,gemini,elementor.com,0,valid
+best seo tools,b2b,google,gemini,fluodigital.com,0,absent
+best seo tools,b2b,google,gemini,linkody.com,0,absent
+best seo tools,b2b,google,gemini,optiinfo.com,0,absent
+best seo tools,b2b,google,gemini,sentrly.com,0,absent
+best seo tools,b2b,google,gemini,xicmo.com,0,valid
+best seo tools,b2b,google,gemini,youtube.com,0,absent
+best server monitoring tools,dev,google,gemini,absoluit.com,0,absent
+best server monitoring tools,dev,google,gemini,avicrowntechsolutions.com,0,absent
+best server monitoring tools,dev,google,gemini,britcore-it.com,0,valid
+best server monitoring tools,dev,google,gemini,firebearstudio.com,0,absent
+best server monitoring tools,dev,google,gemini,googiehost.com,0,valid
+best server monitoring tools,dev,google,gemini,imarkinfotech.com,0,unreachable
+best server monitoring tools,dev,google,gemini,obkio.com,0,valid
+best server monitoring tools,dev,google,gemini,oxtrys.com,0,valid
+best server monitoring tools,dev,google,gemini,softqubes.com,0,absent
+best server monitoring tools,dev,google,gemini,techtweekinfotech.com,0,valid
+best serverless platform,dev,google,gemini,amazon.com,0,absent
+best serverless platform,dev,google,gemini,blaxel.ai,1,valid
+best serverless platform,dev,google,gemini,buddymantra.com,0,absent
+best serverless platform,dev,google,gemini,modal.com,0,valid
+best serverless platform,dev,google,gemini,prisma.io,0,valid
+best serverless platform,dev,google,gemini,reddit.com,0,absent
+best serverless platform,dev,google,gemini,redhat.com,0,valid
+best serverless platform,dev,google,gemini,rowy.io,0,absent
+best serverless platform,dev,google,gemini,serverless.com,0,valid
+best serverless platform,dev,google,gemini,wikipedia.org,0,absent
+best session recording software,b2b,google,gemini,crozdesk.com,0,absent
+best session recording software,b2b,google,gemini,fullsession.io,0,valid
+best session recording software,b2b,google,gemini,fullstory.com,0,unreachable
+best session recording software,b2b,google,gemini,g2.com,1,valid
+best session recording software,b2b,google,gemini,inspectlet.com,1,absent
+best session recording software,b2b,google,gemini,motadata.com,1,valid
+best session recording software,b2b,google,gemini,reddit.com,0,absent
+best session recording software,b2b,google,gemini,userpilot.com,1,valid
+best session recording software,b2b,google,gemini,uxcam.com,1,valid
+best session recording software,b2b,google,gemini,zapier.com,0,valid
+best siem tools,b2b,google,gemini,comodo.com,0,absent
+best siem tools,b2b,google,gemini,cybermagazine.com,0,absent
+best siem tools,b2b,google,gemini,eccouncil.org,0,invalid
+best siem tools,b2b,google,gemini,g2.com,0,valid
+best siem tools,b2b,google,gemini,gartner.com,1,absent
+best siem tools,b2b,google,gemini,paloaltonetworks.com,1,valid
+best siem tools,b2b,google,gemini,reddit.com,0,absent
+best siem tools,b2b,google,gemini,sentinelone.com,1,valid
+best siem tools,b2b,google,gemini,youtube.com,0,absent
+best small business credit card,svc,google,gemini,aspireapp.com,1,valid
+best small business credit card,svc,google,gemini,bankofamerica.com,0,absent
+best small business credit card,svc,google,gemini,capitalone.com,0,absent
+best small business credit card,svc,google,gemini,chase.com,0,absent
+best small business credit card,svc,google,gemini,cnbc.com,0,absent
+best small business credit card,svc,google,gemini,creditkarma.com,0,absent
+best small business credit card,svc,google,gemini,nerdwallet.com,1,absent
+best small business credit card,svc,google,gemini,reddit.com,0,absent
+best small business credit card,svc,google,gemini,thepointsguy.com,1,absent
+best small business credit card,svc,google,gemini,visa.com,0,absent
+best smartwatch,con,google,gemini,amazon.com,0,absent
+best smartwatch,con,google,gemini,bestbuy.com,0,unreachable
+best smartwatch,con,google,gemini,cnet.com,0,absent
+best smartwatch,con,google,gemini,pcmag.com,1,absent
+best smartwatch,con,google,gemini,reddit.com,0,absent
+best smartwatch,con,google,gemini,techadvisor.com,0,unreachable
+best smartwatch,con,google,gemini,techradar.com,0,absent
+best smartwatch,con,google,gemini,wareable.com,1,valid
+best smartwatch,con,google,gemini,wired.com,0,absent
+best smartwatch,con,google,gemini,youtube.com,0,absent
+best social media management tools,b2b,google,gemini,alifbey.tech,0,valid
+best social media management tools,b2b,google,gemini,axiomq.com,0,absent
+best social media management tools,b2b,google,gemini,helloguise.com,0,unreachable
+best social media management tools,b2b,google,gemini,iconosquare.com,0,valid
+best social media management tools,b2b,google,gemini,itverticals.com,0,valid
+best social media management tools,b2b,google,gemini,omnibiz.com,0,absent
+best social media management tools,b2b,google,gemini,onepricesocial.com,0,absent
+best social media management tools,b2b,google,gemini,quora.com,0,absent
+best social media management tools,b2b,google,gemini,tabletmonkeys.com,0,absent
+best social media management tools,b2b,google,gemini,trustradius.com,0,valid
+best standing desk,con,google,gemini,aol.com,0,absent
+best standing desk,con,google,gemini,autonomous.ai,0,valid
+best standing desk,con,google,gemini,buyersguide.org,0,absent
+best standing desk,con,google,gemini,homedepot.com,0,absent
+best standing desk,con,google,gemini,liftdesk.com,0,valid
+best standing desk,con,google,gemini,migefurniture.com,0,absent
+best standing desk,con,google,gemini,officesupply.com,0,absent
+best standing desk,con,google,gemini,reddit.com,1,absent
+best standing desk,con,google,gemini,wayfair.com,0,absent
+best static site generator,dev,google,gemini,cloudcannon.com,0,valid
+best static site generator,dev,google,gemini,devgenius.io,0,absent
+best static site generator,dev,google,gemini,github.com,0,valid
+best static site generator,dev,google,gemini,jamstack.org,1,unreachable
+best static site generator,dev,google,gemini,medium.com,0,absent
+best static site generator,dev,google,gemini,reddit.com,1,absent
+best static site generator,dev,google,gemini,sevalla.com,1,valid
+best static site generator,dev,google,gemini,tenten.co,0,valid
+best static site generator,dev,google,gemini,wikipedia.org,0,absent
+best static site generator,dev,google,gemini,youtube.com,0,absent
+best stock photo site,svc,google,gemini,daveyandkrista.com,0,absent
+best stock photo site,svc,google,gemini,g2.com,0,valid
+best stock photo site,svc,google,gemini,istockphoto.com,0,absent
+best stock photo site,svc,google,gemini,pexels.com,0,absent
+best stock photo site,svc,google,gemini,quora.com,0,absent
+best stock photo site,svc,google,gemini,reddit.com,0,absent
+best stock photo site,svc,google,gemini,stocksnap.io,0,absent
+best stock photo site,svc,google,gemini,thenounproject.com,0,valid
+best stock photo site,svc,google,gemini,unsplash.com,0,absent
+best stock photo site,svc,google,gemini,youtube.com,0,absent
+best streaming service,con,google,gemini,cnet.com,1,absent
+best streaming service,con,google,gemini,consumerreports.org,0,absent
+best streaming service,con,google,gemini,flixpatrol.com,0,absent
+best streaming service,con,google,gemini,nerdwallet.com,1,absent
+best streaming service,con,google,gemini,reddit.com,1,absent
+best streaming service,con,google,gemini,resetera.com,0,absent
+best streaming service,con,google,gemini,reviews.org,1,absent
+best streaming service,con,google,gemini,wikipedia.org,0,absent
+best streaming service,con,google,gemini,yahoo.com,0,absent
+best subscription billing software,b2b,google,gemini,chargebee.com,0,valid
+best subscription billing software,b2b,google,gemini,g2.com,0,valid
+best subscription billing software,b2b,google,gemini,gartner.com,1,absent
+best subscription billing software,b2b,google,gemini,gocardless.com,0,absent
+best subscription billing software,b2b,google,gemini,reddit.com,0,absent
+best subscription billing software,b2b,google,gemini,salesforce.com,0,invalid
+best subscription billing software,b2b,google,gemini,solidgate.com,0,valid
+best subscription billing software,b2b,google,gemini,stripe.com,0,valid
+best subscription billing software,b2b,google,gemini,water.blog,0,absent
+best subscription billing software,b2b,google,gemini,younium.com,0,absent
+best survey tools,b2b,google,gemini,benzinga.com,0,valid
+best survey tools,b2b,google,gemini,citehawk.com,0,valid
+best survey tools,b2b,google,gemini,getflowforms.com,0,valid
+best survey tools,b2b,google,gemini,logicballs.com,0,valid
+best survey tools,b2b,google,gemini,medium.com,0,absent
+best survey tools,b2b,google,gemini,prdaily.com,0,absent
+best survey tools,b2b,google,gemini,quora.com,0,absent
+best survey tools,b2b,google,gemini,reddit.com,0,absent
+best tax software,con,google,gemini,cnbc.com,1,absent
+best tax software,con,google,gemini,consumeraffairs.com,0,valid
+best tax software,con,google,gemini,forbes.com,0,absent
+best tax software,con,google,gemini,freetaxusa.com,1,valid
+best tax software,con,google,gemini,gitnux.org,0,absent
+best tax software,con,google,gemini,investopedia.com,0,absent
+best tax software,con,google,gemini,pcmag.com,1,absent
+best tax software,con,google,gemini,reddit.com,1,absent
+best tax software,con,google,gemini,taxslayer.com,0,absent
+best terminal emulator,dev,google,gemini,archlinux.org,0,absent
+best terminal emulator,dev,google,gemini,dev.to,1,valid
+best terminal emulator,dev,google,gemini,github.com,0,valid
+best terminal emulator,dev,google,gemini,opensource.com,0,absent
+best terminal emulator,dev,google,gemini,reddit.com,0,absent
+best terminal emulator,dev,google,gemini,ricetheme.com,0,absent
+best terminal emulator,dev,google,gemini,sharpwriting.net,0,absent
+best terminal emulator,dev,google,gemini,softwaresuggest.com,0,absent
+best terminal emulator,dev,google,gemini,terminaltrove.com,1,valid
+best terminal emulator,dev,google,gemini,wordpress.com,0,valid
+best todo list app,con,google,gemini,allthatsaas.com,0,unreachable
+best todo list app,con,google,gemini,businessinsider.com,0,valid
+best todo list app,con,google,gemini,integrately.com,0,absent
+best todo list app,con,google,gemini,mobileappdaily.com,0,absent
+best todo list app,con,google,gemini,ones.com,0,valid
+best todo list app,con,google,gemini,productivityshift.com,0,absent
+best todo list app,con,google,gemini,reddit.com,0,absent
+best todo list app,con,google,gemini,techjockey.com,0,valid
+best todo list app,con,google,gemini,traffictail.com,0,absent
+best todo list app,con,google,gemini,traqq.com,0,absent
+best transcription service,svc,google,gemini,aitoolgo.com,0,absent
+best transcription service,svc,google,gemini,ava360.com,0,invalid
+best transcription service,svc,google,gemini,kumospace.com,0,absent
+best transcription service,svc,google,gemini,media.io,0,valid
+best transcription service,svc,google,gemini,plainscribe.com,0,valid
+best transcription service,svc,google,gemini,quora.com,0,absent
+best transcription service,svc,google,gemini,topconsumerreviews.com,0,absent
+best transcription service,svc,google,gemini,transcribetube.com,0,valid
+best transcription service,svc,google,gemini,yardhype.com,0,absent
+best translation service,svc,google,gemini,bbntimes.com,0,absent
+best translation service,svc,google,gemini,blendexpress.com,0,absent
+best translation service,svc,google,gemini,bloggingcoffe.com,0,invalid
+best translation service,svc,google,gemini,nativetranslation.org,0,valid
+best translation service,svc,google,gemini,newyorkcityadvisor.com,0,absent
+best translation service,svc,google,gemini,quora.com,0,absent
+best translation service,svc,google,gemini,theinternationalman.com,0,unreachable
+best translation service,svc,google,gemini,thephoenixreview.com,0,absent
+best translation service,svc,google,gemini,tomedes.com,0,valid
+best translation service,svc,google,gemini,unitconversion.io,0,absent
+best travel booking site,con,google,gemini,booking.com,0,absent
+best travel booking site,con,google,gemini,consumeraffairs.com,0,valid
+best travel booking site,con,google,gemini,expedia.com,0,valid
+best travel booking site,con,google,gemini,kayak.com,0,valid
+best travel booking site,con,google,gemini,nbcnews.com,0,absent
+best travel booking site,con,google,gemini,reddit.com,1,absent
+best travel booking site,con,google,gemini,smartertravel.com,1,absent
+best travel booking site,con,google,gemini,travelocity.com,0,blocked
+best travel booking site,con,google,gemini,tripadvisor.com,0,absent
+best travel booking site,con,google,gemini,youtube.com,0,absent
+best uptime monitoring tools,dev,google,gemini,informatics.systems,0,absent
+best uptime monitoring tools,dev,google,gemini,nestify.io,0,absent
+best uptime monitoring tools,dev,google,gemini,saashub.com,0,absent
+best uptime monitoring tools,dev,google,gemini,satisfyhost.com,0,invalid
+best uptime monitoring tools,dev,google,gemini,sslshopper.com,0,absent
+best uptime monitoring tools,dev,google,gemini,toolcompared.com,0,valid
+best uptime monitoring tools,dev,google,gemini,unita.co,0,absent
+best uptime monitoring tools,dev,google,gemini,uptimepro.co,0,absent
+best uptime monitoring tools,dev,google,gemini,wpsauce.com,0,absent
+best vector database,dev,google,gemini,apamastery.com,0,absent
+best vector database,dev,google,gemini,brightseotools.com,0,valid
+best vector database,dev,google,gemini,gauravgughane.dev,0,absent
+best vector database,dev,google,gemini,hashdork.com,0,absent
+best vector database,dev,google,gemini,mashop.app,0,absent
+best vector database,dev,google,gemini,meetcody.ai,0,absent
+best vector database,dev,google,gemini,nimapinfotech.com,0,valid
+best vector database,dev,google,gemini,stackademic.com,0,absent
+best vector database,dev,google,gemini,teachmeidea.com,0,absent
+best video conferencing software,b2b,google,gemini,crozdesk.com,0,absent
+best video conferencing software,b2b,google,gemini,digitalsamba.com,0,valid
+best video conferencing software,b2b,google,gemini,foxbusiness.com,0,absent
+best video conferencing software,b2b,google,gemini,hiretechfirms.com,0,absent
+best video conferencing software,b2b,google,gemini,mobileappdaily.com,0,absent
+best video conferencing software,b2b,google,gemini,pcmag.com,1,absent
+best video conferencing software,b2b,google,gemini,screencapture.com,0,absent
+best video conferencing software,b2b,google,gemini,softwareworld.co,0,valid
+best video conferencing software,b2b,google,gemini,wizishop.com,0,absent
+best video conferencing software,b2b,google,gemini,youtube.com,0,absent
+best video editing software,con,google,gemini,diyvideoeditor.com,1,valid
+best video editing software,con,google,gemini,findstack.com,0,valid
+best video editing software,con,google,gemini,pcmag.com,1,absent
+best video editing software,con,google,gemini,reddit.com,0,absent
+best video editing software,con,google,gemini,tech2geek.net,0,valid
+best video editing software,con,google,gemini,wikipedia.org,0,absent
+best video editing software,con,google,gemini,youtube.com,0,absent
+best video editing software,con,google,gemini,zapier.com,1,valid
+best video hosting,svc,google,gemini,g2.com,0,valid
+best video hosting,svc,google,gemini,medium.com,0,absent
+best video hosting,svc,google,gemini,productivityland.com,0,absent
+best video hosting,svc,google,gemini,quora.com,0,absent
+best video hosting,svc,google,gemini,reddit.com,0,absent
+best video hosting,svc,google,gemini,spacehey.com,0,absent
+best video hosting,svc,google,gemini,stackoverflow.com,0,absent
+best video hosting,svc,google,gemini,vidyard.com,0,valid
+best video hosting,svc,google,gemini,vimeo.com,0,absent
+best video hosting,svc,google,gemini,wikipedia.org,0,absent
+best virtual mailbox,svc,google,gemini,anytimemailbox.com,0,absent
+best virtual mailbox,svc,google,gemini,facebook.com,0,absent
+best virtual mailbox,svc,google,gemini,github.com,0,valid
+best virtual mailbox,svc,google,gemini,ipostal1.com,0,absent
+best virtual mailbox,svc,google,gemini,ngulas.com,0,invalid
+best virtual mailbox,svc,google,gemini,postscanmail.com,0,absent
+best virtual mailbox,svc,google,gemini,quicksprout.com,1,valid
+best virtual mailbox,svc,google,gemini,reddit.com,1,absent
+best virtual mailbox,svc,google,gemini,taxesforexpats.com,1,valid
+best virtual mailbox,svc,google,gemini,venturesmarter.com,1,valid
+best vpn,con,google,gemini,myvegantravels.com,1,absent
+best vpn,con,google,gemini,pcmag.com,1,absent
+best vpn,con,google,gemini,reddit.com,0,absent
+best vpn,con,google,gemini,rtings.com,0,absent
+best vpn,con,google,gemini,surfshark.com,0,valid
+best vpn,con,google,gemini,techradar.com,1,absent
+best vpn,con,google,gemini,telegraph.co.uk,0,absent
+best vpn,con,google,gemini,thebestvpn.com,1,absent
+best vpn,con,google,gemini,youtube.com,0,absent
+best vpn for business,b2b,google,gemini,bleepingcomputer.com,0,absent
+best vpn for business,b2b,google,gemini,geekflare.com,0,valid
+best vpn for business,b2b,google,gemini,itprc.com,0,absent
+best vpn for business,b2b,google,gemini,proprivacy.com,0,absent
+best vpn for business,b2b,google,gemini,quora.com,0,absent
+best vpn for business,b2b,google,gemini,solutionsreview.com,0,absent
+best vpn for business,b2b,google,gemini,techrepublic.com,1,valid
+best vpn for business,b2b,google,gemini,vpnpro.com,0,absent
+best vpn for business,b2b,google,gemini,windowsreport.com,0,absent
+best vpn for business,b2b,google,gemini,zdnet.com,0,unreachable
+best vps hosting,dev,google,gemini,accio.com,0,absent
+best vps hosting,dev,google,gemini,bloggingbeats.com,0,absent
+best vps hosting,dev,google,gemini,disposalmail.com,0,absent
+best vps hosting,dev,google,gemini,quora.com,0,absent
+best vps hosting,dev,google,gemini,review42.com,0,absent
+best vps hosting,dev,google,gemini,techimply.com,0,blocked
+best vps hosting,dev,google,gemini,techjockey.com,0,valid
+best vps hosting,dev,google,gemini,traffictail.com,0,absent
+best vps hosting,dev,google,gemini,webdew.com,0,absent
+best web browser,con,google,gemini,aiwhylive.com,0,invalid
+best web browser,con,google,gemini,einvestigator.com,0,invalid
+best web browser,con,google,gemini,facebook.com,0,absent
+best web browser,con,google,gemini,foxnews.com,0,valid
+best web browser,con,google,gemini,freerepublic.com,0,unreachable
+best web browser,con,google,gemini,opera.com,0,valid
+best web browser,con,google,gemini,reddit.com,0,absent
+best web browser,con,google,gemini,tme.net,0,absent
+best web browser,con,google,gemini,vivaldi.com,0,absent
+best web hosting,svc,google,gemini,cybernews.com,0,valid
+best web hosting,svc,google,gemini,headtopics.com,0,absent
+best web hosting,svc,google,gemini,hostingadvice.com,0,absent
+best web hosting,svc,google,gemini,hostingstep.com,1,invalid
+best web hosting,svc,google,gemini,namecheap.com,0,blocked
+best web hosting,svc,google,gemini,reddit.com,1,absent
+best web hosting,svc,google,gemini,techradar.com,0,absent
+best web hosting,svc,google,gemini,topconsumerreviews.com,0,absent
+best web hosting,svc,google,gemini,youtube.com,0,absent
+best web scraping tools,dev,google,gemini,bitbrowser.net,0,absent
+best web scraping tools,dev,google,gemini,devinschumacher.com,0,absent
+best web scraping tools,dev,google,gemini,guideflow.com,0,absent
+best web scraping tools,dev,google,gemini,ipfly.net,0,absent
+best web scraping tools,dev,google,gemini,quora.com,0,absent
+best web scraping tools,dev,google,gemini,retailgators.com,0,invalid
+best web scraping tools,dev,google,gemini,thetoolnerd.com,0,absent
+best web scraping tools,dev,google,gemini,thunderbit.com,0,valid
+best web scraping tools,dev,google,gemini,zyte.com,0,valid
+best webinar software,b2b,google,gemini,ecomsutra.com,0,absent
+best webinar software,b2b,google,gemini,g2.com,0,valid
+best webinar software,b2b,google,gemini,livestorm.co,0,valid
+best webinar software,b2b,google,gemini,medium.com,0,absent
+best webinar software,b2b,google,gemini,reddit.com,0,absent
+best webinar software,b2b,google,gemini,ventureharbour.com,1,valid
+best webinar software,b2b,google,gemini,whova.com,0,absent
+best webinar software,b2b,google,gemini,youtube.com,0,absent
+best webinar software,b2b,google,gemini,zapier.com,1,valid
+best website builder,b2b,google,gemini,cliowebsites.com,0,unreachable
+best website builder,b2b,google,gemini,experte.com,1,absent
+best website builder,b2b,google,gemini,launchthedamnthing.com,1,absent
+best website builder,b2b,google,gemini,pcmag.com,1,absent
+best website builder,b2b,google,gemini,reddit.com,0,absent
+best website builder,b2b,google,gemini,squarespace.com,0,valid
+best website builder,b2b,google,gemini,top10-websitehosting.co.uk,0,unreachable
+best website builder,b2b,google,gemini,youtube.com,0,absent
+best website builder,b2b,google,gemini,zapier.com,0,valid
+best website monitoring service,svc,google,gemini,betterstack.com,0,invalid
+best website monitoring service,svc,google,gemini,ebool.com,0,absent
+best website monitoring service,svc,google,gemini,g2.com,0,valid
+best website monitoring service,svc,google,gemini,mageplaza.com,0,absent
+best website monitoring service,svc,google,gemini,monitero.io,0,valid
+best website monitoring service,svc,google,gemini,nexiowatch.com,0,absent
+best website monitoring service,svc,google,gemini,softwareworld.co,0,valid
+best website monitoring service,svc,google,gemini,techimply.com,0,blocked
+best website monitoring service,svc,google,gemini,toolcompared.com,0,valid
+best website monitoring service,svc,google,gemini,vocso.com,0,valid
+best wireless earbuds,con,google,gemini,amazon.com,0,absent
+best wireless earbuds,con,google,gemini,bestbuy.com,0,unreachable
+best wireless earbuds,con,google,gemini,recordingnow.com,1,absent
+best wireless earbuds,con,google,gemini,reddit.com,0,absent
+best wireless earbuds,con,google,gemini,rtings.com,0,absent
+best wireless earbuds,con,google,gemini,soundguys.com,1,absent
+best wireless earbuds,con,google,gemini,whathifi.com,1,absent
+best wireless earbuds,con,google,gemini,wired.com,0,absent
+best wireless earbuds,con,google,gemini,youtube.com,1,absent

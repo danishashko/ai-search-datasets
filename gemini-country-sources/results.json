@@ -1,0 +1,2377 @@
+{
+ "usable": {
+  "US_r1": 140,
+  "US_r2": 140,
+  "GB_r1": 140,
+  "GB_r2": 140,
+  "DE_r1": 140,
+  "DE_r2": 140,
+  "IL_r1": 140,
+  "IL_r2": 140
+ },
+ "sample": 140,
+ "m1_domains": {
+  "US-GB": {
+   "n": 137,
+   "within": 19.8,
+   "between": 11.5,
+   "gap": 8.4,
+   "ci": [
+    5.6,
+    11.3
+   ],
+   "p": 9.934213291136098e-07
+  },
+  "US-DE": {
+   "n": 136,
+   "within": 19.5,
+   "between": 10.5,
+   "gap": 9.0,
+   "ci": [
+    5.9,
+    12.2
+   ],
+   "p": 2.1367268669999635e-06
+  },
+  "US-IL": {
+   "n": 139,
+   "within": 20.5,
+   "between": 13.8,
+   "gap": 6.6,
+   "ci": [
+    4.0,
+    9.5
+   ],
+   "p": 3.3433459693575276e-05
+  },
+  "GB-DE": {
+   "n": 136,
+   "within": 19.6,
+   "between": 10.0,
+   "gap": 9.6,
+   "ci": [
+    6.2,
+    13.2
+   ],
+   "p": 3.437832028374487e-06
+  },
+  "GB-IL": {
+   "n": 139,
+   "within": 21.5,
+   "between": 12.6,
+   "gap": 8.9,
+   "ci": [
+    5.9,
+    12.2
+   ],
+   "p": 1.7007401465385916e-06
+  },
+  "DE-IL": {
+   "n": 139,
+   "within": 20.6,
+   "between": 12.3,
+   "gap": 8.3,
+   "ci": [
+    5.5,
+    11.2
+   ],
+   "p": 2.5654752654366495e-07
+  },
+  "pooled": {
+   "n": 140,
+   "within": 20.2,
+   "between": 11.6,
+   "gap": 8.6,
+   "ci": [
+    6.6,
+    10.7
+   ],
+   "p": 1.7504025562369444e-12,
+   "relative_gap_pct": 42.5
+  },
+  "pairs_with_US": {
+   "gap": 8.2,
+   "ci": [
+    6.0,
+    10.5
+   ]
+  },
+  "pairs_without_US": {
+   "gap": 9.1,
+   "ci": [
+    6.7,
+    11.6
+   ]
+  }
+ },
+ "m1_within_by_country": {
+  "US": 19.5,
+  "GB": 20.1,
+  "DE": 18.6,
+  "IL": 22.6
+ },
+ "m2_brands": {
+  "US-GB": {
+   "n": 140,
+   "within": 47.3,
+   "between": 40.2,
+   "gap": 7.1,
+   "ci": [
+    4.7,
+    9.6
+   ],
+   "p": 5.108508948826228e-06
+  },
+  "US-DE": {
+   "n": 140,
+   "within": 46.8,
+   "between": 38.7,
+   "gap": 8.1,
+   "ci": [
+    5.5,
+    10.9
+   ],
+   "p": 1.5370973611089711e-06
+  },
+  "US-IL": {
+   "n": 140,
+   "within": 48.5,
+   "between": 46.3,
+   "gap": 2.2,
+   "ci": [
+    0.6,
+    3.8
+   ],
+   "p": 0.043984520744946166
+  },
+  "GB-DE": {
+   "n": 138,
+   "within": 41.8,
+   "between": 35.4,
+   "gap": 6.4,
+   "ci": [
+    3.7,
+    9.3
+   ],
+   "p": 0.0005050836705304918
+  },
+  "GB-IL": {
+   "n": 140,
+   "within": 43.1,
+   "between": 39.7,
+   "gap": 3.4,
+   "ci": [
+    1.4,
+    5.4
+   ],
+   "p": 0.02832088186252698
+  },
+  "DE-IL": {
+   "n": 140,
+   "within": 42.5,
+   "between": 38.2,
+   "gap": 4.4,
+   "ci": [
+    2.1,
+    6.7
+   ],
+   "p": 0.006416729276558024
+  },
+  "pooled": {
+   "n": 140,
+   "within": 45.0,
+   "between": 39.7,
+   "gap": 5.3,
+   "ci": [
+    3.7,
+    7.0
+   ],
+   "p": 5.656834858152602e-07,
+   "relative_gap_pct": 11.8
+  },
+  "pairs_with_US": {
+   "gap": 5.8,
+   "ci": [
+    4.0,
+    7.6
+   ]
+  },
+  "pairs_without_US": {
+   "gap": 4.8,
+   "ci": [
+    2.9,
+    6.8
+   ]
+  }
+ },
+ "m2_within_by_country": {
+  "US": 52.4,
+  "GB": 42.0,
+  "DE": 41.0,
+  "IL": 44.5
+ },
+ "m2_brand_names": {
+  "US-GB": {
+   "n": 140,
+   "within": 41.3,
+   "between": 35.1,
+   "gap": 6.2,
+   "ci": [
+    3.9,
+    8.6
+   ],
+   "p": 3.26877517233473e-05
+  },
+  "US-DE": {
+   "n": 140,
+   "within": 41.5,
+   "between": 33.3,
+   "gap": 8.2,
+   "ci": [
+    5.6,
+    10.9
+   ],
+   "p": 9.703523719450895e-07
+  },
+  "US-IL": {
+   "n": 140,
+   "within": 43.2,
+   "between": 41.2,
+   "gap": 2.0,
+   "ci": [
+    0.5,
+    3.6
+   ],
+   "p": 0.09151014124891933
+  },
+  "GB-DE": {
+   "n": 138,
+   "within": 36.1,
+   "between": 30.7,
+   "gap": 5.5,
+   "ci": [
+    3.0,
+    8.0
+   ],
+   "p": 0.001676548184130712
+  },
+  "GB-IL": {
+   "n": 140,
+   "within": 37.7,
+   "between": 34.3,
+   "gap": 3.4,
+   "ci": [
+    1.5,
+    5.5
+   ],
+   "p": 0.027700735996612477
+  },
+  "DE-IL": {
+   "n": 140,
+   "within": 37.7,
+   "between": 33.8,
+   "gap": 3.9,
+   "ci": [
+    1.7,
+    6.1
+   ],
+   "p": 0.012463881439130907
+  },
+  "pooled": {
+   "n": 140,
+   "within": 39.6,
+   "between": 34.7,
+   "gap": 4.9,
+   "ci": [
+    3.3,
+    6.6
+   ],
+   "p": 7.973426158281036e-07,
+   "relative_gap_pct": 12.4
+  },
+  "pairs_with_US": {
+   "gap": 5.5,
+   "ci": [
+    3.8,
+    7.2
+   ]
+  },
+  "pairs_without_US": {
+   "gap": 4.3,
+   "ci": [
+    2.5,
+    6.2
+   ]
+  }
+ },
+ "m3_local": {
+  "US": {
+   "answers": 280,
+   "entries": 728,
+   "GB": {
+    "entry_share": 0.0,
+    "answers_with": 0.0,
+    "n_entries": 0
+   },
+   "DE": {
+    "entry_share": 0.0,
+    "answers_with": 0.0,
+    "n_entries": 0
+   },
+   "IL": {
+    "entry_share": 0.0,
+    "answers_with": 0.0,
+    "n_entries": 0
+   }
+  },
+  "GB": {
+   "answers": 280,
+   "entries": 810,
+   "GB": {
+    "entry_share": 9.6,
+    "answers_with": 16.1,
+    "n_entries": 78
+   },
+   "DE": {
+    "entry_share": 0.0,
+    "answers_with": 0.0,
+    "n_entries": 0
+   },
+   "IL": {
+    "entry_share": 0.0,
+    "answers_with": 0.0,
+    "n_entries": 0
+   }
+  },
+  "DE": {
+   "answers": 280,
+   "entries": 732,
+   "GB": {
+    "entry_share": 0.5,
+    "answers_with": 1.4,
+    "n_entries": 4
+   },
+   "DE": {
+    "entry_share": 6.3,
+    "answers_with": 11.4,
+    "n_entries": 46
+   },
+   "IL": {
+    "entry_share": 0.0,
+    "answers_with": 0.0,
+    "n_entries": 0
+   }
+  },
+  "IL": {
+   "answers": 280,
+   "entries": 851,
+   "GB": {
+    "entry_share": 0.9,
+    "answers_with": 2.9,
+    "n_entries": 8
+   },
+   "DE": {
+    "entry_share": 0.0,
+    "answers_with": 0.0,
+    "n_entries": 0
+   },
+   "IL": {
+    "entry_share": 0.6,
+    "answers_with": 1.8,
+    "n_entries": 5
+   }
+  }
+ },
+ "m4_signals": {
+  "US": {
+   "answers": 280,
+   "currency": {
+    "USD": 67.1,
+    "GBP": 0.0,
+    "EUR": 2.1,
+    "ILS": 0.0
+   },
+   "country_named": {
+    "US": 11.4,
+    "GB": 0.7,
+    "DE": 0.0,
+    "IL": 0.0
+   },
+   "language": {
+    "en": 100.0
+   },
+   "mean_words": 427,
+   "mean_domains": 2.6,
+   "no_domains": 75
+  },
+  "GB": {
+   "answers": 280,
+   "currency": {
+    "USD": 42.9,
+    "GBP": 19.3,
+    "EUR": 1.4,
+    "ILS": 0.0
+   },
+   "country_named": {
+    "US": 10.7,
+    "GB": 26.4,
+    "DE": 0.0,
+    "IL": 0.0
+   },
+   "language": {
+    "en": 100.0
+   },
+   "mean_words": 386,
+   "mean_domains": 2.89,
+   "no_domains": 78
+  },
+  "DE": {
+   "answers": 280,
+   "currency": {
+    "USD": 49.3,
+    "GBP": 0.0,
+    "EUR": 13.2,
+    "ILS": 0.4
+   },
+   "country_named": {
+    "US": 15.4,
+    "GB": 6.4,
+    "DE": 20.4,
+    "IL": 0.0
+   },
+   "language": {
+    "en": 95.4,
+    "de": 4.6
+   },
+   "mean_words": 364,
+   "mean_domains": 2.61,
+   "no_domains": 102
+  },
+  "IL": {
+   "answers": 280,
+   "currency": {
+    "USD": 63.2,
+    "GBP": 0.4,
+    "EUR": 2.1,
+    "ILS": 1.1
+   },
+   "country_named": {
+    "US": 10.7,
+    "GB": 2.1,
+    "DE": 0.0,
+    "IL": 8.2
+   },
+   "language": {
+    "en": 98.2,
+    "he": 1.8
+   },
+   "mean_words": 393,
+   "mean_domains": 3.04,
+   "no_domains": 60
+  }
+ },
+ "m5_segments": {
+  "b2b": {
+   "prompts": 53,
+   "domains": {
+    "n": 53,
+    "within": 17.6,
+    "between": 10.1,
+    "gap": 7.5,
+    "ci": [
+     4.5,
+     10.6
+    ],
+    "p": 2.4641315792041314e-05,
+    "relative_gap_pct": 42.6
+   },
+   "brands": {
+    "n": 53,
+    "within": 47.5,
+    "between": 45.1,
+    "gap": 2.5,
+    "ci": [
+     0.5,
+     4.6
+    ],
+    "p": 0.06887434546020395,
+    "relative_gap_pct": 5.2
+   },
+   "domains_pairs": {
+    "US-GB": 4.3,
+    "US-DE": 9.7,
+    "US-IL": 6.1,
+    "GB-DE": 8.2,
+    "GB-IL": 7.7,
+    "DE-IL": 9.4
+   },
+   "brands_pairs": {
+    "US-GB": 2.8,
+    "US-DE": 3.9,
+    "US-IL": 0.8,
+    "GB-DE": 3.0,
+    "GB-IL": 0.9,
+    "DE-IL": 3.3
+   },
+   "local": {
+    "US": {
+     "GB": 0.0,
+     "DE": 0.0,
+     "IL": 0.0
+    },
+    "GB": {
+     "GB": 3.4,
+     "DE": 0.0,
+     "IL": 0.0
+    },
+    "DE": {
+     "GB": 0.0,
+     "DE": 3.2,
+     "IL": 0.0
+    },
+    "IL": {
+     "GB": 0.3,
+     "DE": 0.0,
+     "IL": 0.3
+    }
+   }
+  },
+  "con": {
+   "prompts": 35,
+   "domains": {
+    "n": 35,
+    "within": 22.8,
+    "between": 11.5,
+    "gap": 11.3,
+    "ci": [
+     7.3,
+     16.0
+    ],
+    "p": 2.926716474265961e-06,
+    "relative_gap_pct": 49.7
+   },
+   "brands": {
+    "n": 35,
+    "within": 41.8,
+    "between": 32.9,
+    "gap": 8.9,
+    "ci": [
+     5.0,
+     13.1
+    ],
+    "p": 0.0001108719603089189,
+    "relative_gap_pct": 21.3
+   },
+   "domains_pairs": {
+    "US-GB": 13.9,
+    "US-DE": 5.6,
+    "US-IL": 8.6,
+    "GB-DE": 12.8,
+    "GB-IL": 14.3,
+    "DE-IL": 9.6
+   },
+   "brands_pairs": {
+    "US-GB": 12.9,
+    "US-DE": 11.0,
+    "US-IL": 5.0,
+    "GB-DE": 9.9,
+    "GB-IL": 6.2,
+    "DE-IL": 7.4
+   },
+   "local": {
+    "US": {
+     "GB": 0.0,
+     "DE": 0.0,
+     "IL": 0.0
+    },
+    "GB": {
+     "GB": 18.3,
+     "DE": 0.0,
+     "IL": 0.0
+    },
+    "DE": {
+     "GB": 1.1,
+     "DE": 13.2,
+     "IL": 0.0
+    },
+    "IL": {
+     "GB": 2.0,
+     "DE": 0.0,
+     "IL": 1.5
+    }
+   }
+  },
+  "dev": {
+   "prompts": 26,
+   "domains": {
+    "n": 26,
+    "within": 23.8,
+    "between": 17.4,
+    "gap": 6.4,
+    "ci": [
+     2.2,
+     10.5
+    ],
+    "p": 0.020130054490938434,
+    "relative_gap_pct": 26.8
+   },
+   "brands": {
+    "n": 26,
+    "within": 49.1,
+    "between": 46.0,
+    "gap": 3.1,
+    "ci": [
+     -0.6,
+     7.1
+    ],
+    "p": 0.4848993334896976,
+    "relative_gap_pct": 6.2
+   },
+   "domains_pairs": {
+    "US-GB": 8.0,
+    "US-DE": 7.9,
+    "US-IL": 7.3,
+    "GB-DE": 4.7,
+    "GB-IL": 5.3,
+    "DE-IL": 4.9
+   },
+   "brands_pairs": {
+    "US-GB": 1.2,
+    "US-DE": 10.7,
+    "US-IL": 0.6,
+    "GB-DE": 4.3,
+    "GB-IL": -1.3,
+    "DE-IL": 2.8
+   },
+   "local": {
+    "US": {
+     "GB": 0.0,
+     "DE": 0.0,
+     "IL": 0.0
+    },
+    "GB": {
+     "GB": 0.6,
+     "DE": 0.0,
+     "IL": 0.0
+    },
+    "DE": {
+     "GB": 0.6,
+     "DE": 2.3,
+     "IL": 0.0
+    },
+    "IL": {
+     "GB": 0.6,
+     "DE": 0.0,
+     "IL": 0.0
+    }
+   }
+  },
+  "svc": {
+   "prompts": 26,
+   "domains": {
+    "n": 26,
+    "within": 18.5,
+    "between": 9.1,
+    "gap": 9.3,
+    "ci": [
+     4.2,
+     14.8
+    ],
+    "p": 0.0038219768150666296,
+    "relative_gap_pct": 50.6
+   },
+   "brands": {
+    "n": 26,
+    "within": 39.9,
+    "between": 31.4,
+    "gap": 8.5,
+    "ci": [
+     5.0,
+     12.3
+    ],
+    "p": 0.0009182818799141572,
+    "relative_gap_pct": 21.2
+   },
+   "domains_pairs": {
+    "US-GB": 9.5,
+    "US-DE": 13.1,
+    "US-IL": 4.3,
+    "GB-DE": 12.9,
+    "GB-IL": 8.1,
+    "DE-IL": 7.9
+   },
+   "brands_pairs": {
+    "US-GB": 13.9,
+    "US-DE": 10.0,
+    "US-IL": 2.6,
+    "GB-DE": 10.8,
+    "GB-IL": 9.4,
+    "DE-IL": 4.0
+   },
+   "local": {
+    "US": {
+     "GB": 0.0,
+     "DE": 0.0,
+     "IL": 0.0
+    },
+    "GB": {
+     "GB": 18.5,
+     "DE": 0.0,
+     "IL": 0.0
+    },
+    "DE": {
+     "GB": 0.8,
+     "DE": 7.6,
+     "IL": 0.0
+    },
+    "IL": {
+     "GB": 1.3,
+     "DE": 0.0,
+     "IL": 0.6
+    }
+   }
+  }
+ },
+ "m6_stable_exclusives_domains": {
+  "US_not_GB": {
+   "prompts": 140,
+   "total": 74,
+   "per_prompt": 0.53,
+   "top": [
+    [
+     "forbes.com",
+     3
+    ],
+    [
+     "gartner.com",
+     3
+    ],
+    [
+     "zapier.com",
+     2
+    ],
+    [
+     "g2.com",
+     2
+    ],
+    [
+     "youtube.com",
+     2
+    ],
+    [
+     "pcmag.com",
+     2
+    ],
+    [
+     "doss.com",
+     1
+    ],
+    [
+     "erpresearch.com",
+     1
+    ],
+    [
+     "epsilon3.io",
+     1
+    ],
+    [
+     "domo.com",
+     1
+    ],
+    [
+     "make.com",
+     1
+    ],
+    [
+     "marketermilk.com",
+     1
+    ]
+   ]
+  },
+  "US_not_DE": {
+   "prompts": 140,
+   "total": 67,
+   "per_prompt": 0.48,
+   "top": [
+    [
+     "reddit.com",
+     3
+    ],
+    [
+     "domo.com",
+     2
+    ],
+    [
+     "zapier.com",
+     2
+    ],
+    [
+     "gartner.com",
+     2
+    ],
+    [
+     "g2.com",
+     2
+    ],
+    [
+     "youtube.com",
+     2
+    ],
+    [
+     "pcmag.com",
+     2
+    ],
+    [
+     "forbes.com",
+     1
+    ],
+    [
+     "erpresearch.com",
+     1
+    ],
+    [
+     "epsilon3.io",
+     1
+    ],
+    [
+     "doss.com",
+     1
+    ],
+    [
+     "marketermilk.com",
+     1
+    ]
+   ]
+  },
+  "US_not_IL": {
+   "prompts": 140,
+   "total": 57,
+   "per_prompt": 0.41,
+   "top": [
+    [
+     "gartner.com",
+     3
+    ],
+    [
+     "reddit.com",
+     2
+    ],
+    [
+     "g2.com",
+     2
+    ],
+    [
+     "passwordmanager.com",
+     2
+    ],
+    [
+     "doss.com",
+     1
+    ],
+    [
+     "erpresearch.com",
+     1
+    ],
+    [
+     "epsilon3.io",
+     1
+    ],
+    [
+     "domo.com",
+     1
+    ],
+    [
+     "thefrontkit.com",
+     1
+    ],
+    [
+     "zapier.com",
+     1
+    ],
+    [
+     "marketermilk.com",
+     1
+    ],
+    [
+     "vibe.us",
+     1
+    ]
+   ]
+  },
+  "GB_not_US": {
+   "prompts": 140,
+   "total": 69,
+   "per_prompt": 0.49,
+   "top": [
+    [
+     "theguardian.com",
+     3
+    ],
+    [
+     "pcmag.com",
+     2
+    ],
+    [
+     "techradar.com",
+     2
+    ],
+    [
+     "gartner.com",
+     2
+    ],
+    [
+     "flozic.ai",
+     2
+    ],
+    [
+     "emailvendorselection.com",
+     1
+    ],
+    [
+     "reddit.com",
+     1
+    ],
+    [
+     "intercom.com",
+     1
+    ],
+    [
+     "getomnichannel.com",
+     1
+    ],
+    [
+     "paycheck.co.uk",
+     1
+    ],
+    [
+     "topsourceworldwide.com",
+     1
+    ],
+    [
+     "telleroo.com",
+     1
+    ]
+   ]
+  },
+  "GB_not_DE": {
+   "prompts": 140,
+   "total": 72,
+   "per_prompt": 0.51,
+   "top": [
+    [
+     "pcmag.com",
+     3
+    ],
+    [
+     "flozic.ai",
+     3
+    ],
+    [
+     "theguardian.com",
+     3
+    ],
+    [
+     "reddit.com",
+     2
+    ],
+    [
+     "zapier.com",
+     2
+    ],
+    [
+     "techradar.com",
+     2
+    ],
+    [
+     "teamwork.com",
+     1
+    ],
+    [
+     "intercom.com",
+     1
+    ],
+    [
+     "xurrent.com",
+     1
+    ],
+    [
+     "paycheck.co.uk",
+     1
+    ],
+    [
+     "topsourceworldwide.com",
+     1
+    ],
+    [
+     "telleroo.com",
+     1
+    ]
+   ]
+  },
+  "GB_not_IL": {
+   "prompts": 140,
+   "total": 61,
+   "per_prompt": 0.44,
+   "top": [
+    [
+     "reddit.com",
+     3
+    ],
+    [
+     "techradar.com",
+     3
+    ],
+    [
+     "theguardian.com",
+     3
+    ],
+    [
+     "zapier.com",
+     2
+    ],
+    [
+     "flozic.ai",
+     2
+    ],
+    [
+     "emailvendorselection.com",
+     1
+    ],
+    [
+     "teamwork.com",
+     1
+    ],
+    [
+     "paycheck.co.uk",
+     1
+    ],
+    [
+     "topsourceworldwide.com",
+     1
+    ],
+    [
+     "erpcrmfinanceintel.com",
+     1
+    ],
+    [
+     "fin.ai",
+     1
+    ],
+    [
+     "userflow.com",
+     1
+    ]
+   ]
+  },
+  "DE_not_US": {
+   "prompts": 140,
+   "total": 73,
+   "per_prompt": 0.52,
+   "top": [
+    [
+     "forbes.com",
+     3
+    ],
+    [
+     "youtube.com",
+     3
+    ],
+    [
+     "stark.marketing",
+     2
+    ],
+    [
+     "mobilexpense.com",
+     2
+    ],
+    [
+     "reddit.com",
+     2
+    ],
+    [
+     "norman.finance",
+     2
+    ],
+    [
+     "primetechinsights.com",
+     2
+    ],
+    [
+     "emailvendorselection.com",
+     1
+    ],
+    [
+     "mailtrap.io",
+     1
+    ],
+    [
+     "ventureharbour.com",
+     1
+    ],
+    [
+     "sequenzy.com",
+     1
+    ],
+    [
+     "lime-technologies.com",
+     1
+    ]
+   ]
+  },
+  "DE_not_GB": {
+   "prompts": 140,
+   "total": 75,
+   "per_prompt": 0.54,
+   "top": [
+    [
+     "forbes.com",
+     3
+    ],
+    [
+     "youtube.com",
+     3
+    ],
+    [
+     "stark.marketing",
+     2
+    ],
+    [
+     "mobilexpense.com",
+     2
+    ],
+    [
+     "norman.finance",
+     2
+    ],
+    [
+     "reddit.com",
+     2
+    ],
+    [
+     "ventureharbour.com",
+     1
+    ],
+    [
+     "lime-technologies.com",
+     1
+    ],
+    [
+     "zeerocap.com",
+     1
+    ],
+    [
+     "seranking.com",
+     1
+    ],
+    [
+     "get-ryze.ai",
+     1
+    ],
+    [
+     "11x.ai",
+     1
+    ]
+   ]
+  },
+  "DE_not_IL": {
+   "prompts": 140,
+   "total": 63,
+   "per_prompt": 0.45,
+   "top": [
+    [
+     "stark.marketing",
+     2
+    ],
+    [
+     "mobilexpense.com",
+     2
+    ],
+    [
+     "reddit.com",
+     2
+    ],
+    [
+     "norman.finance",
+     2
+    ],
+    [
+     "forbes.com",
+     2
+    ],
+    [
+     "youtube.com",
+     2
+    ],
+    [
+     "emailvendorselection.com",
+     1
+    ],
+    [
+     "mailtrap.io",
+     1
+    ],
+    [
+     "ventureharbour.com",
+     1
+    ],
+    [
+     "lime-technologies.com",
+     1
+    ],
+    [
+     "thefrontkit.com",
+     1
+    ],
+    [
+     "zeerocap.com",
+     1
+    ]
+   ]
+  },
+  "IL_not_US": {
+   "prompts": 140,
+   "total": 71,
+   "per_prompt": 0.51,
+   "top": [
+    [
+     "zapier.com",
+     4
+    ],
+    [
+     "guideflow.com",
+     2
+    ],
+    [
+     "fomr.io",
+     2
+    ],
+    [
+     "technovapartners.com",
+     2
+    ],
+    [
+     "wellness360.co",
+     1
+    ],
+    [
+     "naturallinks.net",
+     1
+    ],
+    [
+     "surfer.ai",
+     1
+    ],
+    [
+     "yotpo.com",
+     1
+    ],
+    [
+     "forbes.com",
+     1
+    ],
+    [
+     "getgangly.com",
+     1
+    ],
+    [
+     "heygen.com",
+     1
+    ],
+    [
+     "intentsignal.ai",
+     1
+    ]
+   ]
+  },
+  "IL_not_GB": {
+   "prompts": 140,
+   "total": 82,
+   "per_prompt": 0.59,
+   "top": [
+    [
+     "zapier.com",
+     3
+    ],
+    [
+     "gartner.com",
+     2
+    ],
+    [
+     "forbes.com",
+     1
+    ],
+    [
+     "wellness360.co",
+     1
+    ],
+    [
+     "mercury.com",
+     1
+    ],
+    [
+     "erp-pilot.com",
+     1
+    ],
+    [
+     "naturallinks.net",
+     1
+    ],
+    [
+     "surfer.ai",
+     1
+    ],
+    [
+     "yotpo.com",
+     1
+    ],
+    [
+     "heygen.com",
+     1
+    ],
+    [
+     "intentsignal.ai",
+     1
+    ],
+    [
+     "salesmotion.io",
+     1
+    ]
+   ]
+  },
+  "IL_not_DE": {
+   "prompts": 140,
+   "total": 79,
+   "per_prompt": 0.56,
+   "top": [
+    [
+     "zapier.com",
+     6
+    ],
+    [
+     "forbes.com",
+     2
+    ],
+    [
+     "guideflow.com",
+     2
+    ],
+    [
+     "flozic.ai",
+     2
+    ],
+    [
+     "technovapartners.com",
+     2
+    ],
+    [
+     "xurrent.com",
+     1
+    ],
+    [
+     "wellness360.co",
+     1
+    ],
+    [
+     "mercury.com",
+     1
+    ],
+    [
+     "erp-pilot.com",
+     1
+    ],
+    [
+     "naturallinks.net",
+     1
+    ],
+    [
+     "munzaisolutions.com",
+     1
+    ],
+    [
+     "getgangly.com",
+     1
+    ]
+   ]
+  }
+ },
+ "m6_stable_exclusives_brands": {
+  "US_not_GB": {
+   "prompts": 140,
+   "total": 144,
+   "per_prompt": 1.03,
+   "top": [
+    [
+     "proton",
+     2
+    ],
+    [
+     "smartsites",
+     2
+    ],
+    [
+     "chase",
+     2
+    ],
+    [
+     "identityforce",
+     2
+    ],
+    [
+     "freshsales",
+     1
+    ],
+    [
+     "wave",
+     1
+    ],
+    [
+     "hourly",
+     1
+    ],
+    [
+     "u.s",
+     1
+    ],
+    [
+     "patriot",
+     1
+    ],
+    [
+     "onpay",
+     1
+    ],
+    [
+     "jazzhr",
+     1
+    ],
+    [
+     "rippling",
+     1
+    ]
+   ]
+  },
+  "US_not_DE": {
+   "prompts": 140,
+   "total": 163,
+   "per_prompt": 1.16,
+   "top": [
+    [
+     "square",
+     2
+    ],
+    [
+     "smartsites",
+     2
+    ],
+    [
+     "identityforce",
+     2
+    ],
+    [
+     "freshsales",
+     1
+    ],
+    [
+     "attio",
+     1
+    ],
+    [
+     "u.s",
+     1
+    ],
+    [
+     "patriot",
+     1
+    ],
+    [
+     "homebase",
+     1
+    ],
+    [
+     "quickbooks",
+     1
+    ],
+    [
+     "hourly",
+     1
+    ],
+    [
+     "infor",
+     1
+    ],
+    [
+     "omnisend",
+     1
+    ]
+   ]
+  },
+  "US_not_IL": {
+   "prompts": 140,
+   "total": 86,
+   "per_prompt": 0.61,
+   "top": [
+    [
+     "riverside",
+     2
+    ],
+    [
+     "smartsites",
+     2
+    ],
+    [
+     "freshsales",
+     1
+    ],
+    [
+     "square",
+     1
+    ],
+    [
+     "u.s",
+     1
+    ],
+    [
+     "hourly",
+     1
+    ],
+    [
+     "onpay",
+     1
+    ],
+    [
+     "jazzhr",
+     1
+    ],
+    [
+     "mailchimp",
+     1
+    ],
+    [
+     "starting",
+     1
+    ],
+    [
+     "qualified",
+     1
+    ],
+    [
+     "acuity",
+     1
+    ]
+   ]
+  },
+  "GB_not_US": {
+   "prompts": 140,
+   "total": 126,
+   "per_prompt": 0.9,
+   "top": [
+    [
+     "sage",
+     5
+    ],
+    [
+     "freeagent",
+     3
+    ],
+    [
+     "xero",
+     3
+    ],
+    [
+     "brightpay",
+     2
+    ],
+    [
+     "monzo",
+     2
+    ],
+    [
+     "impression",
+     2
+    ],
+    [
+     "registered",
+     2
+    ],
+    [
+     "monday",
+     1
+    ],
+    [
+     "teamwork.com",
+     1
+    ],
+    [
+     "liveagent",
+     1
+    ],
+    [
+     "making",
+     1
+    ],
+    [
+     "fountain",
+     1
+    ]
+   ]
+  },
+  "GB_not_DE": {
+   "prompts": 140,
+   "total": 153,
+   "per_prompt": 1.09,
+   "top": [
+    [
+     "sage",
+     4
+    ],
+    [
+     "freeagent",
+     3
+    ],
+    [
+     "xero",
+     3
+    ],
+    [
+     "quickbooks",
+     2
+    ],
+    [
+     "brightpay",
+     2
+    ],
+    [
+     "tower",
+     2
+    ],
+    [
+     "monzo",
+     2
+    ],
+    [
+     "impression",
+     2
+    ],
+    [
+     "registered",
+     2
+    ],
+    [
+     "monday",
+     1
+    ],
+    [
+     "hubspot",
+     1
+    ],
+    [
+     "making",
+     1
+    ]
+   ]
+  },
+  "GB_not_IL": {
+   "prompts": 140,
+   "total": 113,
+   "per_prompt": 0.81,
+   "top": [
+    [
+     "freeagent",
+     3
+    ],
+    [
+     "xero",
+     3
+    ],
+    [
+     "sage",
+     3
+    ],
+    [
+     "brightpay",
+     2
+    ],
+    [
+     "monzo",
+     2
+    ],
+    [
+     "impression",
+     2
+    ],
+    [
+     "registered",
+     2
+    ],
+    [
+     "monday",
+     1
+    ],
+    [
+     "teamwork.com",
+     1
+    ],
+    [
+     "making",
+     1
+    ],
+    [
+     "fountain",
+     1
+    ],
+    [
+     "smartrecruiters",
+     1
+    ]
+   ]
+  },
+  "DE_not_US": {
+   "prompts": 140,
+   "total": 111,
+   "per_prompt": 0.79,
+   "top": [
+    [
+     "microsoft",
+     2
+    ],
+    [
+     "lexware",
+     2
+    ],
+    [
+     "complex",
+     1
+    ],
+    [
+     "sevdesk",
+     1
+    ],
+    [
+     "frase",
+     1
+    ],
+    [
+     "nightwatch",
+     1
+    ],
+    [
+     "sistrix",
+     1
+    ],
+    [
+     "alsoasked",
+     1
+    ],
+    [
+     "monday",
+     1
+    ],
+    [
+     "amplemarket",
+     1
+    ],
+    [
+     "hume",
+     1
+    ],
+    [
+     "simplybook.me",
+     1
+    ]
+   ]
+  },
+  "DE_not_GB": {
+   "prompts": 140,
+   "total": 106,
+   "per_prompt": 0.76,
+   "top": [
+    [
+     "lexware",
+     2
+    ],
+    [
+     "complex",
+     1
+    ],
+    [
+     "mailchimp",
+     1
+    ],
+    [
+     "wave",
+     1
+    ],
+    [
+     "sevdesk",
+     1
+    ],
+    [
+     "jazzhr",
+     1
+    ],
+    [
+     "frase",
+     1
+    ],
+    [
+     "nightwatch",
+     1
+    ],
+    [
+     "sistrix",
+     1
+    ],
+    [
+     "alsoasked",
+     1
+    ],
+    [
+     "lowfruits",
+     1
+    ],
+    [
+     "monday",
+     1
+    ]
+   ]
+  },
+  "DE_not_IL": {
+   "prompts": 140,
+   "total": 108,
+   "per_prompt": 0.77,
+   "top": [
+    [
+     "lexware",
+     2
+    ],
+    [
+     "complex",
+     1
+    ],
+    [
+     "microsoft",
+     1
+    ],
+    [
+     "mailchimp",
+     1
+    ],
+    [
+     "sevdesk",
+     1
+    ],
+    [
+     "jazzhr",
+     1
+    ],
+    [
+     "nightwatch",
+     1
+    ],
+    [
+     "sistrix",
+     1
+    ],
+    [
+     "inbox",
+     1
+    ],
+    [
+     "spintax",
+     1
+    ],
+    [
+     "qualified",
+     1
+    ],
+    [
+     "amplemarket",
+     1
+    ]
+   ]
+  },
+  "IL_not_US": {
+   "prompts": 140,
+   "total": 66,
+   "per_prompt": 0.47,
+   "top": [
+    [
+     "nordpass",
+     2
+    ],
+    [
+     "priority",
+     1
+    ],
+    [
+     "sage",
+     1
+    ],
+    [
+     "pagespeed",
+     1
+    ],
+    [
+     "mailshake",
+     1
+    ],
+    [
+     "lemlist",
+     1
+    ],
+    [
+     "salesforce",
+     1
+    ],
+    [
+     "apollo.io",
+     1
+    ],
+    [
+     "appointment",
+     1
+    ],
+    [
+     "riverside.fm",
+     1
+    ],
+    [
+     "browser-based",
+     1
+    ],
+    [
+     "youform",
+     1
+    ]
+   ]
+  },
+  "IL_not_GB": {
+   "prompts": 140,
+   "total": 101,
+   "per_prompt": 0.72,
+   "top": [
+    [
+     "rippling",
+     2
+    ],
+    [
+     "chase",
+     2
+    ],
+    [
+     "identityforce",
+     2
+    ],
+    [
+     "priority",
+     1
+    ],
+    [
+     "wave",
+     1
+    ],
+    [
+     "customer.io",
+     1
+    ],
+    [
+     "brightlocal",
+     1
+    ],
+    [
+     "pagespeed",
+     1
+    ],
+    [
+     "real",
+     1
+    ],
+    [
+     "boldtrail",
+     1
+    ],
+    [
+     "lemlist",
+     1
+    ],
+    [
+     "mailshake",
+     1
+    ]
+   ]
+  },
+  "IL_not_DE": {
+   "prompts": 140,
+   "total": 110,
+   "per_prompt": 0.79,
+   "top": [
+    [
+     "google",
+     2
+    ],
+    [
+     "identityforce",
+     2
+    ],
+    [
+     "hubspot",
+     1
+    ],
+    [
+     "priority",
+     1
+    ],
+    [
+     "sage",
+     1
+    ],
+    [
+     "customer.io",
+     1
+    ],
+    [
+     "yoast",
+     1
+    ],
+    [
+     "brightlocal",
+     1
+    ],
+    [
+     "pagespeed",
+     1
+    ],
+    [
+     "rank",
+     1
+    ],
+    [
+     "lemlist",
+     1
+    ],
+    [
+     "salesforce",
+     1
+    ]
+   ]
+  }
+ },
+ "exploratory": {
+  "top_domains": {
+   "US": [
+    [
+     "reddit.com",
+     32,
+     11.4
+    ],
+    [
+     "zapier.com",
+     27,
+     9.6
+    ],
+    [
+     "gartner.com",
+     18,
+     6.4
+    ],
+    [
+     "g2.com",
+     16,
+     5.7
+    ],
+    [
+     "pcmag.com",
+     14,
+     5.0
+    ],
+    [
+     "forbes.com",
+     12,
+     4.3
+    ],
+    [
+     "youtube.com",
+     10,
+     3.6
+    ],
+    [
+     "techradar.com",
+     9,
+     3.2
+    ],
+    [
+     "cnet.com",
+     9,
+     3.2
+    ],
+    [
+     "dev.to",
+     8,
+     2.9
+    ],
+    [
+     "nerdwallet.com",
+     8,
+     2.9
+    ],
+    [
+     "domo.com",
+     6,
+     2.1
+    ],
+    [
+     "flozic.ai",
+     6,
+     2.1
+    ],
+    [
+     "rockstardeveloperuniversity.com",
+     6,
+     2.1
+    ],
+    [
+     "passwordmanager.com",
+     5,
+     1.8
+    ]
+   ],
+   "GB": [
+    [
+     "reddit.com",
+     31,
+     11.1
+    ],
+    [
+     "zapier.com",
+     31,
+     11.1
+    ],
+    [
+     "pcmag.com",
+     21,
+     7.5
+    ],
+    [
+     "gartner.com",
+     17,
+     6.1
+    ],
+    [
+     "techradar.com",
+     16,
+     5.7
+    ],
+    [
+     "forbes.com",
+     12,
+     4.3
+    ],
+    [
+     "flozic.ai",
+     12,
+     4.3
+    ],
+    [
+     "youtube.com",
+     11,
+     3.9
+    ],
+    [
+     "g2.com",
+     9,
+     3.2
+    ],
+    [
+     "technovapartners.com",
+     6,
+     2.1
+    ],
+    [
+     "dev.to",
+     6,
+     2.1
+    ],
+    [
+     "theguardian.com",
+     6,
+     2.1
+    ],
+    [
+     "zite.com",
+     5,
+     1.8
+    ],
+    [
+     "emailvendorselection.com",
+     4,
+     1.4
+    ],
+    [
+     "rework.com",
+     4,
+     1.4
+    ]
+   ],
+   "DE": [
+    [
+     "reddit.com",
+     19,
+     6.8
+    ],
+    [
+     "youtube.com",
+     16,
+     5.7
+    ],
+    [
+     "forbes.com",
+     14,
+     5.0
+    ],
+    [
+     "zapier.com",
+     13,
+     4.6
+    ],
+    [
+     "gartner.com",
+     12,
+     4.3
+    ],
+    [
+     "pcmag.com",
+     8,
+     2.9
+    ],
+    [
+     "techradar.com",
+     7,
+     2.5
+    ],
+    [
+     "stark.marketing",
+     6,
+     2.1
+    ],
+    [
+     "rework.com",
+     6,
+     2.1
+    ],
+    [
+     "g2.com",
+     6,
+     2.1
+    ],
+    [
+     "flozic.ai",
+     6,
+     2.1
+    ],
+    [
+     "guideflow.com",
+     6,
+     2.1
+    ],
+    [
+     "medium.com",
+     6,
+     2.1
+    ],
+    [
+     "cnet.com",
+     6,
+     2.1
+    ],
+    [
+     "ventureharbour.com",
+     5,
+     1.8
+    ]
+   ],
+   "IL": [
+    [
+     "zapier.com",
+     29,
+     10.4
+    ],
+    [
+     "reddit.com",
+     24,
+     8.6
+    ],
+    [
+     "pcmag.com",
+     20,
+     7.1
+    ],
+    [
+     "forbes.com",
+     18,
+     6.4
+    ],
+    [
+     "youtube.com",
+     16,
+     5.7
+    ],
+    [
+     "gartner.com",
+     11,
+     3.9
+    ],
+    [
+     "flozic.ai",
+     10,
+     3.6
+    ],
+    [
+     "cnet.com",
+     10,
+     3.6
+    ],
+    [
+     "technovapartners.com",
+     9,
+     3.2
+    ],
+    [
+     "techradar.com",
+     8,
+     2.9
+    ],
+    [
+     "rework.com",
+     7,
+     2.5
+    ],
+    [
+     "nerdwallet.com",
+     7,
+     2.5
+    ],
+    [
+     "medium.com",
+     6,
+     2.1
+    ],
+    [
+     "g2.com",
+     6,
+     2.1
+    ],
+    [
+     "co.il",
+     5,
+     1.8
+    ]
+   ]
+  },
+  "us_week": {
+   "same_day_2dec": 40.0,
+   "same_day_new": 19.5,
+   "across_week": 19.0,
+   "mean_domains_2dec": 4.7
+  }
+ }
+}
