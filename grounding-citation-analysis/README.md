@@ -26,7 +26,7 @@ This is the March 2026 study that first exploited text fragments at scale, when 
 | `platform` | `grok`, `ai_mode`, `perplexity`, `gemini`, `copilot`, or `chatgpt` |
 | `query` | the query sent to the platform |
 | `citation_url_clean` | cited URL with the text fragment stripped |
-| `domain` | registrable domain of the cited URL |
+| `domain` | site of the cited URL, without `www.` (subdomains are kept) |
 | `cited_flag` | true if the URL is cited inline in the answer text (not just listed as a source) |
 | `has_text_fragment` | true if the citation URL carried a `#:~:text=` fragment |
 | `cited_sentence` / `cited_passage` | the decoded start marker, and the start and end markers together, where a fragment existed. The full passage is the text between them on the source page |
