@@ -2,7 +2,7 @@
 
 **153,425 citations from 5,000 queries across six AI platforms (May 2026), with the text fragment that marks the cited passage decoded wherever the platform exposed one.**
 
-Source article: [Google Killed AI Mode Text Fragments. We Captured 153,425 Citations to Find What Replaced Them](https://organikpi.com/blog/seo-strategy/ai-mode-text-fragments-dead-153425-citations/) (canonical version of this dataset and the full analysis).
+Source article: [Google Killed Text Fragments in AI Mode. Here Is What 153,425 Citations Say to Do About It](https://organikpi.com/blog/seo-strategy/ai-mode-text-fragments-dead-153425-citations/) (canonical version of this dataset and the full analysis).
 
 ## Key numbers
 
