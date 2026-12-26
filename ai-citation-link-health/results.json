@@ -201,44 +201,44 @@
    "any_redirect_pct": 11.47
   },
   "sep_ai_mode": {
-   "n": 1323,
-   "blocked": 26,
-   "blocked_pct": 2.0,
-   "resolved": 1297,
+   "n": 999,
+   "blocked": 23,
+   "blocked_pct": 2.3,
+   "resolved": 976,
    "counts": {
-    "ok": 1258,
-    "redirect_same": 16,
-    "redirect_elsewhere": 19,
+    "ok": 953,
+    "redirect_same": 2,
+    "redirect_elsewhere": 17,
     "redirect_homepage": 1,
     "soft_404": 0,
     "not_found": 3,
     "server_error": 0,
     "dead_domain": 0,
-    "blocked_unknown": 26
+    "blocked_unknown": 23
    },
    "pct_of_resolved": {
-    "ok": 96.99,
-    "redirect_same": 1.23,
-    "redirect_elsewhere": 1.46,
-    "redirect_homepage": 0.08,
+    "ok": 97.64,
+    "redirect_same": 0.2,
+    "redirect_elsewhere": 1.74,
+    "redirect_homepage": 0.1,
     "soft_404": 0.0,
-    "not_found": 0.23,
+    "not_found": 0.31,
     "server_error": 0.0,
     "dead_domain": 0.0
    },
    "broken": 4,
-   "broken_pct": 0.31,
+   "broken_pct": 0.41,
    "broken_ci": [
-    0.1,
-    0.8
+    0.2,
+    1.0
    ],
-   "off": 23,
-   "off_pct": 1.77,
+   "off": 21,
+   "off_pct": 2.15,
    "off_ci": [
-    1.2,
-    2.6
+    1.4,
+    3.3
    ],
-   "any_redirect_pct": 2.78
+   "any_redirect_pct": 2.05
   },
   "sep_chatgpt": {
    "n": 941,
@@ -321,84 +321,84 @@
    "any_redirect_pct": 1.77
   },
   "sep_all": {
-   "n": 4519,
-   "blocked": 60,
-   "blocked_pct": 1.3,
-   "resolved": 4459,
+   "n": 4197,
+   "blocked": 57,
+   "blocked_pct": 1.4,
+   "resolved": 4140,
    "counts": {
-    "ok": 4128,
-    "redirect_same": 77,
-    "redirect_elsewhere": 184,
+    "ok": 3824,
+    "redirect_same": 64,
+    "redirect_elsewhere": 182,
     "redirect_homepage": 21,
     "soft_404": 11,
     "not_found": 34,
     "server_error": 3,
     "dead_domain": 1,
-    "blocked_unknown": 60
+    "blocked_unknown": 57
    },
    "pct_of_resolved": {
-    "ok": 92.58,
-    "redirect_same": 1.73,
-    "redirect_elsewhere": 4.13,
-    "redirect_homepage": 0.47,
-    "soft_404": 0.25,
-    "not_found": 0.76,
+    "ok": 92.37,
+    "redirect_same": 1.55,
+    "redirect_elsewhere": 4.4,
+    "redirect_homepage": 0.51,
+    "soft_404": 0.27,
+    "not_found": 0.82,
     "server_error": 0.07,
     "dead_domain": 0.02
    },
    "broken": 70,
-   "broken_pct": 1.57,
+   "broken_pct": 1.69,
    "broken_ci": [
-    1.2,
-    2.0
+    1.3,
+    2.1
    ],
-   "off": 254,
-   "off_pct": 5.7,
+   "off": 252,
+   "off_pct": 6.09,
    "off_ci": [
-    5.1,
-    6.4
+    5.4,
+    6.9
    ],
-   "any_redirect_pct": 6.32
+   "any_redirect_pct": 6.45
   },
   "all_primary": {
-   "n": 7188,
-   "blocked": 75,
+   "n": 6869,
+   "blocked": 72,
    "blocked_pct": 1.0,
-   "resolved": 7113,
+   "resolved": 6797,
    "counts": {
-    "ok": 6730,
-    "redirect_same": 90,
-    "redirect_elsewhere": 217,
+    "ok": 6429,
+    "redirect_same": 77,
+    "redirect_elsewhere": 215,
     "redirect_homepage": 22,
     "soft_404": 11,
     "not_found": 39,
     "server_error": 3,
     "dead_domain": 1,
-    "blocked_unknown": 75
+    "blocked_unknown": 72
    },
    "pct_of_resolved": {
-    "ok": 94.62,
-    "redirect_same": 1.27,
-    "redirect_elsewhere": 3.05,
-    "redirect_homepage": 0.31,
-    "soft_404": 0.15,
-    "not_found": 0.55,
+    "ok": 94.59,
+    "redirect_same": 1.13,
+    "redirect_elsewhere": 3.16,
+    "redirect_homepage": 0.32,
+    "soft_404": 0.16,
+    "not_found": 0.57,
     "server_error": 0.04,
     "dead_domain": 0.01
    },
    "broken": 76,
-   "broken_pct": 1.07,
+   "broken_pct": 1.12,
    "broken_ci": [
     0.9,
-    1.3
+    1.4
    ],
-   "off": 293,
-   "off_pct": 4.12,
+   "off": 291,
+   "off_pct": 4.28,
    "off_ci": [
-    3.7,
-    4.6
+    3.8,
+    4.8
    ],
-   "any_redirect_pct": 4.63
+   "any_redirect_pct": 4.62
   }
  },
  "weighted": {
@@ -603,44 +603,44 @@
    "any_redirect_pct": 10.77
   },
   "sep_ai_mode": {
-   "n": 3003,
-   "blocked": 65,
-   "blocked_pct": 2.2,
-   "resolved": 2938,
+   "n": 2059,
+   "blocked": 54,
+   "blocked_pct": 2.6,
+   "resolved": 2005,
    "counts": {
-    "ok": 2855,
-    "redirect_same": 41,
-    "redirect_elsewhere": 37,
+    "ok": 1963,
+    "redirect_same": 5,
+    "redirect_elsewhere": 32,
     "redirect_homepage": 1,
     "soft_404": 0,
     "not_found": 4,
     "server_error": 0,
     "dead_domain": 0,
-    "blocked_unknown": 65
+    "blocked_unknown": 54
    },
    "pct_of_resolved": {
-    "ok": 97.17,
-    "redirect_same": 1.4,
-    "redirect_elsewhere": 1.26,
-    "redirect_homepage": 0.03,
+    "ok": 97.91,
+    "redirect_same": 0.25,
+    "redirect_elsewhere": 1.6,
+    "redirect_homepage": 0.05,
     "soft_404": 0.0,
-    "not_found": 0.14,
+    "not_found": 0.2,
     "server_error": 0.0,
     "dead_domain": 0.0
    },
    "broken": 5,
-   "broken_pct": 0.17,
+   "broken_pct": 0.25,
    "broken_ci": [
     0.1,
-    0.4
+    0.6
    ],
-   "off": 42,
-   "off_pct": 1.43,
+   "off": 37,
+   "off_pct": 1.85,
    "off_ci": [
-    1.1,
-    1.9
+    1.3,
+    2.5
    ],
-   "any_redirect_pct": 2.69
+   "any_redirect_pct": 1.9
   },
   "sep_chatgpt": {
    "n": 1518,
@@ -723,84 +723,84 @@
    "any_redirect_pct": 1.53
   },
   "sep_all": {
-   "n": 8303,
-   "blocked": 119,
-   "blocked_pct": 1.4,
-   "resolved": 8184,
+   "n": 7359,
+   "blocked": 108,
+   "blocked_pct": 1.5,
+   "resolved": 7251,
    "counts": {
-    "ok": 7645,
-    "redirect_same": 139,
-    "redirect_elsewhere": 304,
+    "ok": 6753,
+    "redirect_same": 103,
+    "redirect_elsewhere": 299,
     "redirect_homepage": 26,
     "soft_404": 14,
     "not_found": 49,
     "server_error": 5,
     "dead_domain": 2,
-    "blocked_unknown": 119
+    "blocked_unknown": 108
    },
    "pct_of_resolved": {
-    "ok": 93.41,
-    "redirect_same": 1.7,
-    "redirect_elsewhere": 3.71,
-    "redirect_homepage": 0.32,
-    "soft_404": 0.17,
-    "not_found": 0.6,
-    "server_error": 0.06,
-    "dead_domain": 0.02
+    "ok": 93.13,
+    "redirect_same": 1.42,
+    "redirect_elsewhere": 4.12,
+    "redirect_homepage": 0.36,
+    "soft_404": 0.19,
+    "not_found": 0.68,
+    "server_error": 0.07,
+    "dead_domain": 0.03
    },
    "broken": 96,
-   "broken_pct": 1.17,
+   "broken_pct": 1.32,
    "broken_ci": [
-    1.0,
-    1.4
+    1.1,
+    1.6
    ],
-   "off": 400,
-   "off_pct": 4.89,
+   "off": 395,
+   "off_pct": 5.45,
    "off_ci": [
-    4.4,
-    5.4
+    4.9,
+    6.0
    ],
-   "any_redirect_pct": 5.73
+   "any_redirect_pct": 5.9
   },
   "all_primary": {
-   "n": 14926,
-   "blocked": 155,
+   "n": 13982,
+   "blocked": 144,
    "blocked_pct": 1.0,
-   "resolved": 14771,
+   "resolved": 13838,
    "counts": {
-    "ok": 14118,
-    "redirect_same": 162,
-    "redirect_elsewhere": 381,
+    "ok": 13226,
+    "redirect_same": 126,
+    "redirect_elsewhere": 376,
     "redirect_homepage": 27,
     "soft_404": 14,
     "not_found": 62,
     "server_error": 5,
     "dead_domain": 2,
-    "blocked_unknown": 155
+    "blocked_unknown": 144
    },
    "pct_of_resolved": {
     "ok": 95.58,
-    "redirect_same": 1.1,
-    "redirect_elsewhere": 2.58,
-    "redirect_homepage": 0.18,
-    "soft_404": 0.09,
-    "not_found": 0.42,
-    "server_error": 0.03,
+    "redirect_same": 0.91,
+    "redirect_elsewhere": 2.72,
+    "redirect_homepage": 0.2,
+    "soft_404": 0.1,
+    "not_found": 0.45,
+    "server_error": 0.04,
     "dead_domain": 0.01
    },
    "broken": 110,
-   "broken_pct": 0.74,
+   "broken_pct": 0.79,
    "broken_ci": [
-    0.6,
-    0.9
+    0.7,
+    1.0
    ],
-   "off": 491,
-   "off_pct": 3.32,
+   "off": 486,
+   "off_pct": 3.51,
    "off_ci": [
-    3.0,
-    3.6
+    3.2,
+    3.8
    ],
-   "any_redirect_pct": 3.86
+   "any_redirect_pct": 3.82
   }
  },
  "age": {
@@ -829,8 +829,8 @@
   "pooled_sep_vs_dec": {
    "sep": [
     70,
-    4459,
-    1.57
+    4140,
+    1.69
    ],
    "dec": [
     7,
@@ -838,17 +838,17 @@
     0.22
    ],
    "z_p": [
-    5.8,
-    6.5e-09
+    6.1,
+    1.1e-09
    ]
   },
   "sep_urls_also_cited_in_dec": {
-   "n": 513,
+   "n": 510,
    "blocked": 1,
    "blocked_pct": 0.2,
-   "resolved": 512,
+   "resolved": 509,
    "counts": {
-    "ok": 502,
+    "ok": 499,
     "redirect_same": 0,
     "redirect_elsewhere": 9,
     "redirect_homepage": 0,
@@ -859,9 +859,9 @@
     "blocked_unknown": 1
    },
    "pct_of_resolved": {
-    "ok": 98.05,
+    "ok": 98.04,
     "redirect_same": 0.0,
-    "redirect_elsewhere": 1.76,
+    "redirect_elsewhere": 1.77,
     "redirect_homepage": 0.0,
     "soft_404": 0.0,
     "not_found": 0.2,
@@ -875,60 +875,60 @@
     1.1
    ],
    "off": 10,
-   "off_pct": 1.95,
+   "off_pct": 1.96,
    "off_ci": [
     1.1,
     3.6
    ],
-   "any_redirect_pct": 1.76
+   "any_redirect_pct": 1.77
   },
   "sep_only_urls": {
-   "n": 4006,
-   "blocked": 59,
+   "n": 3687,
+   "blocked": 56,
    "blocked_pct": 1.5,
-   "resolved": 3947,
+   "resolved": 3631,
    "counts": {
-    "ok": 3626,
-    "redirect_same": 77,
-    "redirect_elsewhere": 175,
+    "ok": 3325,
+    "redirect_same": 64,
+    "redirect_elsewhere": 173,
     "redirect_homepage": 21,
     "soft_404": 11,
     "not_found": 33,
     "server_error": 3,
     "dead_domain": 1,
-    "blocked_unknown": 59
+    "blocked_unknown": 56
    },
    "pct_of_resolved": {
-    "ok": 91.87,
-    "redirect_same": 1.95,
-    "redirect_elsewhere": 4.43,
-    "redirect_homepage": 0.53,
-    "soft_404": 0.28,
-    "not_found": 0.84,
+    "ok": 91.57,
+    "redirect_same": 1.76,
+    "redirect_elsewhere": 4.76,
+    "redirect_homepage": 0.58,
+    "soft_404": 0.3,
+    "not_found": 0.91,
     "server_error": 0.08,
     "dead_domain": 0.03
    },
    "broken": 69,
-   "broken_pct": 1.75,
+   "broken_pct": 1.9,
    "broken_ci": [
-    1.4,
-    2.2
+    1.5,
+    2.4
    ],
-   "off": 244,
-   "off_pct": 6.18,
+   "off": 242,
+   "off_pct": 6.66,
    "off_ci": [
-    5.5,
-    7.0
+    5.9,
+    7.5
    ],
-   "any_redirect_pct": 6.92
+   "any_redirect_pct": 7.11
   },
   "dec_only_urls": {
-   "n": 2669,
+   "n": 2672,
    "blocked": 15,
    "blocked_pct": 0.6,
-   "resolved": 2654,
+   "resolved": 2657,
    "counts": {
-    "ok": 2602,
+    "ok": 2605,
     "redirect_same": 13,
     "redirect_elsewhere": 33,
     "redirect_homepage": 1,
@@ -1125,94 +1125,94 @@
    "any_redirect_pct": 1.71
   },
   "sep_b2b": {
-   "n": 3255,
-   "blocked": 31,
+   "n": 2884,
+   "blocked": 28,
    "blocked_pct": 1.0,
-   "resolved": 3224,
+   "resolved": 2856,
    "counts": {
-    "ok": 3012,
-    "redirect_same": 57,
+    "ok": 2669,
+    "redirect_same": 32,
     "redirect_elsewhere": 128,
     "redirect_homepage": 6,
     "soft_404": 11,
     "not_found": 7,
     "server_error": 1,
     "dead_domain": 2,
-    "blocked_unknown": 31
+    "blocked_unknown": 28
    },
    "pct_of_resolved": {
-    "ok": 93.42,
-    "redirect_same": 1.77,
-    "redirect_elsewhere": 3.97,
-    "redirect_homepage": 0.19,
-    "soft_404": 0.34,
-    "not_found": 0.22,
-    "server_error": 0.03,
-    "dead_domain": 0.06
+    "ok": 93.45,
+    "redirect_same": 1.12,
+    "redirect_elsewhere": 4.48,
+    "redirect_homepage": 0.21,
+    "soft_404": 0.39,
+    "not_found": 0.25,
+    "server_error": 0.04,
+    "dead_domain": 0.07
    },
    "broken": 27,
-   "broken_pct": 0.84,
+   "broken_pct": 0.95,
    "broken_ci": [
-    0.6,
-    1.2
+    0.7,
+    1.4
    ],
    "off": 155,
-   "off_pct": 4.81,
+   "off_pct": 5.43,
    "off_ci": [
-    4.1,
-    5.6
+    4.7,
+    6.3
    ],
-   "any_redirect_pct": 5.92
+   "any_redirect_pct": 5.81
   },
   "sep_con": {
-   "n": 2026,
-   "blocked": 57,
-   "blocked_pct": 2.8,
-   "resolved": 1969,
+   "n": 1731,
+   "blocked": 50,
+   "blocked_pct": 2.9,
+   "resolved": 1681,
    "counts": {
-    "ok": 1821,
-    "redirect_same": 39,
-    "redirect_elsewhere": 79,
+    "ok": 1542,
+    "redirect_same": 32,
+    "redirect_elsewhere": 77,
     "redirect_homepage": 15,
     "soft_404": 0,
     "not_found": 15,
     "server_error": 0,
     "dead_domain": 0,
-    "blocked_unknown": 57
+    "blocked_unknown": 50
    },
    "pct_of_resolved": {
-    "ok": 92.48,
-    "redirect_same": 1.98,
-    "redirect_elsewhere": 4.01,
-    "redirect_homepage": 0.76,
+    "ok": 91.73,
+    "redirect_same": 1.9,
+    "redirect_elsewhere": 4.58,
+    "redirect_homepage": 0.89,
     "soft_404": 0.0,
-    "not_found": 0.76,
+    "not_found": 0.89,
     "server_error": 0.0,
     "dead_domain": 0.0
    },
    "broken": 30,
-   "broken_pct": 1.52,
+   "broken_pct": 1.78,
    "broken_ci": [
-    1.1,
-    2.2
+    1.3,
+    2.5
    ],
-   "off": 109,
-   "off_pct": 5.54,
+   "off": 107,
+   "off_pct": 6.37,
    "off_ci": [
-    4.6,
-    6.6
+    5.3,
+    7.6
    ],
-   "any_redirect_pct": 6.75
+   "any_redirect_pct": 7.38
   },
   "sep_dev": {
-   "n": 1503,
+   "n": 1378,
    "blocked": 13,
    "blocked_pct": 0.9,
-   "resolved": 1490,
+   "resolved": 1365,
    "counts": {
-    "ok": 1398,
-    "redirect_same": 18,
-    "redirect_elsewhere": 54,
+    "ok": 1278,
+    "redirect_same": 16,
+    "redirect_elsewhere": 51,
     "redirect_homepage": 2,
     "soft_404": 2,
     "not_found": 12,
@@ -1221,82 +1221,81 @@
     "blocked_unknown": 13
    },
    "pct_of_resolved": {
-    "ok": 93.83,
-    "redirect_same": 1.21,
-    "redirect_elsewhere": 3.62,
-    "redirect_homepage": 0.13,
-    "soft_404": 0.13,
-    "not_found": 0.81,
-    "server_error": 0.27,
+    "ok": 93.63,
+    "redirect_same": 1.17,
+    "redirect_elsewhere": 3.74,
+    "redirect_homepage": 0.15,
+    "soft_404": 0.15,
+    "not_found": 0.88,
+    "server_error": 0.29,
     "dead_domain": 0.0
    },
    "broken": 20,
-   "broken_pct": 1.34,
+   "broken_pct": 1.47,
    "broken_ci": [
-    0.9,
-    2.1
+    1.0,
+    2.3
    ],
-   "off": 74,
-   "off_pct": 4.97,
+   "off": 71,
+   "off_pct": 5.2,
    "off_ci": [
-    4.0,
-    6.2
+    4.1,
+    6.5
    ],
-   "any_redirect_pct": 4.97
+   "any_redirect_pct": 5.05
   },
   "sep_svc": {
-   "n": 1519,
-   "blocked": 18,
+   "n": 1366,
+   "blocked": 17,
    "blocked_pct": 1.2,
-   "resolved": 1501,
+   "resolved": 1349,
    "counts": {
-    "ok": 1414,
-    "redirect_same": 25,
+    "ok": 1264,
+    "redirect_same": 23,
     "redirect_elsewhere": 43,
     "redirect_homepage": 3,
     "soft_404": 1,
     "not_found": 15,
     "server_error": 0,
     "dead_domain": 0,
-    "blocked_unknown": 18
+    "blocked_unknown": 17
    },
    "pct_of_resolved": {
-    "ok": 94.2,
-    "redirect_same": 1.67,
-    "redirect_elsewhere": 2.86,
-    "redirect_homepage": 0.2,
+    "ok": 93.7,
+    "redirect_same": 1.7,
+    "redirect_elsewhere": 3.19,
+    "redirect_homepage": 0.22,
     "soft_404": 0.07,
-    "not_found": 1.0,
+    "not_found": 1.11,
     "server_error": 0.0,
     "dead_domain": 0.0
    },
    "broken": 19,
-   "broken_pct": 1.27,
+   "broken_pct": 1.41,
    "broken_ci": [
-    0.8,
-    2.0
+    0.9,
+    2.2
    ],
    "off": 62,
-   "off_pct": 4.13,
+   "off_pct": 4.6,
    "off_ci": [
-    3.2,
-    5.3
+    3.6,
+    5.8
    ],
-   "any_redirect_pct": 4.73
+   "any_redirect_pct": 5.11
   }
  },
  "top_domains_by_broken": [
   {
    "domain": "pcmag.com",
-   "urls": 119,
-   "resolved": 119,
+   "urls": 115,
+   "resolved": 115,
    "broken": 13,
-   "broken_pct": 10.92,
+   "broken_pct": 11.3,
    "off": 13,
    "blocked": 0,
    "classes": {
-    "ok": 105,
-    "redirect_same": 1,
+    "ok": 102,
     "redirect_homepage": 13
    }
   },
@@ -1359,28 +1358,28 @@
   },
   {
    "domain": "medium.com",
-   "urls": 25,
-   "resolved": 25,
+   "urls": 24,
+   "resolved": 24,
    "broken": 2,
-   "broken_pct": 8.0,
+   "broken_pct": 8.33,
    "off": 4,
    "blocked": 0,
    "classes": {
-    "ok": 21,
+    "ok": 20,
     "redirect_elsewhere": 2,
     "not_found": 2
    }
   },
   {
    "domain": "softr.io",
-   "urls": 6,
-   "resolved": 6,
+   "urls": 5,
+   "resolved": 5,
    "broken": 1,
-   "broken_pct": 16.67,
+   "broken_pct": 20.0,
    "off": 1,
    "blocked": 0,
    "classes": {
-    "ok": 5,
+    "ok": 4,
     "not_found": 1
    }
   },
@@ -1399,14 +1398,14 @@
   },
   {
    "domain": "coderabbit.ai",
-   "urls": 13,
-   "resolved": 13,
+   "urls": 12,
+   "resolved": 12,
    "broken": 1,
-   "broken_pct": 7.69,
+   "broken_pct": 8.33,
    "off": 1,
    "blocked": 0,
    "classes": {
-    "ok": 12,
+    "ok": 11,
     "soft_404": 1
    }
   },
@@ -1427,42 +1426,42 @@
   },
   {
    "domain": "cnet.com",
-   "urls": 35,
-   "resolved": 35,
+   "urls": 34,
+   "resolved": 34,
    "broken": 1,
-   "broken_pct": 2.86,
+   "broken_pct": 2.94,
    "off": 5,
    "blocked": 0,
    "classes": {
-    "ok": 30,
+    "ok": 29,
     "redirect_elsewhere": 4,
     "not_found": 1
    }
   },
   {
    "domain": "amazon.com",
-   "urls": 46,
-   "resolved": 46,
+   "urls": 45,
+   "resolved": 45,
    "broken": 1,
-   "broken_pct": 2.17,
+   "broken_pct": 2.22,
    "off": 18,
    "blocked": 0,
    "classes": {
-    "ok": 28,
+    "ok": 27,
     "redirect_elsewhere": 17,
     "not_found": 1
    }
   },
   {
    "domain": "forbes.com",
-   "urls": 83,
-   "resolved": 83,
+   "urls": 82,
+   "resolved": 82,
    "broken": 0,
    "broken_pct": 0.0,
    "off": 0,
    "blocked": 0,
    "classes": {
-    "ok": 83
+    "ok": 82
    }
   },
   {
@@ -1479,14 +1478,14 @@
   },
   {
    "domain": "g2.com",
-   "urls": 139,
-   "resolved": 133,
+   "urls": 138,
+   "resolved": 132,
    "broken": 0,
    "broken_pct": 0.0,
    "off": 0,
    "blocked": 6,
    "classes": {
-    "ok": 133,
+    "ok": 132,
     "blocked_unknown": 6
    }
   },
@@ -1527,28 +1526,28 @@
    }
   },
   {
-   "domain": "solutionsreview.com",
-   "urls": 5,
-   "resolved": 5,
-   "broken": 0,
-   "broken_pct": 0.0,
-   "off": 0,
-   "blocked": 0,
-   "classes": {
-    "ok": 5
-   }
-  },
-  {
    "domain": "youtube.com",
-   "urls": 360,
-   "resolved": 360,
+   "urls": 359,
+   "resolved": 359,
    "broken": 0,
    "broken_pct": 0.0,
    "off": 1,
    "blocked": 0,
    "classes": {
-    "ok": 359,
+    "ok": 358,
     "redirect_elsewhere": 1
+   }
+  },
+  {
+   "domain": "emailvendorselection.com",
+   "urls": 8,
+   "resolved": 8,
+   "broken": 0,
+   "broken_pct": 0.0,
+   "off": 0,
+   "blocked": 0,
+   "classes": {
+    "ok": 8
    }
   }
  ],
@@ -1598,42 +1597,41 @@
   },
   {
    "domain": "pcmag.com",
-   "urls": 119,
-   "resolved": 119,
+   "urls": 115,
+   "resolved": 115,
    "broken": 13,
-   "broken_pct": 10.92,
+   "broken_pct": 11.3,
    "off": 13,
    "blocked": 0,
    "classes": {
-    "ok": 105,
-    "redirect_same": 1,
+    "ok": 102,
     "redirect_homepage": 13
    }
   },
   {
    "domain": "medium.com",
-   "urls": 25,
-   "resolved": 25,
+   "urls": 24,
+   "resolved": 24,
    "broken": 2,
-   "broken_pct": 8.0,
+   "broken_pct": 8.33,
    "off": 4,
    "blocked": 0,
    "classes": {
-    "ok": 21,
+    "ok": 20,
     "redirect_elsewhere": 2,
     "not_found": 2
    }
   },
   {
    "domain": "coderabbit.ai",
-   "urls": 13,
-   "resolved": 13,
+   "urls": 12,
+   "resolved": 12,
    "broken": 1,
-   "broken_pct": 7.69,
+   "broken_pct": 8.33,
    "off": 1,
    "blocked": 0,
    "classes": {
-    "ok": 12,
+    "ok": 11,
     "soft_404": 1
    }
   },
@@ -1654,28 +1652,28 @@
   },
   {
    "domain": "cnet.com",
-   "urls": 35,
-   "resolved": 35,
+   "urls": 34,
+   "resolved": 34,
    "broken": 1,
-   "broken_pct": 2.86,
+   "broken_pct": 2.94,
    "off": 5,
    "blocked": 0,
    "classes": {
-    "ok": 30,
+    "ok": 29,
     "redirect_elsewhere": 4,
     "not_found": 1
    }
   },
   {
    "domain": "amazon.com",
-   "urls": 46,
-   "resolved": 46,
+   "urls": 45,
+   "resolved": 45,
    "broken": 1,
-   "broken_pct": 2.17,
+   "broken_pct": 2.22,
    "off": 18,
    "blocked": 0,
    "classes": {
-    "ok": 28,
+    "ok": 27,
     "redirect_elsewhere": 17,
     "not_found": 1
    }
@@ -1696,26 +1694,26 @@
   },
   {
    "domain": "forbes.com",
-   "urls": 83,
-   "resolved": 83,
+   "urls": 82,
+   "resolved": 82,
    "broken": 0,
    "broken_pct": 0.0,
    "off": 0,
    "blocked": 0,
    "classes": {
-    "ok": 83
+    "ok": 82
    }
   },
   {
    "domain": "g2.com",
-   "urls": 139,
-   "resolved": 133,
+   "urls": 138,
+   "resolved": 132,
    "broken": 0,
    "broken_pct": 0.0,
    "off": 0,
    "blocked": 6,
    "classes": {
-    "ok": 133,
+    "ok": 132,
     "blocked_unknown": 6
    }
   },
@@ -1733,14 +1731,14 @@
   },
   {
    "domain": "youtube.com",
-   "urls": 360,
-   "resolved": 360,
+   "urls": 359,
+   "resolved": 359,
    "broken": 0,
    "broken_pct": 0.0,
    "off": 1,
    "blocked": 0,
    "classes": {
-    "ok": 359,
+    "ok": 358,
     "redirect_elsewhere": 1
    }
   },
@@ -1757,24 +1755,24 @@
    }
   }
  ],
- "domains_with_5plus_urls": 206,
+ "domains_with_5plus_urls": 195,
  "broken_domain_concentration": {
   "broken_urls": 76,
   "domains_with_any_broken": 50
  },
  "redirect_elsewhere_split": {
-  "total": 276,
+  "total": 274,
   "affiliate_trackers": 5,
   "slug_variant": 176,
-  "different_page": 95
+  "different_page": 93
  },
  "youtube": {
-  "n": 361,
+  "n": 360,
   "blocked": 0,
   "blocked_pct": 0.0,
-  "resolved": 361,
+  "resolved": 360,
   "counts": {
-   "ok": 359,
+   "ok": 358,
    "redirect_same": 1,
    "redirect_elsewhere": 1,
    "redirect_homepage": 0,
@@ -1785,7 +1783,7 @@
    "blocked_unknown": 0
   },
   "pct_of_resolved": {
-   "ok": 99.45,
+   "ok": 99.44,
    "redirect_same": 0.28,
    "redirect_elsewhere": 0.28,
    "redirect_homepage": 0.0,
@@ -1806,21 +1804,21 @@
    0.0,
    1.6
   ],
-  "any_redirect_pct": 0.55,
+  "any_redirect_pct": 0.56,
   "oembed": {
    "200": 356,
    "401": 3,
-   "None": 2
+   "None": 1
   },
-  "citations": 771
+  "citations": 744
  },
  "reddit": {
-  "n": 195,
+  "n": 194,
   "blocked": 6,
   "blocked_pct": 3.1,
-  "resolved": 189,
+  "resolved": 188,
   "counts": {
-   "ok": 189,
+   "ok": 188,
    "redirect_same": 0,
    "redirect_elsewhere": 0,
    "redirect_homepage": 0,
@@ -1854,15 +1852,15 @@
   ],
   "any_redirect_pct": 0.0,
   "removed_marker": 111,
-  "with_body": 194,
-  "citations": 434,
+  "with_body": 193,
+  "citations": 376,
   "by_engine": {
    "dec_copilot_search": 10,
    "dec_gemini": 103,
    "dec_chatgpt": 0,
    "sep_gemini": 22,
    "sep_copilot_app": 0,
-   "sep_ai_mode": 299,
+   "sep_ai_mode": 241,
    "sep_chatgpt": 0
   }
  },
@@ -1939,11 +1937,11 @@
    "final_blocked": 18
   },
   "sep_ai_mode": {
-   "urls": 1323,
-   "direct_unresolved": 200,
-   "direct_unresolved_pct": 15.1,
-   "unlocker_resolved": 178,
-   "final_blocked": 22
+   "urls": 999,
+   "direct_unresolved": 153,
+   "direct_unresolved_pct": 15.3,
+   "unlocker_resolved": 134,
+   "final_blocked": 19
   },
   "sep_chatgpt": {
    "urls": 941,
@@ -1953,31 +1951,31 @@
    "final_blocked": 14
   },
   "all_primary": {
-   "urls": 7188,
-   "direct_unresolved": 1373,
-   "direct_unresolved_pct": 19.1,
-   "unlocker_resolved": 1304,
-   "final_blocked": 69
+   "urls": 6869,
+   "direct_unresolved": 1328,
+   "direct_unresolved_pct": 19.3,
+   "unlocker_resolved": 1262,
+   "final_blocked": 66
   }
  },
  "totals": {
-  "citations": 17569,
-  "unique_urls": 8484,
+  "citations": 16625,
+  "unique_urls": 8165,
   "methods": {
-   "unlocker": 2190,
-   "direct": 6211,
-   "both_failed": 75,
+   "unlocker": 2123,
+   "direct": 5961,
+   "both_failed": 73,
    "direct_fallback": 8
   },
   "classes": {
-   "ok": 7892,
+   "ok": 7591,
    "soft_404": 11,
-   "redirect_same": 140,
-   "redirect_elsewhere": 276,
+   "redirect_same": 127,
+   "redirect_elsewhere": 274,
    "dead_domain": 2,
    "redirect_homepage": 27,
    "not_found": 49,
-   "blocked_unknown": 84,
+   "blocked_unknown": 81,
    "server_error": 3
   }
  }

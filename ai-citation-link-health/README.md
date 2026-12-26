@@ -1,26 +1,26 @@
 # AI citation link health: broken, redirected and off-target links in AI answers
 
-**Of 3,166 URLs that Bing Copilot Search and Gemini cited on 2 December 2026, 0.22% were broken a week later and 1.55% landed on a different page. URLs cited on 24 September by ChatGPT, the Copilot app, Gemini and Google AI Mode were 1.57% broken and 5.7% off target after 76 days.**
+**Of 3,166 URLs that Bing Copilot Search and Gemini cited on 2 December 2026, 0.22% were broken a week later and 1.55% landed on a different page. URLs cited on 24 September by ChatGPT, the Copilot app, Gemini and Google AI Mode were 1.69% broken and 6.09% off target after 76 days.**
 
 Source article: [301 vs 302 vs Canonical for AI Search: What Happens to the Links AI Engines Cite](https://organikpi.com/blog/technical-seo/ai-search-redirects-301-302-canonical/) (canonical version of this dataset and the full analysis).
 
 ## Key numbers
 
-- Broken share of cited URLs: Copilot Search 0.23%, Gemini 0.23% (cited 2 Dec); Google AI Mode 0.31%, Gemini 0.92%, ChatGPT 1.4%, Copilot app 3.21% (cited 24 Sep)
+- Broken share of cited URLs: Copilot Search 0.23%, Gemini 0.23% (cited 2 Dec); Google AI Mode 0.41%, Gemini 0.92%, ChatGPT 1.4%, Copilot app 3.21% (cited 24 Sep)
 - Gemini, same product in both waves: 0.92% broken at 76 days against 0.23% at 7 days (p = 0.03)
-- URLs cited in September and again in December: 1 of 512 broken. URLs cited only in September: 69 of 3,947
-- 19.1% of cited URLs refuse a plain automated request; a browser-grade US request loads all but 69 of them
-- All 359 cited YouTube videos still play; none of the 189 resolved Reddit URLs is gone
+- URLs cited in September and again in December: 1 of 509 broken. URLs cited only in September: 69 of 3,631
+- 19.3% of cited URLs refuse a plain automated request; a browser-grade US request loads all but 66 of them
+- All 359 cited YouTube videos still play; none of the 188 resolved Reddit URLs is gone
 - 31 of 47 hard-404 URLs on live hosts have no 200 capture in the Wayback Machine
 
 ## Files
 
 | File | Format | Size |
 |---|---|---|
-| `organikpi-ai-citation-link-health-2026-12.json` | JSON (with embedded field docs) | 7.4 MB |
-| `organikpi-ai-citation-link-health-2026-12.csv` | CSV | 3.8 MB |
+| `organikpi-ai-citation-link-health-2026-12.json` | JSON (with embedded field docs) | 7.1 MB |
+| `organikpi-ai-citation-link-health-2026-12.csv` | CSV | 3.7 MB |
 
-17,569 rows, one per citation (a URL in an answer's source list, counted once per answer). 2,643 rows are December ChatGPT citations, marked `primary=false`: that collection returned usable answers for 275 of 480 requests and is indicative only.
+16,625 rows, one per citation (a URL in an answer's source list, counted once per answer). Google AI Mode links captured only as a site address, with no page, are left out. 2,643 rows are December ChatGPT citations, marked `primary=false`: that collection returned usable answers for 275 of 480 requests and is indicative only.
 
 ## Fields
 
